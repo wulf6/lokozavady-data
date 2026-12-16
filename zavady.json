@@ -889,5 +889,14 @@
   "popis": "Vykrácení vadného čidla (teplota oleje, okruh POČÍTAČ (YHV8 – To)) propojením dvou svorek na svorkovnici nad sklem na boku trakčního rozvaděče. Propoj vždy jen dvojici svorek příslušné trakční skupiny.",
   "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Svorkovnice je nad sklem na boku trakčního rozvaděče.\n3. TS I (1. diesel) – čidlo BT102:  propoj svorky  ▶ 516 ◀ ═ ▶ 517 ◀\n4. TS II (2. diesel) – čidlo BT202:  propoj svorky  ▶ 564 ◀ ═ ▶ 565 ◀\n5. Výsledek: v YHV8 zhasne kontrolka – ochrana ITD pro tuto veličinu je VYŘAZENA, při skutečném přehřátí hrozí havárie dieselu!",
   "zavaznost": "info"
+ },
+ {
+  "id": "ghINN0001",
+  "kod": "INN, INN-A, INN-B",
+  "loko": "843",
+  "nazev": "Signál utrálu (negace neutrálu)",
+  "popis": "INN-A / INN-B jde z relé utrálu KR103 (KR203) do regulátoru ČKD na vstupní kartu YIN11 příslušného motoru (A = přední, B = zadní). Říká regulátoru, že skupina má utrál – „zařazená jízda“. U řady 810 to odpovídá přepínači N-J v poloze J.",
+  "postup": "1. Řetězec: KR137 (237) start-stop je podmínka pro utrál → KR114 (214) předvolba utrálu (přídrž přes SV11 v poloze 1/2, v poloze 0 odpadne) → KR103 (203) negace neutrálu: signalizace v RTr a signál INN do YIN11.\n2. Souvisí: KR116 (216) neutrál (tlačítko SB15 / NEUTR z CRV); KR23 v brzdě propojí utrály, aby brzdily všechny TM.\n3. V diagnostice: je RUO, ale chybí RIBG → jedna z možností je, že chybí INN, tedy skupina nemá utrál.\n4. Na monitoru v zobrazení POHON zkontroluj skutečný stav utrál/neutrál.\n5. Hláška „Není žádný utrál“ sama o sobě není porucha. Utrál uděl tlačítkem SB11 (start + utrál), jednotlivě nebo centrálně, ale až když se na obrazovce rozsvítí kurzor.\n6. Po přepnutí SV11 do polohy 0 a zpět se utrál musí udělit znovu.\n7. LED R2 (KR103) / R3 (KR203) na panelu vstupních signálů ukážou, jestli relé seplo.\n8. Když utrál nejde udělit ani jedné skupině, zkontroluj KR71 (sdružená porucha trakce) – jeho klidový kontakt po zásahu ochran rozpíná relé utrálu. Nejdřív najdi a odstraň příčinu ochrany, pak nuluj SB23.\n9. ZAKÁZÁNO: přemosťovat KR71 nebo ručně dotlačovat KR114/KR103, aby se utrál udělil při aktivní poruše trakce.",
+  "zavaznost": "nejedeš"
  }
 ]
