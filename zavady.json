@@ -55,7 +55,7 @@
  },
  {
   "id": "3Zt9XmTJHz75irUUB2PP",
-  "kod": "TOL1",
+  "kod": "TOL1, TOL2",
   "loko": "843",
   "nazev": "Vysoká teplota oleje",
   "popis": "Teplota oleje vyšší než 125 °C – volnoběh.",
@@ -109,7 +109,7 @@
  },
  {
   "id": "7Bs1uPCvju4UVQhOBadu",
-  "kod": "PVT R178",
+  "kod": "PVT R178, R278",
   "loko": "843",
   "nazev": "NESCHVÁLENÁ MANIPULACE – vyřazení hlídání ventilace TM",
   "popis": "Při poruše PVT se v provozu vytahují relé KR 178 / KR 278 a podkládá stykač 173 / 273.",
@@ -469,7 +469,7 @@
  },
  {
   "id": "YAT6Ab0nNO924ofx5Wit",
-  "kod": "KVY, KVZ, KVO, POL3",
+  "kod": "KVY1, KVY2, KVZ, KVO, POL3",
   "loko": "843",
   "nazev": "Korekce výkonu",
   "popis": "Regulátor snižuje výkon: teplota výfuku nad 650 °C (KVY), teplota sání nad 60 °C (KVZ), teplota chladicí kapaliny nad 98 °C (KVO), tlak oleje pod 1,5 bar (POL3 – výkon 60 %).",
@@ -487,7 +487,7 @@
  },
  {
   "id": "ZBDs6VtomJhD17GtjhLR",
-  "kod": "POS",
+  "kod": "POS1, POS2",
   "loko": "843",
   "nazev": "Porucha stavěče",
   "popis": "Porucha stavěče.",
@@ -568,7 +568,7 @@
  },
  {
   "id": "cBVUD2VrUW23w4dxynbY",
-  "kod": "DVY, dtV",
+  "kod": "DVY, dtV1, dtV2",
   "loko": "843",
   "nazev": "Rozdíl teplot výfukových plynů",
   "popis": "Rozdíl teplot výfuku obou řad válců větší než 70 °C – jen upozornění. Příčina: porucha spalování.",
@@ -577,7 +577,7 @@
  },
  {
   "id": "cjicHYKLjFe6E7yOlagC",
-  "kod": "PVT1, PVT2",
+  "kod": "PVT1, PVT2, PVTM1, PVTM2",
   "loko": "843",
   "nazev": "Porucha ventilace trakce",
   "popis": "Trakční motory pracují, ale nejsou chlazeny nuceným chlazením. Za určitou dobu by došlo k přehřátí trakčních motorů a jejich poškození.",
@@ -703,7 +703,7 @@
  },
  {
   "id": "l3hsF8xziZpSHzwKq4a7",
-  "kod": "BH, BR1, BH2",
+  "kod": "BH1, BH2",
   "loko": "843",
   "nazev": "Blok ovládání chlazení dieselů",
   "popis": "Bloky BH jsou v TR vpravo nahoře, dole svítí zelená (napájení) a žlutá (povel ke chlazení) LED. Nesvítí-li zelená, je prasklá pojistka 0,5 A – ventilátor pak běží jen na střední otáčky.",
