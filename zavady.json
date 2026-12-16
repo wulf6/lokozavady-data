@@ -103,7 +103,7 @@
   "kod": "RELÉ OCHRAN",
   "loko": "843",
   "nazev": "NESCHVÁLENÁ MANIPULACE – vytažení relé ochran dieselu",
-  "popis": "Při nespínání stykače buzení (RIBG) nebo hlášení „jízda není skutečná“ se v provozu vytahují relé ochran 176, 276 (přehřátí), 173, 273 (tlak oleje), 177, 277 (vodní čerpadlo). Diesel pak není chráněn.",
+  "popis": "Při nespínání stykače buzení (RIBG) nebo hlášení „jízda není skutečná“ se v provozu vytahují relé ochran 176, 276 (přehřátí dieselu – ITD), 173, 273 (tlak oleje), 177, 277 (vodní čerpadlo). Diesel pak není chráněn.",
   "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Vytáhni v TR relé KR 176, 276, 173, 273, 177, 277 (otevřením TR stopnou diesely).\n3. Diesely nejsou chráněny proti přehřátí, nízkému tlaku oleje ani zastavení vodního čerpadla – sám hlídej teploty, tlak oleje a řemeny.\n4. Relé po dojetí vrať a závadu nahlas.",
   "zavaznost": "info"
  },
@@ -374,7 +374,7 @@
   "loko": "843",
   "nazev": "Přehled důležitých relé",
   "popis": "Výpis všech nejdůležitějších relátek.",
-  "postup": "171, 271 – sdružené poruchy dieselu\n173, 273 – tlak oleje\n174, 274 – nízká hladina vody\n176, 276 – teploty dieselu\n177, 277 – vodní čerpadlo\n178, 278 – ventilace TM\n179, 279 – nouzový stop\n103, 104 – negace utrálu",
+  "postup": "171, 271 – sdružené poruchy dieselu\n173, 273 – tlak oleje\n174, 274 – přeotáčky (IND)\n175, 275 – nízká hladina vody (IHV)\n176, 276 – přehřátí dieselu (ITD: teplota vody, teplota oleje, tlak oleje pod 1 bar)\n177, 277 – vodní čerpadlo\n178, 278 – ventilace TM\n179, 279 – nouzový stop\n103, 104 – negace utrálu",
   "zavaznost": "info"
  },
  {
@@ -418,7 +418,7 @@
   "kod": "tBS, tCS",
   "loko": "843",
   "nazev": "Tlak za rozvaděčem tBS nebo tCS",
-  "popis": "Nízký tlak vzduchu v hlavním potrubí.",
+  "popis": "Tlak za rozvaděčem samočinné brzdy (řídicí tlak brzdových válců), ne v hlavním potrubí. SP 10 (tCS, 0,3 bar) hlásí účinkování samočinné brzdy, SP 9 (tBS, 2,5 bar) chrání před přebrzděním a vyřazuje EDB. Dokud nerozepnou, vůz nejede.",
   "postup": "1. Zavedeme nízkotlaké přebití 5,4 bar (HJP do „J“), tlačítko drž alespoň 5 s.\n2. Přepnu displej na obrazovku CRV a vyhledám kolonky „tBS“ a „tCS“, kde nesmí být hvězdičky (*) v Souhlase.\n3. Jsou-li hvězdičky (stačí i jedna), nedošlo k rozepnutí tlakových spínačů tBS = SP 9 = 2,5 bar nebo tCS = SP 10 = 0,3 bar. Pak je možno na čele SP 9 nebo SP 10 otočit čelním stavěcím šroubem doprava asi o 1 otáčku (tím se zvýší spínací tlak) a tlakový spínač dříve rozepne.\n4. Kontrola: na displeji v CRV zmizí hvězdičky u kolonek „tBS“ a „tCS“. Pokud tam už nejsou, 843 jede.\n5. Nepodaří-li se spínače opravit, přepni regulátor do PORUCHY (nouzový provoz) a zkontroluj odbrzdění samočinné brzdy.",
   "zavaznost": "nejedeš"
  },
@@ -518,7 +518,7 @@
   "loko": "843",
   "nazev": "Sdružená porucha – teplota vody, tlak oleje",
   "popis": "Lokomotiva nejede, nejde vymáčknout tlačítkem poruch. Dojde k odpojení utrálu, při nízkém tlaku oleje diesel stopne.",
-  "postup": "1. Nechat vychladit jízdou pouze se zdravým dieselem (možno zapnout trvalé chlazení dieselů).\n2. Došlo-li ke stopnutí dieselu, po chvilce nastartovat, trochu pohonit v „dieselu“, sepne tlakový spínač oleje, přiutrálovat a jedu.\n3. Lze také špatnou sondu vyzkratovat – na displeji teplot se objeví 0 °C nebo v YHV8 zhasne kontrolka přehřátí To, Tv.\n4. Při opakování je možno vytáhnout relé KR 176 pro ITD1 nebo KR 276 pro ITD2 (relé v trakčním rozváděči). Potom jsme zodpovědní za teploty i tlak oleje – pokud je porucha jen v indikaci.\n5. Někdy je nutno pro dojetí vytáhnout i relé KR 173 nebo KR 273 v trakčním rozváděči – pro nízký tlak oleje (pokud je vadný vysílač tlaku oleje).\n6. Závada u jednoho motoru odpojí utrály u obou motorů!\n7. Sdružená porucha: tlak oleje < 1 bar, teplota oleje > 125 °C, teplota chladicí kapaliny > 102 °C. Zásah poznáš na kartě YHV8 motoru A nebo B.\n8. Jsou-li hodnoty na obrazovce v pořádku, zjisti, který motor odpojuje utrály, a podle YHV8 najdi vadné čidlo.\n9. Zkontroluj konektor čidla a relé KR 176/276 v TR, nebo vadný motor stopni a jeď na druhý.\n10. Skutečně vysoké teploty: požaduj vyčištění chladiče. Nízký tlak oleje může způsobit netěsná příruba olejové trubky nad sacím košem (přisávání vzduchu).",
+  "postup": "1. Nechat vychladit jízdou pouze se zdravým dieselem (možno zapnout trvalé chlazení dieselů).\n2. Došlo-li ke stopnutí dieselu, po chvilce nastartovat, trochu pohonit v „dieselu“, sepne tlakový spínač oleje, přiutrálovat a jedu.\n3. Lze také špatnou sondu vyzkratovat – na displeji teplot se objeví 0 °C nebo v YHV8 zhasne kontrolka přehřátí To, Tv.\n4. Při opakování je možno vytáhnout relé KR 176 pro ITD1 nebo KR 276 pro ITD2 (relé v trakčním rozváděči). Potom jsme zodpovědní za teploty i tlak oleje – pokud je porucha jen v indikaci.\n5. Někdy je nutno pro dojetí vytáhnout i relé KR 173 nebo KR 273 v trakčním rozváděči – pro nízký tlak oleje (pokud je vadný vysílač tlaku oleje).\n6. Závada u jednoho motoru odpojí utrály u obou motorů!\n7. Sdružená porucha: tlak oleje < 1 bar, teplota oleje > 125 °C, teplota chladicí kapaliny > 102 °C (čidla BT107/207 voda, BT102/202 olej, BP101/201 tlak oleje; relé KR 176/276). Zásah poznáš na kartě YHV8 motoru A nebo B. Pozor: TVO (volnoběh) hlídá vodu jiným čidlem BT103/203 až nad 105 °C.\n8. Jsou-li hodnoty na obrazovce v pořádku, zjisti, který motor odpojuje utrály, a podle YHV8 najdi vadné čidlo.\n9. Zkontroluj konektor čidla a relé KR 176/276 v TR, nebo vadný motor stopni a jeď na druhý.\n10. Skutečně vysoké teploty: požaduj vyčištění chladiče. Nízký tlak oleje může způsobit netěsná příruba olejové trubky nad sacím košem (přisávání vzduchu).",
   "zavaznost": "nejedeš"
  },
  {
@@ -859,7 +859,7 @@
   "kod": "TVO1, TVO2",
   "loko": "843",
   "nazev": "Vysoká teplota vody",
-  "popis": "Teplota chladicí vody vyšší než 105 °C – volnoběh.",
+  "popis": "Teplota chladicí vody vyšší než 105 °C (čidlo BT103 / BT203, regulátor YVZ1) – volnoběh. Ochrana ITD hlídá vodu jiným čidlem (BT107 / BT207, YHV8) a zasáhne už nad 102 °C.",
   "postup": "1. Nech motor dochladit – jeď se zdravým dieselem, případně zapni ruční (trvalé) chlazení.\n2. Zkontroluj znečištění chladiče (vyfoukat stlačeným vzduchem).\n3. Relé přehřátí KR 176 (276) při skutečném přehřátí nevytahuj – hrozí havárie.",
   "zavaznost": "nejedeš"
  },
@@ -905,7 +905,7 @@
   "loko": "843",
   "nazev": "PORUCHA RUO – PO ZAŘAZENÍ SMĚRU CHYBÍ RUO (NENÍ RUO), NEJEDE",
   "popis": "RUO = SEPNUTÝ KM3 + KLIDOVÉ KONTAKTY BRZDOVÝCH STYKAČŮ (KM121, 221, 120, 220, 22, 123, 223).",
-  "postup": "1. SH1 DO 0 A ZNOVU ZAŘADIT SMĚR → RUO JE → JEĎ\n2. VYPNOUT EDB – SV27 (HR) DO 0 → VYKRÁTÍ KONTAKTY BRZDOVÝCH STYKAČŮ → RUO NASKOČÍ → BOD 3. RUO CHYBÍ → BOD 4\n3. KONTROLA V RTS, ZDA BRZDOVÝ STYKAČ NEVISÍ → NEVISÍ → JEĎ BEZ EDB. VISÍ → NEJEĎ\n4. FA21 (RTr), SB23 / KR70 (TLAK V HP – SP4 3,5 BAR), KU1 (IPI), QP SOUHLASÍ SE SMĚREM → ZÁVADA V OBVODU KM3 → OHLÁSIT\n5. V OBRAZOVCE CRV ZKONTROLUJ HVĚZDIČKY U TAS (SP4), TGS (SP1)\n6. TBS / TCS SVÍTÍ → NÍZKOTLAKÉ PŘEBITÍ (SB27)\n7. NEPOMŮŽE → NA SP9 / SP10 OTOČIT STAVĚCÍM ŠROUBEM CCA O 1 OTÁČKU DOPRAVA\n8. NEFUNGUJE → SV27 DO 0, JEĎ NA PNEUMATICKOU BRZDU, OHLÁSIT\n9. ⚠️ NOUZOVĚ: VYKRÁTIT KONTAKTY EDB PROPOJKOU MEZI VODIČI 2520 A 458 → POUZE PŘI SV27 V 0 A KDYŽ ŽÁDNÝ BRZDOVÝ STYKAČ FYZICKY NEVISÍ. JEĎ BEZ EDB A OHLÁSIT\n10. ⚠️ ZAKÁZÁNO: VYKRÁTIT 2520–458 NEBO JET BEZ EDB, KDYŽ BRZDOVÝ STYKAČ FYZICKY VISÍ. ZAKÁZÁNO TAKÉ PŘEMOSŤOVAT KONTAKTY KM3, KU1 A KR70, RUČNĚ DOTLAČOVAT STYKAČE A SEŘIZOVAT SP9 / SP10 BEZ OVĚŘENÍ, ŽE JE VŮZ ODBRZDĚNÝ.",
+  "postup": "1. SH1 DO 0 A ZNOVU ZAŘADIT SMĚR → RUO JE → JEĎ\n2. VYPNOUT EDB – SV27 (HR) DO 0 → VYKRÁTÍ KONTAKTY BRZDOVÝCH STYKAČŮ → RUO NASKOČÍ → BOD 3. RUO CHYBÍ → BOD 4\n3. KONTROLA V RTS, ZDA BRZDOVÝ STYKAČ NEVISÍ → NEVISÍ → JEĎ BEZ EDB. VISÍ → NEJEĎ\n4. FA21 (RTr), SB23 / KR70 (TLAK V HP – SP4 3,0 BAR), KU1 (IPI), QP SOUHLASÍ SE SMĚREM → ZÁVADA V OBVODU KM3 → OHLÁSIT\n5. RUO JE, ALE PT = 0 % → V OBRAZOVCE CRV ZKONTROLUJ HVĚZDIČKY U TAS (SP4), TGS (SP1)\n6. SVÍTÍ HVĚZDIČKA U TBS (SP9) / TCS (SP10) → NÍZKOTLAKÉ PŘEBITÍ (SB27)\n7. NEPOMŮŽE → NA SP9 / SP10 OTOČIT STAVĚCÍM ŠROUBEM CCA O 1 OTÁČKU DOPRAVA\n8. ⚠️ NOUZOVĚ: VYKRÁTIT KONTAKTY EDB PROPOJKOU MEZI VODIČI 2520 A 458 → POUZE PŘI SV27 V 0 A KDYŽ ŽÁDNÝ BRZDOVÝ STYKAČ FYZICKY NEVISÍ. JEĎ BEZ EDB A OHLÁSIT\n9. ⚠️ ZAKÁZÁNO: VYKRÁTIT 2520–458 NEBO JET BEZ EDB, KDYŽ BRZDOVÝ STYKAČ FYZICKY VISÍ. ZAKÁZÁNO TAKÉ PŘEMOSŤOVAT KONTAKTY KM3, KU1 A KR70, RUČNĚ DOTLAČOVAT STYKAČE A SEŘIZOVAT SP9 / SP10 BEZ OVĚŘENÍ, ŽE JE VŮZ ODBRZDĚNÝ.",
   "zavaznost": "nejedeš"
  }
 ]
