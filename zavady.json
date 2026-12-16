@@ -894,9 +894,9 @@
   "id": "ghINN0001",
   "kod": "INN",
   "loko": "843",
-  "nazev": "Signál utrálu (negace neutrálu)",
-  "popis": "INN-A / INN-B jde z relé utrálu KR103 (KR203) do regulátoru ČKD na vstupní kartu YIN11 příslušného motoru (A = přední, B = zadní). Říká regulátoru, že skupina má utrál – „zařazená jízda“. U řady 810 to odpovídá přepínači N-J v poloze J.",
-  "postup": "1. Řetězec: KR137 (237) start-stop je podmínka pro utrál → KR114 (214) předvolba utrálu (přídrž přes SV11 v poloze 1/2, v poloze 0 odpadne) → KR103 (203) negace neutrálu: signalizace v RTr a signál INN do YIN11.\n2. Souvisí: KR116 (216) neutrál (tlačítko SB15 / NEUTR z CRV); KR23 v brzdě propojí utrály, aby brzdily všechny TM.\n3. V diagnostice: je RUO, ale chybí RIBG → jedna z možností je, že chybí INN, tedy skupina nemá utrál.\n4. Na monitoru v zobrazení POHON zkontroluj skutečný stav utrál/neutrál.\n5. Hláška „Není žádný utrál“ sama o sobě není porucha. Utrál uděl tlačítkem SB11 (start + utrál), jednotlivě nebo centrálně, ale až když se na obrazovce rozsvítí kurzor.\n6. Po přepnutí SV11 do polohy 0 a zpět se utrál musí udělit znovu.\n7. LED R2 (KR103) / R3 (KR203) na panelu vstupních signálů ukážou, jestli relé seplo.\n8. Když utrál nejde udělit ani jedné skupině, zkontroluj KR71 (sdružená porucha trakce) – jeho klidový kontakt po zásahu ochran rozpíná relé utrálu. Nejdřív najdi a odstraň příčinu ochrany, pak nuluj SB23.\n9. ZAKÁZÁNO: přemosťovat KR71 nebo ručně dotlačovat KR114/KR103, aby se utrál udělil při aktivní poruše trakce.",
+  "nazev": "PORUCHA INN – NENÍ UTRÁL, RUO JE, CHYBÍ RIBG, NEJEDE",
+  "popis": "INN = SIGNÁL UTRÁLU Z KR103 (KR203) DO YIN11 REGULÁTORU (A = PŘEDNÍ, B = ZADNÍ MOTOR). ŘETĚZEC: KR137 (237) → KR114 (214) → KR103 (203).",
+  "postup": "1. V OBRAZOVCE POHON ZKONTROLUJ UTRÁL / NEUTRÁL (HVĚZDIČKA = UTRÁL UDĚLEN)\n2. NM NEBĚŽÍ → SKUPINA NEMÁ UTRÁL → NASTARTOVAT\n3. UDĚLIT UTRÁL TLAČÍTKEM SB11 (START + UTRÁL) AŽ PO ROZSVÍCENÍ KURZORU → INN JE → JEĎ\n4. PO PŘEPNUTÍ SV11 DO 0 A ZPĚT UTRÁL ZNOVU UDĚLIT (SB11)\n5. LED R2 (KR103) / R3 (KR203) V RTr NESVÍTÍ → RELÉ UTRÁLU NESEPLO\n6. UTRÁL NEJDE UDĚLIT ANI JEDNÉ SKUPINĚ → SB23 / KR71 (SDRUŽENÁ PORUCHA TRAKCE) → ODSTRANIT PŘÍČINU, NULOVAT SB23\n7. UTRÁL NEJDE UDĚLIT JEDNÉ SKUPINĚ → JEĎ NA DRUHOU TR. SKUPINU, OHLÁSIT\n8. ⚠️ ZAKÁZÁNO: PŘEMOSŤOVAT KR71, RUČNĚ DOTLAČOVAT KR114 / KR214 NEBO KR103 / KR203 PŘI AKTIVNÍ PORUŠE TRAKCE.",
   "zavaznost": "nejedeš"
  },
  {
