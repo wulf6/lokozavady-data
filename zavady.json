@@ -892,7 +892,7 @@
  },
  {
   "id": "ghINN0001",
-  "kod": "INN, INN-A, INN-B",
+  "kod": "INN",
   "loko": "843",
   "nazev": "Signál utrálu (negace neutrálu)",
   "popis": "INN-A / INN-B jde z relé utrálu KR103 (KR203) do regulátoru ČKD na vstupní kartu YIN11 příslušného motoru (A = přední, B = zadní). Říká regulátoru, že skupina má utrál – „zařazená jízda“. U řady 810 to odpovídá přepínači N-J v poloze J.",
@@ -901,7 +901,7 @@
  },
  {
   "id": "ghRUO0001",
-  "kod": "RuO, KM3",
+  "kod": "RuO",
   "loko": "843",
   "nazev": "Sepnutí pomocného stykače jízdy KM3 (RuO)",
   "popis": "RuO v diagnostice POHON (hvězdička) znamená, že sepnul KM3 (pomocný stykač jízdy, napájení přes FA21 v RTr) a zároveň prochází klidové pomocné kontakty všech brzdových stykačů. Má se objevit hned po zařazení směru. Řetězec přivádí +48 V do jednotky YRRR2, která spíná stykače jízdy (CCRa/b/c), a napájí i obvod buzení. KM3 není stykač pomocného pojezdu KM77/78.",
