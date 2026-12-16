@@ -1,911 +1,911 @@
 [
-  {
-    "id": "0WKL46Bd6AbLvSerpApr",
-    "kod": "SP9, SP10 ZKRAT",
-    "loko": "843",
-    "nazev": "NESCHVÁLENÁ MANIPULACE – přemostění tlakových spínačů tBS/tCS",
-    "popis": "Trvalé hlášení „Tlak za rozvaděčem“ způsobené tlakovými spínači SP 9 (tBS) nebo SP 10 (tCS) za rozvaděčem vzduchu pod vozem.",
-    "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Odšroubuj přívodní kabel na tlakovém spínači.\n3. Nepomůže-li, vyzkratuj propojením 3 kontaktů (samec).\n4. Pozor: vůz pak nepozná zabrzděnou samočinnou brzdu – před jízdou ověř odbrzdění. Zvaž, zda není lepší objet soupravu.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "1EmYYlUXKODD3QyfMMXE",
-    "kod": "UIC",
-    "loko": "843",
-    "nazev": "Nejsou vidět údaje celé soupravy",
-    "popis": "Slabé baterie v některém voze nebo vadná karta ve vloženém voze.",
-    "postup": "1. Zkus vyměnit nebo zdvojit UIC kabely.\n2. Není-li souprava vidět a nejede, přeřaď motorový vůz dopředu a pokračuj.",
-    "zavaznost": "jedeš"
-  },
-  {
-    "id": "1F4eaGqJKJeK4o1jU8Pc",
-    "kod": "IPS1, IPS2",
-    "loko": "843",
-    "nazev": "Porucha startovacího stykače",
-    "popis": "Spečený startovací stykač KM 130 (KM 230) po ukončení startu. Často jde o mylné hlášení způsobené rušením.",
-    "postup": "1. HJP do polohy X a kvituj sdruženou poruchu.\n2. Pokud hlášení zmizí a vůz jede, šlo o mylné hlášení.\n3. Při skutečném spečení stopni diesel a stykač mechanicky rozpoj („utrhni“).",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "1FEP0CToAwL6BDyCIEOi",
-    "kod": "VODA DISPLEJ",
-    "loko": "843",
-    "nazev": "NESCHVÁLENÁ MANIPULACE – Teplota vody – DISPLEJ",
-    "popis": "Vykrácení vadného čidla (teplota vody, okruh DISPLEJ) propojením dvou svorek na svorkovnici nad sklem na boku trakčního rozvaděče. Propoj vždy jen dvojici svorek příslušné trakční skupiny.",
-    "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Svorkovnice je nad sklem na boku trakčního rozvaděče.\n3. TS I (1. diesel) – čidlo BT103:  propoj svorky  ▶ 512 ◀ ═ ▶ 513 ◀\n4. TS II (2. diesel) – čidlo BT203:  propoj svorky  ▶ 560 ◀ ═ ▶ 561 ◀\n5. Výsledek: na displeji se u této skupiny ukáže 0 °C – teplotu pak nevidíš, sleduj motor jinak.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "1TmELIeLjOw2Jx9YVMYF",
-    "kod": "10%, 10 % TAHU",
-    "loko": "843",
-    "nazev": "843 nejede – ukazuje 10 % tahu",
-    "popis": "Na displeji není žádná porucha. Nejčastěji nesepnuly klidové doteky stykačů brzdy (KM 121, 221, 120, 220, 22, 123, 223).",
-    "postup": "1. Natáhni EDB a pak dej do JÍZDY, několikrát opakuj – klidové doteky většinou sepnou a jízda se obnoví.\n2. Za jízdy raději vypni EDB vypínačem pod oknem vpravo.\n3. Vykracovat stykače EDB je ZAKÁZÁNO. Otevřením TR stopnou diesely.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "35hZ3tRwA1zcPyjuZ0S0",
-    "kod": "IVP",
-    "loko": "843",
-    "nazev": "Vysunutá plošina",
-    "popis": "Koncové spínače plošiny pro imobilní osoby hlásí vysunutí – nelze vyvinout tažnou sílu.",
-    "postup": "1. Zasuň a zajisti zvedací plošinu.\n2. Pozor: i s vysunutou plošinou se vůz může rozjet po spádu nebo tlačen jiným vozidlem.\n3. Jízdu blokují koncové spínače plošiny SQ1A83-4 – zkontroluj je a plošinu správně usaď.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "3Zt9XmTJHz75irUUB2PP",
-    "kod": "TOL1, TOL2",
-    "loko": "843",
-    "nazev": "Vysoká teplota oleje",
-    "popis": "Teplota oleje vyšší než 125 °C – volnoběh.",
-    "postup": "1. Nech motor dochladit, jeď se zdravým dieselem.\n2. Viz také ITD (přehřátí dieselu).",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "3hyfwBwehIe1gfGyYiJM",
-    "kod": "IPV",
-    "loko": "843",
-    "nazev": "Překročená maximální rychlost",
-    "popis": "Při 115 km/h sepne relé KA 17 a otevře šoupátko VZ (zabrzdí). Může nastat i při poruše rychloměru LTE.",
-    "postup": "1. Kvituj poruchu po snížení rychlosti.\n2. Pokud rychloměr trvale hlásí max. rychlost, i když vůz jede pomalu (porucha LTE), pro dojetí do nejbližší stanice dle ČD V8, T 108: vytáhni relé KA 17 v HR,\n3. nebo po zajištění vozidla vypni baterii, vypni jistič LTE na HR a baterii znovu zapni.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "3mSLa6j6LIWfXjEVbkF3",
-    "kod": "SA50, VODA",
-    "loko": "843",
-    "nazev": "Rozdělení vodních okruhů (uniká voda)",
-    "popis": "Někde vytéká chladicí voda ven.",
-    "postup": "1. Přepni SA 50 (nouzové rozpojení vodních okruhů) z „1“ do „0“ – třetí vypínač shora v horní polovině HR na 1. st.\n2. Tím se vypne EPV YV 1 a uzavírací ventily rozdělí okruhy. Chvíli to trvá – oranžová tyčinka se schová do ventilu.\n3. Dojeď na diesel, ve kterém zůstala voda. Pozor na nabíjení!\n4. Okruh je plněn nemrznoucí směsí. Doplníš-li obyčejnou vodu, zapiš to do knihy oprav (kontrola hustoty směsi).",
-    "zavaznost": "jedeš na jednu tr. skupinu"
-  },
-  {
-    "id": "3tqA6j5OCMk3NgYoM3xX",
-    "kod": "JÍMKA, ODKALOVÁNÍ",
-    "loko": "843",
-    "nazev": "Náhlý únik vzduchu z hlavní jímky",
-    "popis": "Tlak v hlavních jímkách prudce klesá až na 3 bar a méně. Nezavřel se elektromagnetický odkalovací ventil jímky (nečistota v sedle).",
-    "postup": "1. Obchůzkou najdi jímku, ze které uniká vzduch.\n2. Rukojeť jejího ventilu (pohled od čela 843) přestav doleva = ručně zavřeno. Vpravo = elektrické odkalování, uprostřed = ručně otevřeno.\n3. Tuto jímku pak odkaluj ručně a nahlas závadu.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "6L1sFj4n85S2I37UCTqw",
-    "kod": "KOL m, KOL1",
-    "loko": "843",
-    "nazev": "Kolize řízení",
-    "popis": "Klíček spínače řízení je na st. A i B v poloze „1“, nebo jsou ve vlaku dva spínače řízení v „1“.",
-    "postup": "1. Ponech spínač řízení v poloze „1“ jen na obsazeném stanovišti, na ostatních ho vypni.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "6LvCnIlDUNnds6lkaw3i",
-    "kod": "RELÉ OCHRAN",
-    "loko": "843",
-    "nazev": "NESCHVÁLENÁ MANIPULACE – vytažení relé ochran dieselu",
-    "popis": "Při nespínání stykače buzení (RIBG) nebo hlášení „jízda není skutečná“ se v provozu vytahují relé ochran 176, 276 (přehřátí), 173, 273 (tlak oleje), 177, 277 (vodní čerpadlo). Diesel pak není chráněn.",
-    "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Vytáhni v TR relé KR 176, 276, 173, 273, 177, 277 (otevřením TR stopnou diesely).\n3. Diesely nejsou chráněny proti přehřátí, nízkému tlaku oleje ani zastavení vodního čerpadla – sám hlídej teploty, tlak oleje a řemeny.\n4. Relé po dojetí vrať a závadu nahlas.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "7Bs1uPCvju4UVQhOBadu",
-    "kod": "PVT R178, R278",
-    "loko": "843",
-    "nazev": "NESCHVÁLENÁ MANIPULACE – vyřazení hlídání ventilace TM",
-    "popis": "Při poruše PVT se v provozu vytahují relé KR 178 / KR 278 a podkládá stykač 173 / 273.",
-    "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Vytáhni R 178 nebo R 278 a zkontroluj, zda se točí ventilátory TM.\n3. Nebo vytáhni R 178, R 278, podlož stykač 173 / 273 a vypni EDB.\n4. Ventilace TM pak není hlídána – při zastaveném ventilátoru hrozí přehřátí trakčních motorů. Nepomůže, je-li poškozený kabel k čidlu.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "7UJsRDxQauFlTgN3NYOp",
-    "kod": "Rucb",
-    "loko": "843",
-    "nazev": "Utažená ruční brzda",
-    "popis": "Utažená ruční brzda (od koncového spínače).",
-    "postup": "1. Odbrzdi ruční brzdu.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "8FsCb109Wj41FJkxUJzi",
-    "kod": "VÝKON, OTÁČKY",
-    "loko": "843",
-    "nazev": "Diesel nemá otáčky a výkon",
-    "popis": "Při velkém poměrném tahu diesel nenabere otáčky. Chybí tlak plnicího vzduchu ke vstřikovacímu čerpadlu, které pak nedodá plnou dávku paliva.",
-    "postup": "1. Zkontroluj trubičku tlakového vzduchu ke vstřikovacímu čerpadlu (u 6. hlavy – děravá nebo zmáčknutá od kamenů) a oba průtokové šrouby.\n2. Zkontroluj gumové přechodky od dmychadla přes mezichladič do sání.\n3. Hvízdání při výkonu = špatně usazená kónická příruba na dmychadle.\n4. Pokud nejde opravit, jeď s nižším výkonem nebo na druhou TS a nahlas závadu.",
-    "zavaznost": "jedeš"
-  },
-  {
-    "id": "94a8VfkXa2TsbKzj3rNv",
-    "kod": "STAVĚČ",
-    "loko": "843",
-    "nazev": "1. diesel zůstává v otáčkách",
-    "popis": "V nepravidelných intervalech nereaguje na jízdní páku; po pootočení ručním kolečkem na stavěči je chvíli vše v pořádku.",
-    "postup": "1. Pootoč ručním kolečkem na stavěči.\n2. Příčina: přerušený přívod k lamele motorku stavěče nebo úzký uhlík – nutná oprava nebo výměna motorku.",
-    "zavaznost": "jedeš"
-  },
-  {
-    "id": "9M2MYHD0vWzH4dmWrp27",
-    "kod": "RYCHLOMĚR",
-    "loko": "843",
-    "nazev": "Porucha rychloměru",
-    "popis": "Svítí červená LED v pravém horním rohu rychloměru.",
-    "postup": "1. Stiskni písmeno H – zobrazí se druh poruchy, později ji nahlas.\n2. Vypni jistič tachografu nejméně na 10 sekund (lze i za jízdy).\n3. Nepomine-li porucha, vůz odstav.",
-    "zavaznost": "jedeš"
-  },
-  {
-    "id": "AjO65Y6WY1x0W0sfaMCG",
-    "kod": "TVZ1, TVZ2",
-    "loko": "843",
-    "nazev": "Vysoká teplota sání",
-    "popis": "Teplota sání vyšší než 93 °C – volnoběh.",
-    "postup": "1. Informace z tabulky poruch; zmizí, když pomine příčina.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "Bc4T3utZhetgbgMCSZXi",
-    "kod": "IND1, IND2",
-    "loko": "843",
-    "nazev": "Přeotáčky – STOP",
-    "popis": "Otáčky dieselu nad 2 100/min – diesel stopne a zavře se solventil paliva. Vadné čidlo otáček BR 101/201 (voda, konektor) vyřadí pohon dieselu.",
-    "postup": "1. Jeď na zdravou TS.\n2. Do obvodu relé KR 174 (274) nezasahuj a relé nevytahuj – hrozí havárie dieselu!",
-    "zavaznost": "jedeš na jednu tr. skupinu"
-  },
-  {
-    "id": "BlPVKbJW6QAvjKQgfiYm",
-    "kod": "!DOB",
-    "loko": "843",
-    "nazev": "Nedobíjí baterie (porucha nabíjení)",
-    "popis": "Při chodu dieselu není dobíjena baterie.",
-    "postup": "1. Alternátor se NETOČÍ: zkontroluj slučovací převodovku, omezovací spojku před slučovačkou a řemeny.\n2. Alternátor se TOČÍ: zkontroluj zkratovač – pojistka 5 A, LED musí svítit (náhradní pojistky jsou u něj).\n3. Zkontroluj jističe nabíjení v TR a pojistky FU2 (pojistková skříň) a FU25 (usměrňovač) na pravé straně vně vozidla.\n4. Nepomůže-li, je vadný regulátor nebo alternátor – nahlas poruchu.\n5. Omez odběr (topení, osvětlení) a hlídej napětí baterie. Pod 42 V hrozí poruchy systému – co nejdříve ukonči jízdu.",
-    "zavaznost": "jedeš"
-  },
-  {
-    "id": "BqWkWkw1x2TmkvEbveRy",
-    "kod": "!RzS, !RZv",
-    "loko": "843",
-    "nazev": "Porucha řízený vůz",
-    "popis": "Druhý motorový vůz je v poruše s následkem stop (!RzS) nebo volnoběh (!RZv). Na 943 se zobrazí „POR. ŘÍZENÝ“.",
-    "postup": "1. Zjisti poruchu na druhém motorovém voze (displej / panel AH).",
-    "zavaznost": "jedeš na jednu tr. skupinu"
-  },
-  {
-    "id": "C5odxipROw4bmG69AYBS",
-    "kod": "NOD",
-    "loko": "843",
-    "nazev": "Nízké otáčky dieselu",
-    "popis": "Otáčky dieselu pod 530/min – volnoběh. Příčina: přetížení dieselu.",
-    "postup": "1. Odlehči zdrojovou soustavu (vypni zbytečné spotřebiče).\n2. Zkontroluj chod stavěče otáček a slučovací převodovku.\n3. Nepomůže-li, jeď na druhou TS.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "DnUy3PthYuE2qcDgrgoH",
-    "kod": "VODA YHV8, Tv",
-    "loko": "843",
-    "nazev": "NESCHVÁLENÁ MANIPULACE – Teplota vody – POČÍTAČ (YHV8 – Tv)",
-    "popis": "Vykrácení vadného čidla (teplota vody, okruh POČÍTAČ (YHV8 – Tv)) propojením dvou svorek na svorkovnici nad sklem na boku trakčního rozvaděče. Propoj vždy jen dvojici svorek příslušné trakční skupiny.",
-    "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Svorkovnice je nad sklem na boku trakčního rozvaděče.\n3. TS I (1. diesel) – čidlo BT107:  propoj svorky  ▶ 543 ◀ ═ ▶ 544 ◀\n4. TS II (2. diesel) – čidlo BT207:  propoj svorky  ▶ 591 ◀ ═ ▶ 592 ◀\n5. Výsledek: v YHV8 zhasne kontrolka – ochrana ITD pro tuto veličinu je VYŘAZENA, při skutečném přehřátí hrozí havárie dieselu!",
-    "zavaznost": "info"
-  },
-  {
-    "id": "G5Rxb4pSpvUIMUUKboE7",
-    "kod": "BSE, BRZDIČ",
-    "loko": "843",
-    "nazev": "Nouzové ovládání brzdiče DAKO BSE",
-    "popis": "Porucha elektrické části brzdiče (vadné EPV) – nelze naplnit HP nebo při brzdění neklesá tlak v HP. Nejdřív zkontroluj jistič „BRZDIČE“ na HR.",
-    "postup": "1. Zajisti vůz proti ujetí (ruční brzda, klíny).\n2. Na předním stanovišti zabrzdi přídavnou brzdu na plné provozní zabrzdění a zajisti, aby se na zadním stanovišti nedalo s ovladačem přídavné brzdy manipulovat.\n3. Ve vzduchovém rozvaděči na brzdiči BSE přestav zaplombovaný přestavovač E/N do polohy N. Kohouty pod BSE musí zůstat otevřené!\n4. Ověř ovladatelnost dle V15/I: odbrzdi přídavnou brzdu a vyprázdni BV – v HP musí být 5 bar; částečné zabrzdění přídavné = plynulý pokles tlaku v HP; odbrzdění = doplnění na 5 bar. Kolísá-li tlak samovolně, je vůz neschopný.\n5. Odstraň zajišťovací prostředky.\n6. Nová rychlost dle V15/I: max. 100 km/h, v rozsahu 60–110 km/h vždy o 10 km/h méně než stanovená rychlost v TJŘ.\n7. Po rozjezdu na vhodném místě proveď OÚPB a dojeď do cílové stanice. Vlak brzdíš přídavnou brzdou – ta současně mění tlak v HP.\n8. Nefunguje: ARR, nízkotlaké přebití, vysokotlaký švih; po vypnutí řízení se nevypouští HP. Poloha R na HJP funguje. Brzda je méně citlivá a HV nelze zabrzdit samostatně.",
-    "zavaznost": "jedeš"
-  },
-  {
-    "id": "Hib8E18dzMQPsCUaIX60",
-    "kod": "CRV",
-    "loko": "843",
-    "nazev": "Porucha řídicího počítače CRV",
-    "popis": "Volnoběh a neutrál všech TS, vůz zabrzdí průběžnou a doplňkovou brzdou. Na CRV svítí červená LED ERR. Hlášení tAS, tBCS, !DB+, !DB- jsou při této poruše jen druhotná.",
-    "postup": "1. Stiskni RESET na čelním panelu CRV.\n2. Nepomůže-li, vypni a zapni CRV vypínačem na čelním panelu.\n3. Nepomůže-li, přepni SV8 v TR z „R“ do „P“ (porucha) a uděl utrál.\n4. Pro odbrzdění přestav ovladač přídavné brzdy přechodně do plného zabrzdění (B2) a zpět – v nouzovém režimu nefunguje ARR, EDB, parkovací brzda a ukazatel PT ukazuje 0.\n5. Při držení HJP v „S“ počítej s prodlevou reakce.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "ICckpKsCkeYC5RHuuKQY",
-    "kod": "OLEJ DISPLEJ",
-    "loko": "843",
-    "nazev": "NESCHVÁLENÁ MANIPULACE – Teplota oleje – DISPLEJ",
-    "popis": "Vykrácení vadného čidla (teplota oleje, okruh DISPLEJ) propojením dvou svorek na svorkovnici nad sklem na boku trakčního rozvaděče. Propoj vždy jen dvojici svorek příslušné trakční skupiny.",
-    "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Svorkovnice je nad sklem na boku trakčního rozvaděče.\n3. TS I (1. diesel) – čidlo BT101:  propoj svorky  ▶ 514 ◀ ═ ▶ 515 ◀\n4. TS II (2. diesel) – čidlo BT201:  propoj svorky  ▶ 562 ◀ ═ ▶ 563 ◀\n5. Výsledek: na displeji se u této skupiny ukáže 0 °C – teplotu pak nevidíš, sleduj motor jinak.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "IxZkIENE5kooF1Wm09ir",
-    "kod": "ŘV, 80-29",
-    "loko": "843",
-    "nazev": "Přeprava (odtah) řídicího vozu 80-29 Bftn791",
-    "popis": "Řídicí vůz (ex 943) za pomocným vozidlem – jako klasický vagon. Bez propojeného NP nejdou dveře ani vypružení – max. 80 km/h, nelze s cestujícími ani rozsvítit návěst „Konec vlaku“.",
-    "postup": "1. Uzavři kohout BSE / HP pod brzdičem BSE (levý) v pultu na stanovišti.\n2. S NAPĚTÍM baterie: odbrzdi přídavnou brzdu (ovladač do O2).\n3. BEZ NAPĚTÍ baterie: v levé spodní části bočního pultu uzavři kohout přídavné brzdy (pravý motýlek), odvětrej větev přídavné brzdy stlačením jádra cívky pravého EPV YV71 (kontrola na manometru), utrhni plombu a uzavři žlutý kohout VZ v bočním pultu pod oknem.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "KQnbU9ehRN8IwNr6SV40",
-    "kod": "<ZK>",
-    "loko": "843",
-    "nazev": "Režim zkoušení",
-    "popis": "Přepínač režimu je v poloze „zkoušení“ – výkon 0 %.",
-    "postup": "1. Přepni přepínač režimu ze zkoušení do provozní polohy.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "L0AdVAu2dxhSOr0DKPeQ",
-    "kod": "!VOD",
-    "loko": "843",
-    "nazev": "Nízká hladina vody",
-    "popis": "Nízká hladina ve vyrovnávací nádrži. Dva pneuventily automaticky rozdělí vodní okruhy SM A a B, nejde zapnout Webasto. Na jízdu přímo nemá vliv.",
-    "postup": "1. Na 1. st. v HR přepni SA 50 (nouzové rozpojení vodních okruhů) z „1“ do „0“.\n2. Zkontroluj stavoznak vyrovnávací nádrže a únik z okruhů; kohouty přepadu a odvzdušnění zavřené, kohouty motorů A i B pod nádrží otevřené.\n3. Malý únik motoru A nebo topení: uzavři kohouty před místem úniku, doplň kapalinu, vypni topení, rozděl okruhy. Jeď hlavně na motor B, A šetři, dokud nestopne (IHV1).\n4. Velký únik motoru A nebo topení: uzavři kohouty před únikem, vypni topení a rozděl okruhy. Nejde-li doplnit, jeď na B, motor A stopni, vypni topení, jistič hořáku a oběhového čerpadla v RTO.\n5. Malý únik motoru B: doplň kapalinu, rozděl okruhy, jeď na motor A, B šetři, dokud nestopne (IHV2).\n6. Velký únik motoru B: uzavři ventil motoru B pod nádrží, rozděl okruhy, doplň kapalinu (oddělovací ventily mohou netěsnit). Jeď na A, motor B stopni, topení bez omezení.\n7. Podkládat relé KR 96 nebo propojovat plovákový spínač je ZAKÁZÁNO.",
-    "zavaznost": "jedeš"
-  },
-  {
-    "id": "LWirwfmI8etXqrK6Qv6W",
-    "kod": "IPI",
-    "loko": "843",
-    "nazev": "Porucha izolace",
-    "popis": "Porucha izolace silové části – sepnulo relé KU 1 se západkou (levý horní roh TR). Volnoběh a neutrál.",
-    "postup": "1. V TR nadzvedni západku relé KU 1 (otevřením TR stopnou diesely).\n2. Vyzkoušej vůz znovu.\n3. Při opakování: nadzvedni KU 1, vypni EDB a zkoušej trakční skupiny postupně udělováním utrálu.\n4. Poškozenou TS nech v neutrálu nebo její SM stopni a posuď, zda lze jet na zdravou TS.\n5. Známý případ: měděné lanko od uhlíku trakčního motoru se dotýkalo kostry (vidět po sundání krytu uhlíků TM). Lanko narovnat.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "M0rkoItGkHuJnad7dDOI",
-    "kod": "IHV1, IHV2",
-    "loko": "843",
-    "nazev": "Nízká hladina vody / podotáčky – STOP",
-    "popis": "Nedostatek chladicí kapaliny (čidla BC 102/202) nebo nízké otáčky dieselu (pod 530/min). Před STOP přichází IHV s volnoběhem – to je čas zjistit příčinu.",
-    "postup": "1. Zjisti příčinu úniku chladicí kapaliny.\n2. Rozděl vodní okruhy (SA 50) a přepínač signalizace hladiny vody v HR dej do polohy vypnuto.\n3. Před doplněním uzavři ventil k čerpadlu dieselu s nízkou hladinou a otevři odvzdušňovací ventil u vyrovnávací nádrže.\n4. Při zásahu kvůli podotáčkám kontroluj stav a funkčnost stavěče otáček.\n5. Relé KR 175 (275) nevytahuj – hrozí havárie dieselu!",
-    "zavaznost": "jedeš na jednu tr. skupinu"
-  },
-  {
-    "id": "MEhPFxyVlxuIEIpUoJmV",
-    "kod": "Vp=0",
-    "loko": "843",
-    "nazev": "Není navolena požadovaná rychlost",
-    "popis": "V režimu ARR není navolená rychlost – výkon 0.",
-    "postup": "1. Navol požadovanou rychlost v ARR.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "MpfpVedmqaccirq9m8pO",
-    "kod": "MĚCH",
-    "loko": "843",
-    "nazev": "Uchází vzduch u měchů vypružení",
-    "popis": "Nejčastěji nečistota v napouštěcím ventilu měchu (za ocelovou narážecí deskou).",
-    "postup": "1. Klíčem 13 povol táhlo napouštění, na spodním konci vyšroubuj matici a táhlo vysuň.\n2. Několikrát s táhlem zahýbej nahoru a dolů – nečistota se většinou uvolní.\n3. Táhlo nasaď zpět. POZOR: neotáčej s ním a neměň jeho délku – změnila by se výška nárazníků a nápravové tlaky.",
-    "zavaznost": "jedeš"
-  },
-  {
-    "id": "NONVQUIYxOouMMcTcbGw",
-    "kod": "Směr",
-    "loko": "843",
-    "nazev": "Nejde přestavit směr, není ruo",
-    "popis": "Porucha směrového válce nebo sepnuté relé KA 22.",
-    "postup": "1. Zkusit manuálně přestavit směr. Pokud to funguje, podložit a jedeš. Může to být doprovázeno silným únikem vzduchu – prasklá membrána v EP ventilu.\n2. Zůstalo sepnuté relé KA 22. Je to relé, které spíná při rychlosti větší než 5 km/h a blokuje přestavení směru, pokud vůz jede. Relé je umístěno ve skříni s elektronikou rychloměru a Deugry (hasicí zařízení) nad brzdovou skříní v malém nástupním prostoru, vlevo od vany Deugry. Je tam pouze jedno telefonní relé – KA 22.\n3. Vytáhnu relé KA 22 ven – odpadne blokovací relé směru KR 15 a povolí přestavení směru při klidu vozidla. Signál pro sepnutí relé KA 22 jde z rychloměru.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "OWAMYRQ4c3BmU8BxhWAb",
-    "kod": "1TS",
-    "loko": "843",
-    "nazev": "Jedna trakční skupina nejede (bez hlášení)",
-    "popis": "Nejsou ampéry a otáčky se nezvyšují, displej nic nehlásí, všechny stykače i relé sepnuly.",
-    "postup": "1. Okamžitá náprava: SV8 přepni z „R“ do „P“ – 843 jede.\n2. Příčina bývá vadná karta YKS 12 v GM 15 (horní analogová vana, první zleva), kterou SV8 v „P“ přemostí.\n3. Jiná známá příčina: vadné čidlo skluzu US 1 – regulátor stáhne výkon bez hlášení (signál Iso na obrazovce „pohon“ vpravo dole).",
-    "zavaznost": "jedeš na jednu tr. skupinu"
-  },
-  {
-    "id": "OeCS6RqIW2pYTMXt8unA",
-    "kod": "PŘEPRAVA",
-    "loko": "843",
-    "nazev": "Přeprava nečinného MV 843",
-    "popis": "Postup pro přepravu (odtah) nečinného 843 za pomocným vozidlem. Bez propojeného napájecího potrubí nejdou dveře ani vypružení – max. 80 km/h, nelze s cestujícími.",
-    "postup": "1. Uzavři kohout BSE / HP pod brzdičem BSE (levý).\n2. S NAPĚTÍM baterie: ovladač přídavné brzdy do O2 (odbrzděno), při zapnutém řízení zruš parkovací brzdu (HJP do BE + tlačítko – 5 km/h).\n3. BEZ NAPĚTÍ baterie: utrhni plombu a uzavři žlutý kohout VZ na 1. st. pod oknem; uzavři kohout přídavné brzdy (motýlek na panelu č. 1) a odvětrej větev přídavné brzdy stlačením jádra cívky EPV YV71 na panelu 1 (kontrola na manometru).\n4. Zavři kohoutky parkovací, doplňkové a přídavné brzdy.\n5. Spoj HP i NP s pomocným vozidlem. Nelze-li propojit NP, otevři kohout HP / NP do svislé polohy (motýlek na vzduchovém panelu č. 2).\n6. Proveď úplnou zkoušku brzdy. POZOR – bez propojení NP nebo otevření kohoutu HP / NP vůz NEBRZDÍ!\n7. Bez propojeného NP nejdou dveře ani vzduchové vypružení – max. 80 km/h, nelze provozovat s cestujícími.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "PraUBFPCxJCvmASLpKBg",
-    "kod": "IPO1, IPO2",
-    "loko": "843",
-    "nazev": "Tlak oleje – STOP",
-    "popis": "Tlak mazacího oleje pod 0,6 bar – diesel samočinně stopne (relé KR 173/273, čidla BP 102/202). Stopne jen postižený diesel.",
-    "postup": "1. Postižený diesel nech stát a jeď na druhou TS.\n2. Do obvodu relé KR 173 (273) nezasahuj a relé nevytahuj – hrozí havárie dieselu!",
-    "zavaznost": "jedeš na jednu tr. skupinu"
-  },
-  {
-    "id": "RYwPKu791NmkgCgKcJkg",
-    "kod": "IFV1, IFV2, IFO1, IFO2",
-    "loko": "843",
-    "nazev": "Zanesený filtr vzduchu / oleje",
-    "popis": "Podtlak na vzduchovém filtru nad 0,6 bar (IFV) nebo na olejovém filtru nad 0,55 bar (IFO).",
-    "postup": "1. Informativní hlášení; zmizí, když pomine příčina.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "ReGUowbLWAyKwHo4TpW5",
-    "kod": "BSE NEBRZDÍ",
-    "loko": "843",
-    "nazev": "Provozní brzdění nesnižuje tlak v HP",
-    "popis": "V poloze provozního brzdění neklesá tlak v průběžném potrubí a vůz nebrzdí. Častá závada – zadřený (přehřátý) EPV provozního brzdění na DAKO BSE.",
-    "postup": "1. Brzdi rychlobrzdou, nebo kohoutem postupného vypouštění HP pod oknem vpravo na stanovišti.\n2. Pro další jízdu použij nouzové ovládání brzdiče DAKO BSE (přestavovač E/N do N, viz samostatný postup).\n3. Nahlas závadu.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "S20zd3qBaNnYOyS1Qvzs",
-    "kod": "!PTS",
-    "loko": "843",
-    "nazev": "Porucha protismyku",
-    "popis": "Protismyk se nezapnul.",
-    "postup": "1. Informativní hlášení; zmizí, když pomine příčina.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "S4CpCP0zGPCIFFQQtznL",
-    "kod": "!KOM",
-    "loko": "843",
-    "nazev": "Vysoká teplota kompresoru",
-    "popis": "Teplota kompresoru vyšší než 105 °C.",
-    "postup": "1. Informativní hlášení; zmizí, když pomine příčina.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "T2Wa0dcDbflOg6SVCbCe",
-    "kod": "Rele",
-    "loko": "843",
-    "nazev": "Přehled důležitých relé",
-    "popis": "Výpis všech nejdůležitějších relátek.",
-    "postup": "171, 271 – sdružené poruchy dieselu\n173, 273 – tlak oleje\n174, 274 – nízká hladina vody\n176, 276 – teploty dieselu\n177, 277 – vodní čerpadlo\n178, 278 – ventilace TM\n179, 279 – nouzový stop\n103, 104 – negace utrálu",
-    "zavaznost": "info"
-  },
-  {
-    "id": "Tx3ecdep3tWIaFaVPYkq",
-    "kod": "ZemS",
-    "loko": "843",
-    "nazev": "Zemní spojení baterie",
-    "popis": "Zemní spojení v řídicích obvodech.",
-    "postup": "1. Informativní hlášení; zmizí, když pomine příčina.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "U4PeT5dXCck3PIVitEAc",
-    "kod": "DOPLŇKOVÁ",
-    "loko": "843",
-    "nazev": "Do brzdových válců nabíhá okamžitě plný tlak",
-    "popis": "Při brzdění jízdní pákou (ARR i ruční řízení) okamžitě naběhne plný tlak do válců – porucha doplňkové brzdy (kontakty EPV).",
-    "postup": "1. Doplňkovou brzdu vypni a znovu zapni, naplň potrubí a zkus zabrzdit.\n2. Opakuje-li se, vypni doplňkovou brzdu v brzdovém rozvaděči otočením ventilu a pokračuj bez ní.\n3. Při trvalé závadě vůz odstav do dílny.",
-    "zavaznost": "jedeš"
-  },
-  {
-    "id": "UiI9ne7i5QDgfTEMIBKl",
-    "kod": "943 VYPNUTÍ",
-    "loko": "843",
-    "nazev": "Řídicí vůz 943 se vypne a zabrzdí",
-    "popis": "Celý řídicí vůz je bez napětí, otevřený VZ, nejde el. závěr brzdy – nelze naplnit HP ani odbrzdit. Známá příčina: nejde stabilizátor Melcher 48/24 V (napájí DPV), takže nesepne stykač baterií.",
-    "postup": "1. Zkus znovu zapnout spotřebu / baterie. Nouzové sepnutí spotřeby: 5× za sebou zmáčkni tlačítko spotřeby.\n2. Na stykači připojení baterií (vpravo dole, modrý pruh) zkus zatlačit na modrý pruh – Melcher se může rozběhnout.\n3. Nejde-li: v pultu zavři oba kohouty DAKO BSE a žlutý kohout VZ pod oknem.\n4. Pravý černý motýlek pod třemi EPV dej svisle (zavřeno) a zmáčkni jádro pravého EPV YV 71 – vůz odbrzdí a dál průběžně brzdí.\n5. Domluv se s výpravčím.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "UnMDv1Wx1PsRjAvT8eNs",
-    "kod": "STOPMAGNET",
-    "loko": "843",
-    "nazev": "Motor nejde stopnout",
-    "popis": "Diesel nejde stopnout tlačítkem ze stanoviště – nejspíš vypadlé táhlo stopmagnetu na straně pod vstřikovacím čerpadlem.",
-    "postup": "1. Kombinačkami ručně otoč šroub se závlačkou na bloku čerpadla do koncové polohy – diesel stopne.\n2. Nahlas závadu.",
-    "zavaznost": "jedeš"
-  },
-  {
-    "id": "UnOqUIdK5cM3XKOLqDQL",
-    "kod": "tBS, tCS",
-    "loko": "843",
-    "nazev": "Tlak za rozvaděčem tBS nebo tCS",
-    "popis": "Nízký tlak vzduchu v hlavním potrubí.",
-    "postup": "1. Zavedeme nízkotlaké přebití 5,4 bar (HJP do „J“), tlačítko drž alespoň 5 s.\n2. Přepnu displej na obrazovku CRV a vyhledám kolonky „tBS“ a „tCS“, kde nesmí být hvězdičky (*) v Souhlase.\n3. Jsou-li hvězdičky (stačí i jedna), nedošlo k rozepnutí tlakových spínačů tBS = SP 9 = 2,5 bar nebo tCS = SP 10 = 0,3 bar. Pak je možno na čele SP 9 nebo SP 10 otočit čelním stavěcím šroubem doprava asi o 1 otáčku (tím se zvýší spínací tlak) a tlakový spínač dříve rozepne.\n4. Kontrola: na displeji v CRV zmizí hvězdičky u kolonek „tBS“ a „tCS“. Pokud tam už nejsou, 843 jede.\n5. Nepodaří-li se spínače opravit, přepni regulátor do PORUCHY (nouzový provoz) a zkontroluj odbrzdění samočinné brzdy.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "UojdkV8UaauhGDbk2vp2",
-    "kod": "DVEŘE ZAVŘENÍ",
-    "loko": "843",
-    "nazev": "Zavření dveří jinak než ovladačem",
-    "popis": "Uzavření dveří při stojící soupravě přes rychloměr.",
-    "postup": "1. Na rychloměru zadej kód 011357.\n2. Stiskni šipku vpravo.\n3. Navol rychlost na rychloměru.\n4. Volbu zruš tlačítkem jízda „J“.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "UsLP2ae0mR7QnrHf5hDg",
-    "kod": "START NOUZOVÝ",
-    "loko": "843",
-    "nazev": "Nouzové startování motoru",
-    "popis": "Start při slabé baterii.",
-    "postup": "1. Baterie by neměly klesnout pod 20 V.\n2. Zajisti stopák (klín stopmagnetu), nastartuj motor, případně přes stykač.\n3. Pak nastartuj druhý motor a zkontroluj dobíjení.\n4. Klín stopmagnetu nezapomeň vytáhnout.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "VYr7qmHxUocLeIKBkZuJ",
-    "kod": "KVZ1, KVZ2",
-    "loko": "843",
-    "nazev": "Teplota nasávaného vzduchu – výpadek výkonu",
-    "popis": "Omezení nebo úplný výpadek výkonu jedné TS, ampérmetr kolísá 0–50 A nebo ukazuje nic. Bývá to uvolněné čidlo teploty sání pod motorem (projevuje se při otřesech).",
-    "postup": "1. Zvenku pod motorem dotáhni koncovku čidla sání, případně ho vyšroubuj a znovu dotáhni.\n2. Nejde-li dotáhnout, dojeď na druhou TS.",
-    "zavaznost": "jedeš na jednu tr. skupinu"
-  },
-  {
-    "id": "VmSg8WP1Ww9I1lTN0kMp",
-    "kod": "CIZÍ ZDROJ",
-    "loko": "843",
-    "nazev": "Start dieselu z cizího zdroje",
-    "popis": "Start při vybité baterii pomocí vnějšího zdroje napětí.",
-    "postup": "1. Vnější napětí přiváděj i po startu, dokud nenaroste nabíjecí proud (regulátor buzení reaguje se zpožděním).\n2. Kolísání napětí (měřidla, osvětlení) je způsobeno připínáním motorů ventilátorů TM – není to porucha.\n3. Pro dobíjení v depu lze použít vestavěný dobíječ (zásuvka 230 V u pojistkové skříně).",
-    "zavaznost": "info"
-  },
-  {
-    "id": "Vpxi5apqqd06zB5JsXZb",
-    "kod": "tGS",
-    "loko": "843",
-    "nazev": "Nenapájená přídavná brzda",
-    "popis": "Přídavná brzda není v pohotovosti – nespíná tlakový spínač SP1 (2,5 bar). Výkon 0, volnoběh.",
-    "postup": "1. Zkontroluj tlak pro přídavnou brzdu.\n2. Tlakový spínač SP1 je v brzdovém rozvaděči na horní brzdové desce.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "YAT6Ab0nNO924ofx5Wit",
-    "kod": "KVY1, KVY2, KVZ, KVO, POL3",
-    "loko": "843",
-    "nazev": "Korekce výkonu",
-    "popis": "Regulátor snižuje výkon: teplota výfuku nad 650 °C (KVY), teplota sání nad 60 °C (KVZ), teplota chladicí kapaliny nad 98 °C (KVO), tlak oleje pod 1,5 bar (POL3 – výkon 60 %).",
-    "postup": "1. Výkon se sníží automaticky; zmizí, když pomine příčina.\n2. Sleduj teploty a tlak oleje, při růstu viz TVO, TOL1, POL.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "YnrjCFHxXFJtM7Rs6J3v",
-    "kod": "KR114, UTRÁL",
-    "loko": "843",
-    "nazev": "Nejdou přiutrálovat motory z řídicího vozu (943)",
-    "popis": "Po přechodu z 843 na řídicí vůz nejdou utrály.",
-    "postup": "1. Na motorovém voze otevři skříň (rozvaděč vlevo na 1. st.) a najdi relé předvolby jízdy KR 114 a KR 214.\n2. Propiskou zmáčkni modré čudlíky na relé – tím sepnou.\n3. Vrať se na řídicí vůz – mělo by to jet. Vytažení relé nepomůže!",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "ZBDs6VtomJhD17GtjhLR",
-    "kod": "POS1, POS2",
-    "loko": "843",
-    "nazev": "Porucha stavěče",
-    "popis": "Porucha stavěče.",
-    "postup": "1. Funkčnost motoru stavěče MR101 (201).\n2. Funkčnost polohového potenciometru R135 (235).\n3. Přítomnost signálu v regulátoru GM-15 (jednotka YIN11).\n4. Funkčnost relé KR157, 158 (257, 258), KR140 (240).",
-    "zavaznost": "jedeš na jednu tr. skupinu"
-  },
-  {
-    "id": "ZOz2HJyJbikV4T9xttKE",
-    "kod": "START, STUDENÝ",
-    "loko": "843",
-    "nazev": "Start při studených dieselech (voda 0–10 °C)",
-    "popis": "Postup startu při nízké teplotě chladicí vody.",
-    "postup": "1. Zapni naftové topení do polohy „Temperování motoru“ (nejmenší zatížení baterie).\n2. Ohřeje se jen 1. motor – počkej na 10–15 °C a nastartuj ho.\n3. Počkej, až se nafouká vzduch a otevřou se ventily k 2. motoru; až má 2. motor 10–15 °C, nastartuj ho.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "Zplv3BlKTaqp0YoQ0B3w",
-    "kod": "!DVE, DNZ",
-    "loko": "843",
-    "nazev": "Porucha dveří / dveře nezajištěny",
-    "popis": "Porucha některého počítače dveří (!DVE) nebo nezajištěné dveře (DNZ).",
-    "postup": "1. Zkontroluj a zajisti dveře.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "a7hx5VFi4bazx9aOKGHY",
-    "kod": "ITD1, ITD2",
-    "loko": "843",
-    "nazev": "Sdružená porucha – teplota vody, tlak oleje",
-    "popis": "Lokomotiva nejede, nejde vymáčknout tlačítkem poruch. Dojde k odpojení utrálu, při nízkém tlaku oleje diesel stopne.",
-    "postup": "1. Nechat vychladit jízdou pouze se zdravým dieselem (možno zapnout trvalé chlazení dieselů).\n2. Došlo-li ke stopnutí dieselu, po chvilce nastartovat, trochu pohonit v „dieselu“, sepne tlakový spínač oleje, přiutrálovat a jedu.\n3. Lze také špatnou sondu vyzkratovat – na displeji teplot se objeví 0 °C nebo v YHV8 zhasne kontrolka přehřátí To, Tv.\n4. Při opakování je možno vytáhnout relé KR 176 pro ITD1 nebo KR 276 pro ITD2 (relé v trakčním rozváděči). Potom jsme zodpovědní za teploty i tlak oleje – pokud je porucha jen v indikaci.\n5. Někdy je nutno pro dojetí vytáhnout i relé KR 173 nebo KR 273 v trakčním rozváděči – pro nízký tlak oleje (pokud je vadný vysílač tlaku oleje).\n6. Závada u jednoho motoru odpojí utrály u obou motorů!\n7. Sdružená porucha: tlak oleje < 1 bar, teplota oleje > 125 °C, teplota chladicí kapaliny > 102 °C. Zásah poznáš na kartě YHV8 motoru A nebo B.\n8. Jsou-li hodnoty na obrazovce v pořádku, zjisti, který motor odpojuje utrály, a podle YHV8 najdi vadné čidlo.\n9. Zkontroluj konektor čidla a relé KR 176/276 v TR, nebo vadný motor stopni a jeď na druhý.\n10. Skutečně vysoké teploty: požaduj vyčištění chladiče. Nízký tlak oleje může způsobit netěsná příruba olejové trubky nad sacím košem (přisávání vzduchu).",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "aODW8Y2QP016Ym4vYDU4",
-    "kod": "SONDA ZKRAT",
-    "loko": "843",
-    "nazev": "NESCHVÁLENÁ MANIPULACE – náhrada / zkrat sondy teploty (ITD)",
-    "popis": "Při vadné sondě teploty, která falešně hlásí ITD.",
-    "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Místo sondy teploty připoj přípravek asi 100 Ω (odpovídá asi 90 °C),\n3. nebo vadnou sondu vyzkratuj – na displeji se objeví 0 °C nebo v YHV8 zhasne kontrolka přehřátí To/Tv.\n4. Teplota pak není hlídána – sleduj ji jinak, při skutečném přehřátí hrozí havárie.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "avBQzD8TbNxIPN0tepmA",
-    "kod": "SVĚTLA",
-    "loko": "843",
-    "nazev": "Nesvítí poziční světla při běžících motorech",
-    "popis": "Při stopnutých motorech svítí. Vadný stabilizátor napětí A32, A33 (strop velkého nástupního prostoru u vyrovnávací nádrže) – spálená dioda.",
-    "postup": "1. Pomoc na trati: na A32 a A33 vytáhni vodiče „+S“ – stykač nesepne a poziční světla svítí (bez stabilizace).",
-    "zavaznost": "jedeš"
-  },
-  {
-    "id": "aylXOdhy6R3ZCHdWrl4K",
-    "kod": "BVS, xBC, xBD, pBC, PBD, zBC",
-    "loko": "843",
-    "nazev": "Přerušení / průraz / zkrat na kartě BVS",
-    "popis": "Porucha výkonového spínače v bloku BVS v CRV nebo DPV.",
-    "postup": "1. Vypni vypínače CRV a DPV.\n2. Vadnou kartu BVS nahraď třetí kartou BVS v DPV – ovládá jen sklápění zrcátek, takže lze zaměnit s kteroukoliv z ostatních pěti (nepůjde jen sklápění zrcátek).",
-    "zavaznost": "info"
-  },
-  {
-    "id": "beVPKrBaY70StM8WpvgJ",
-    "kod": "tHS",
-    "loko": "843",
-    "nazev": "Zabrzděno přídavnou brzdou",
-    "popis": "Vůz je zabrzděn přídavnou brzdou.",
-    "postup": "1. Odbrzdi přídavnou brzdu.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "bjB2fAkdEia67sPifLGh",
-    "kod": "KR173, KR273",
-    "loko": "843",
-    "nazev": "NESCHVÁLENÁ MANIPULACE – vytažení relé tlaku oleje",
-    "popis": "Vytažení relé tlaku oleje KR 173 / KR 273 v TR při vadném vysílači tlaku oleje. Příručka to výslovně zakazuje – je to poslední ochrana dieselu, hrozí havárie.",
-    "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Pouze při jisté poruše indikace (vadný vysílač tlaku), ne při skutečném poklesu tlaku.\n3. Vytáhni KR 173 (1. diesel) nebo KR 273 (2. diesel) v TR – otevřením TR stopnou diesely.\n4. Diesel pak není chráněn proti nízkému tlaku oleje – sám hlídej tlak oleje na displeji.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "cBVUD2VrUW23w4dxynbY",
-    "kod": "DVY, dtV1, dtV2",
-    "loko": "843",
-    "nazev": "Rozdíl teplot výfukových plynů",
-    "popis": "Rozdíl teplot výfuku obou řad válců větší než 70 °C – jen upozornění. Příčina: porucha spalování.",
-    "postup": "1. Informativní hlášení, nahlas poruchu.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "cjicHYKLjFe6E7yOlagC",
-    "kod": "PVT1, PVT2, PVTM1, PVTM2",
-    "loko": "843",
-    "nazev": "Porucha ventilace trakce",
-    "popis": "Trakční motory pracují, ale nejsou chlazeny nuceným chlazením. Za určitou dobu by došlo k přehřátí trakčních motorů a jejich poškození.",
-    "postup": "1. I za jízdy vlaku: jízdní páku dáme do Výběhu, směrovou páku do polohy „X“ a pod oknem vymáčkneme červené tlačítko sdružené poruchy. Potom zkusíme znovu přiutrálovat, dáme Směr a do Jízdy. Jede-li to, byla to náhodná porucha ventilace trakce. Jestli se to opakuje, např. „PVT 1“: směrovou páku do polohy „X“, jízdní páku do Výběhu a I. trakční skupinu odutrálujeme bílým tlačítkem. I. diesel pak bude jen na volnoběhu, II. diesel přiutrálujeme zeleným tlačítkem a jedeme pouze na II. el. trakci.\n2. Je-li čas v žst., zjistíme, jestli se otáčí el. motory chlazení trakčních motorů I. trakce (přiutrálujeme I. trakci, dáme na chvíli, cca 3 s, jízdní páku do Souhlasu, tím se roztočí el. motory chlazení trakčních motorů, a podíváme se u 1. a 2. nápravy, jestli se točí el. motory ventilátorů chlazení TM). Nyní lze přepnout přepínač „SV 8“ z polohy „R“ do polohy „P“ – porucha (Nouze). Tím se zbavíme vadných indukčních čidel i vadných el. karet v regulátoru ČKD. El. motory ventilace trakce se připojí paralelně k napájecí síti 48 V a po sepnutí el. trakce chladí na max. výkon bez ohledu na vadná ind. čidla nebo el. karty.\n3. Nyní jedeme dále v režimu „P“ Nouze, tedy platí zásady: neukazuje ručka Tahu, stojí uprostřed. Parkovací brzda je trvale zabrzděna (nelze klasicky EDB + minus), musíme přídavnou brzdou zabrzdit až do aretované polohy a potom odbrzdit, tím se odparkuje i parkovací brzda – jinak to neodparkujete! Asi budou potíže s volnoběžnými otáčkami. Z řídicího vozu není možná jízda na nouzi.\n4. Jen v EDB: vypni EDB a pokračuj.\n5. Jen u jedné TS v jízdě: odutráluj vadnou TS, jeď na schopnou. Kontroluj KM 171, 172, 173 / KM 271, 272, 273, jističe, točení ventilátorů a čidla (karty YVZ1 – spodní dvě LED).\n6. U obou TS: zkontroluj stykače KM 70, 74, když nespínají, klidové doteky KM 71, 75 a kontakty relé KR 9 a KR 21.\n7. Ventilátory po odpadu výkonu dobíhají asi 30 s – to je chvíle na kontrolu, zda se točí (u 1. a 2. nápravy, plíšek L). Čidlo lze ověřit: po stažení zelené hadičky musí LED pulzovat podle plíšku.\n8. Nesmí být poškozený kabel k čidlu – pak nepomůže nic.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "dBdLZ2lAcGB6IBnnncqN",
-    "kod": "IPE",
-    "loko": "843",
-    "nazev": "Přetížení EDB",
-    "popis": "Brzdný proud vyšší než 560 A – volnoběh a neutrál obou TS. Relé KU 21 (se západkou) a KU 22 jsou v levém horním rohu TR.",
-    "postup": "1. V TR odblokuj západku relé KU 21.\n2. Při opakování vypni EDB spínačem na HR (st. A); KU 21 je přesto nutné vybavit.\n3. Brzdová váha se nemění. Na výkon jen po nezbytně nutnou dobu do opravy (ČD V2, příloha 9).",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "eeUXbYJYzX8u4Zccndg0",
-    "kod": "SMER",
-    "loko": "843",
-    "nazev": "Není navolen směr",
-    "popis": "Není navolen směr směrovou pákou – výkon 0.",
-    "postup": "1. Navol směr směrovou pákou.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "fIECIZhqO1mY4NJ4BgEA",
-    "kod": "NSTP",
-    "loko": "843",
-    "nazev": "Na 943 stopnou motory při aktivním stanovišti",
-    "popis": "Řídicí vůz samovolně posílá do motorového vozu nouzový stop.",
-    "postup": "1. Na motorovém voze v CRV zkontroluj řádek NSTP – nesmí tam být hvězdička.\n2. Na řídicím voze shoď jistič spotřeby.\n3. Na motorovém voze shoď baterie a motory znovu nastartuj.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "fgkP83dlWVrfnGn6LRQ5",
-    "kod": "IKS",
-    "loko": "843",
-    "nazev": "Dveře trakčního rozvaděče – STOP",
-    "popis": "Otevřený vstup do TR (koncové spínače SQ 5, 6, 7) – stopnou oba diesely.",
-    "postup": "1. Zavři a zajisti všechny vstupy do TR: velké dveře od st. A, dvířka pod signalizačním panelem a vstup z WC (pozor na přebalovací pult).\n2. Diesely znovu nastartuj.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "gTzszk399KA0If68odFf",
-    "kod": "VÝFUK DISPLEJ",
-    "loko": "843",
-    "nazev": "NESCHVÁLENÁ MANIPULACE – Teplota výfukových plynů – DISPLEJ",
-    "popis": "Vykrácení vadného čidla (teplota výfukových plynů, okruh DISPLEJ) propojením dvou svorek na svorkovnici nad sklem na boku trakčního rozvaděče. Propoj vždy jen dvojici svorek příslušné trakční skupiny.",
-    "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Svorkovnice je nad sklem na boku trakčního rozvaděče.\n3. TS I (1. diesel) – čidlo BT104:  propoj svorky  ▶ 525 ◀ ═ ▶ 527 ◀\n4. TS II (2. diesel) – čidlo BT204:  propoj svorky  ▶ 573 ◀ ═ ▶ 575 ◀\n5. Výsledek: na displeji se u této skupiny ukáže 0 °C – teplotu pak nevidíš, sleduj motor jinak.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "gVYixWWDcXAKFYBmJoCZ",
-    "kod": "WEBASTO",
-    "loko": "843",
-    "nazev": "Webasto netopí",
-    "popis": "Topení zhasíná, kouří, nesvítí kontrolka plamene (při dostatku vody ve vyrovnávací nádrži).",
-    "postup": "1. Spouštět topení s otevřenou hlavou je ZAKÁZÁNO – nebezpečí výbuchu!\n2. Sundej kulatý kryt (6 šroubů), na pravé straně spalovací hlavy povol šroub a hlavu odklop doleva.\n3. Vytáhni elektrody a talířek se sklíčkem, vyčisti sklíčko a fotobuňku.\n4. Hlavu zavři a zajisti, nasaď kryt. Zkontroluj i filtr nafty (asi metr vlevo od Webasta v plechové krabici).\n5. Nepomůže-li čištění, přepni topení do „TOPENÍ – NOUZOVÁ REGULACE“.",
-    "zavaznost": "jedeš"
-  },
-  {
-    "id": "ghjgTbHt9u0oucXJ1JaZ",
-    "kod": "SUŠIČKA",
-    "loko": "843",
-    "nazev": "Porucha sušičky vzduchu",
-    "popis": "Slyšitelný únik vzduchu z odkalovacího ventilu sušičky – může být tak velký, že ho kompresor nestačí doplnit.",
-    "postup": "1. Ověř, že vzduch opravdu uniká z odkalovacího ventilu sušičky.\n2. Na tělese sušičky přestav táhlo zprava doleva do polohy BYPAS ON.\n3. POZOR: sušička je vyřazená, vzduch jde do hlavních vzduchojemů nevysušený – častěji ručně odkaluj (hlavně v zimě).",
-    "zavaznost": "jedeš"
-  },
-  {
-    "id": "gpR407EmQzn4Zf0eyN1b",
-    "kod": "ZKR1, ZKR2",
-    "loko": "843",
-    "nazev": "Zkrat trakce",
-    "popis": "Některý ze zkratů ZKI, ZU, ZKB, ZKA (viz diagnostika DgTr) – volnoběh.",
-    "postup": "1. Informace z tabulky poruch; zmizí, když pomine příčina.\n2. Podrobně: ZKA (AZI > 4900 – vadné čidlo proudu/napětí), ZBK (budicí proud > 470 A po > 2 s – trakční usměrňovač GU 101/201 nebo čidlo UA 105), ZKU (napětí za usměrňovačem > 1000 V – buzení alternátoru), ZKI (kotevní proud TM > 1000 A – zkrat v trakčním motoru). Na trati řešitelné jen jízdou na druhou TS, nahlas poruchu.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "h1xDOnc9z7wB33IOCulK",
-    "kod": "DISPLEJ",
-    "loko": "843",
-    "nazev": "Nerozsvítí se displej, trvale svítí červené tlačítko",
-    "popis": "Není napájení displeje, nefunguje DPV ani CRV. SV8 nepomůže.",
-    "postup": "1. Poklepej na stykač napájení displeje – je pod DPV vedle stykače kompresoru.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "hzGlSB37jX26LntK7Z11",
-    "kod": "JS",
-    "loko": "843",
-    "nazev": "Jízda není skutečná (JS)",
-    "popis": "Hlášení „jízda není skutečná“.",
-    "postup": "1. Shoď řídicí vůz do baterií a shoď jistič Start/Stop.\n2. Přebij HP a natáhni EDB.\n3. Zdvoj UIC kabely.\n4. Na motorovém voze zmáčkni propiskou modré čudlíky na KR 114 a KR 214.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "ijed0gcQvLu0iLvcsuDb",
-    "kod": "D1, PODVOZEK",
-    "loko": "843",
-    "nazev": "Vyřazení brzdy jednoho podvozku (ventily DAKO D1)",
-    "popis": "Vedle vzduchového panelu č. 1 (malý nástupní prostor) jsou dva ventily DAKO D1, které plní brzdové válce podvozků.",
-    "postup": "1. Kohoutem u ventilu D1 lze uzavřít vzduch k brzdovým válcům jednoho nebo druhého podvozku.\n2. Na panelu č. 1 musí být za provozu otevřené kohouty brzd doplňkové, parkovací a přídavné (motýlky svisle).\n3. Je-li vůz tažen bez vzduchu v hlavních jímkách (nepropojené žluté hadice), musí být kohout HP / NP na panelu č. 2 otevřen – jinak vůz nebrzdí.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "j3ARbWYZscfeMdsE0kfW",
-    "kod": "SVORKY, SVORKOVNICE",
-    "loko": "843",
-    "nazev": "NESCHVÁLENÁ MANIPULACE – přehled svorek čidel",
-    "popis": "Přehled všech svorek pro vykrácení čidel teploty na svorkovnici nad sklem na boku trakčního rozvaděče. Propoj vždy jen dvojici svorek příslušné trakční skupiny.",
-    "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. DISPLEJ – teplota vody:  TS I ▶ 512 ═ 513 ◀ (BT103)   |   TS II ▶ 560 ═ 561 ◀ (BT203)\n3. DISPLEJ – teplota oleje:  TS I ▶ 514 ═ 515 ◀ (BT101)   |   TS II ▶ 562 ═ 563 ◀ (BT201)\n4. DISPLEJ – teplota výfukových plynů:  TS I ▶ 525 ═ 527 ◀ (BT104)   |   TS II ▶ 573 ═ 575 ◀ (BT204)\n5. DISPLEJ – teplota plnicího vzduchu:  TS I ▶ 529 ═ 530 ◀ (BT106)   |   TS II ▶ 577 ═ 578 ◀ (BT206)\n6. POČÍTAČ YHV8 – teplota vody (Tv):  TS I ▶ 543 ═ 544 ◀ (BT107)   |   TS II ▶ 591 ═ 592 ◀ (BT207)\n7. POČÍTAČ YHV8 – teplota oleje (To):  TS I ▶ 516 ═ 517 ◀ (BT102)   |   TS II ▶ 564 ═ 565 ◀ (BT202)\n8. Displej: ukáže 0 °C, teplota se nezobrazuje. Počítač YHV8: vyřadí ochranu ITD – hrozí havárie dieselu!",
-    "zavaznost": "info"
-  },
-  {
-    "id": "kt74KMUhvFx0qLjP4CmR",
-    "kod": "VODA DOPLNĚNÍ",
-    "loko": "843",
-    "nazev": "Doplnění chladicí kapaliny",
-    "popis": "Pod vyrovnávací nádrží (strop velkého nástupního prostoru) jsou 4 kohouty: dva větší k okruhům SM A a SM B (za provozu otevřené), dva menší – odvzdušnění a přepad (za provozu zavřené).",
-    "postup": "1. Tlakově: hrdlo + otevři kohout za hrdlem + společný kohout (je jen jeden, na levé straně) + kohout pod vyrovnávací nádrží + odvzdušnění a přepad. Odvzdušnění a přepad potom zavři.\n2. Ručním čerpadlem (menší množství): otevři kohout u čerpadla + společný kohout. Odvzdušnění a přepad otvírat nemusíš.\n3. Při úniku: vypni SA 50 v HR na 1. st. (rychlé rozdělení okruhů), zjisti netěsný okruh a zavři k němu kohout pod vyrovnávací nádrží.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "l3hsF8xziZpSHzwKq4a7",
-    "kod": "BH1, BH2",
-    "loko": "843",
-    "nazev": "Blok ovládání chlazení dieselů",
-    "popis": "Bloky BH jsou v TR vpravo nahoře, dole svítí zelená (napájení) a žlutá (povel ke chlazení) LED. Nesvítí-li zelená, je prasklá pojistka 0,5 A – ventilátor pak běží jen na střední otáčky.",
-    "postup": "1. V teplém počasí přepni za sklem SA 51 na ruční chlazení.\n2. Výměna pojistky: vyloupni dvě krytky nahoře, povytáhni tištěné spoje, pojistka je na předním (dát 0,8 A, snese i 1 A).\n3. Chlazení blokuje i relé požáru KR 69 (při požáru vypíná chlazení).",
-    "zavaznost": "jedeš"
-  },
-  {
-    "id": "lj4yMQi9IE7C5KAM5o9v",
-    "kod": "DVEŘE",
-    "loko": "843",
-    "nazev": "Zlobí otvírání dveří",
-    "popis": "Dveře se neotvírají spolehlivě.",
-    "postup": "1. Otoč ovládáním dveří o 360°.\n2. Zkontroluj, povol, případně vyměň mezivozové (MZ) kabely.",
-    "zavaznost": "jedeš"
-  },
-  {
-    "id": "mAAW6Cl2vkQ5dr4gWTcC",
-    "kod": "IPC1, IPC2",
-    "loko": "843",
-    "nazev": "Vodní čerpadlo – STOP",
-    "popis": "Otáčky vodního čerpadla pod 95/min – diesel stopne (asi po 20 s) a znovu nenastartuje. Na GM 15 (horní vana, 5. karta zleva) svítí LED „NV“.",
-    "postup": "1. Zkontroluj řemen náhonu vodního čerpadla.\n2. Zkontroluj čidlo otáček čerpadla BR 102 (202) u plechového kříže – bývá povolené nebo uražené. Přiblížíš-li kov, musí svit červené LED na čidle pohasínat.\n3. Pomoc na trati: vytáhni relé KR 177 (KR 277) v TR, spodní řada telefonních relé (177 šesté zprava, 277 páté zprava).\n4. Pozor: pak se nehlídá oběh vody – sleduj teplotu vody!",
-    "zavaznost": "jedeš na jednu tr. skupinu"
-  },
-  {
-    "id": "maOZKcXymwgujmnhLrLZ",
-    "kod": "SKL1, SKL2",
-    "loko": "843",
-    "nazev": "Skluz",
-    "popis": "Skluz nebo smyk – regulátor snižuje výkon.",
-    "postup": "1. Snížení výkonu je automatické; zmizí, když pomine příčina.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "nr5zkxtGGKCUuTvNI5wB",
-    "kod": "ICO",
-    "loko": "843",
-    "nazev": "Chybná manipulace (SV7 Bo–BoBo)",
-    "popis": "Přepínač SV7 je v poloze BoBo a oba diesely mají utrál – pohon nedovolí jízdu na 4 TM z jednoho agregátu.",
-    "postup": "1. HJP do „Výběh“.\n2. Jedné TS uděl neutrál, nebo vrať SV7 do základní polohy Bo.\n3. V poloze BoBo smí mít utrál jen jedna TS.\n4. Hlášení se občas objeví i bez chyby obsluhy při spínání relé KR 23 (relé brzdy).",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "pG4LQ7V5ykKhVfanLrvK",
-    "kod": "!CER, !VEN",
-    "loko": "843",
-    "nazev": "Porucha čerpadla / ventilátoru topení",
-    "popis": "Porucha oběhového čerpadla topení (!CER) nebo ventilátoru topení (!VEN).",
-    "postup": "1. Informativní hlášení; zmizí, když pomine příčina.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "pJNwozQtIArB8mVlq7Gt",
-    "kod": "EDB VYKRÁCENÍ",
-    "loko": "843",
-    "nazev": "NESCHVÁLENÁ MANIPULACE – vykrácení stykačů EDB",
-    "popis": "Když 843 nejede a ukazuje 10 % tahu, protože nesepnuly klidové doteky stykačů brzdy. Příručka vykrácení EDB stykačů výslovně zakazuje.",
-    "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Otevřením TR stopnou diesely.\n3. Na KM 223 (stykač první zleva ve třetí řadě odspodu, dolní krabička, dotek vlevo, č. 2520) propoj s KM 121 (stykač druhý zprava ve spodní řadě, dolní krabička, dotek vpravo, č. 458).\n4. Při jízdě raději vypni EDB z činnosti vypínačem pod oknem vpravo.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "rU1PJLHch9fR2paNfYT9",
-    "kod": "RTr, JSK 314",
-    "loko": "843",
-    "nazev": "Není spojení s RTr",
-    "popis": "Na displeji „není spojení s RTr“ a dokola běží několik poruch. Známá příčina: vadná karta YRP1 v GM 15 a současně karta JSK 314 v CRV (karty spolu komunikují).",
-    "postup": "1. Zkus RESET CRV a DPV, případně vypnout a zapnout.\n2. Zkus nouzový provoz (SV8 do „P“).\n3. Nepomůže-li, nahlas poruchu – nutná výměna karet.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "sRGIMgithlR1rlZidc6r",
-    "kod": "!DEU",
-    "loko": "843",
-    "nazev": "Porucha hasicího zařízení",
-    "popis": "Porucha hasicí ústředny Deugra.",
-    "postup": "1. Informativní hlášení; zmizí, když pomine příčina.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "thhMwTcxkYmSq2CtN4Ip",
-    "kod": "tAS",
-    "loko": "843",
-    "nazev": "Není tlak v HP",
-    "popis": "Tlak v hlavním potrubí pod 3,0 bar (při pomocném pojezdu pod 2,5 bar) – výkon 0, volnoběh. Nesepnul tlakový spínač SP4.",
-    "postup": "1. Doplň tlak v hlavním potrubí (SP4 spíná při 4,6 bar).\n2. Zkontroluj tlakový spínač SP4 – 1. stanoviště pod pravým oknem dole, těsně pod kohoutem VZ.\n3. SP4 ovládá relé KA 19 (HR na 1. st., nahoře, 2. řada shora, 2. zprava). V krajním případě pro dojetí podlož KA 19 do sepnutého stavu.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "unkquRXVrLQVWYLvd4Tr",
-    "kod": "SÁNÍ DISPLEJ",
-    "loko": "843",
-    "nazev": "NESCHVÁLENÁ MANIPULACE – Teplota plnicího vzduchu – DISPLEJ",
-    "popis": "Vykrácení vadného čidla (teplota plnicího vzduchu, okruh DISPLEJ) propojením dvou svorek na svorkovnici nad sklem na boku trakčního rozvaděče. Propoj vždy jen dvojici svorek příslušné trakční skupiny.",
-    "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Svorkovnice je nad sklem na boku trakčního rozvaděče.\n3. TS I (1. diesel) – čidlo BT106:  propoj svorky  ▶ 529 ◀ ═ ▶ 530 ◀\n4. TS II (2. diesel) – čidlo BT206:  propoj svorky  ▶ 577 ◀ ═ ▶ 578 ◀\n5. Výsledek: na displeji se u této skupiny ukáže 0 °C – teplotu pak nevidíš, sleduj motor jinak.",
-    "zavaznost": "info"
-  },
-  {
-    "id": "v1kzXM9a1W6G80fZymiw",
-    "kod": "DPV",
-    "loko": "843",
-    "nazev": "Porucha diagnostického počítače DPV",
-    "popis": "Volnoběh a neutrál všech TS, na DPV svítí LED ERR. Monitor může zhasnout, ARR a regulace výkonu obvykle fungují.",
-    "postup": "1. Stiskni RESET na čelním panelu DPV.\n2. Nepomůže-li, vypni a zapni DPV vypínačem.\n3. Přepni SB84 v HR na st. A do polohy „porucha DPV“ a uděl utrál.\n4. Při zhaslém monitoru zjišťuj další poruchy na panelu AH v RTr a podle LED na trakčním regulátoru.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "v5Izt1bhGIfEu5WBe9yP",
-    "kod": "NOUZE, SV8",
-    "loko": "843",
-    "nazev": "Nouzový provoz 843",
-    "popis": "Postup pro jízdu v nouzovém režimu (porucha počítačů CRV/DPV).",
-    "postup": "1. Při stojícím vozidle přepni SV8 v TR za sklem z „R“ do „P“ (porucha).\n2. Přepínač DPV v HR na 1. st. (horní dvířka) přepni do polohy „P“.\n3. Zabrzdi přídavnou brzdu naplno v aretované poloze (B2) – po odbrzdění se zruší parkovací brzda (HJP BE + tlačítko v režimu „P“ nefunguje).\n4. Podle teploty vody vypni naftové topení z „AUTOM 1/2“ a zapni „TOPENÍ – NOUZOVÁ REGULACE“; když teplota dál roste, zapni „NOUZOVÉ CHLAZENÍ“ a hlídej chlazení spalovacích motorů.\n5. V režimu „P“ nefunguje: EDB, ARR, přepínač „Závěr brzdy“, parkovací brzda, ukazatel poměrného tahu. Vůz nelze dálkově řídit, není hlídána ventilace TM a nešuntuje.\n6. Nad 80 km/h sniž výkon, výkonem raději nejezdi nad cca 85 km/h (nebezpečné napětí na alternátoru).\n7. Při postrku ručně zavři v brzdovém rozvaděči 2 kohouty k panelu DAKO BSE (nefunguje „Závěr brzdy“).",
-    "zavaznost": "jedeš"
-  },
-  {
-    "id": "vctxpi4dUCdslYdiC44A",
-    "kod": "SGC",
-    "loko": "843",
-    "nazev": "Porucha vypružení",
-    "popis": "Většinou jen signalizace, bez poruchy.",
-    "postup": "1. Pokud je jeden nebo více měchů prázdných nebo z kostky silně uniká vzduch, vypnout kohouty na podélníku na celé lokomotivě. S vadným měchem rychlost max. 80 km/h.\n2. Špatně sepnutý jistič FA 56 – jistič „Větrání rozváděčů a signalizace vzduch. vypružení“ v RTO.",
-    "zavaznost": "jedeš"
-  },
-  {
-    "id": "w5s51OyST3XC7EYoRac6",
-    "kod": "RIBG, RIB, IBJ",
-    "loko": "843",
-    "nazev": "Nespíná stykač buzení",
-    "popis": "Vůz naběhne, za chvíli shodí výkon a rozsvítí se červené tlačítko pod oknem. Porucha pomocných klidových doteků stykačů.",
-    "postup": "1. Někdy stačí zastavit – motor znovu naběhne bez poruchy.\n2. Přebij tlak vzduchu (nízkotlaké přebití) a vypni EDB.\n3. Zkus nouzový provoz (SV8 do „P“).\n4. Shoď vůz do baterií a znovu zapni.\n5. Zkontroluj pomocné kontakty linkových stykačů (čtyři úplně dole).",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "xeitPYRjjBsfJUSWv9dB",
-    "kod": "IPT",
-    "loko": "843",
-    "nazev": "Odpojené vstupní signály trakce",
-    "popis": "Spínač vstupních signálů SV6 je v poloze „0“ – nejde START ani UTRÁL.",
-    "postup": "1. Přepni SV6 z polohy „0“ do provozní polohy.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "xfRNHs7sN11IJdrh8Prx",
-    "kod": "POL1, POL2",
-    "loko": "843",
-    "nazev": "Nízký tlak oleje (pod 1 bar)",
-    "popis": "Tlak oleje nižší než 1,0 bar – neutrál a volnoběh. Pod 1,5 bar regulátor sníží výkon na 60 % (POL3), pod 0,6 bar diesel stopne (IPO).",
-    "postup": "1. V diagnostice pohonu (login 0,3) ověř skutečný tlak oleje.\n2. Když závada pomine, zkus utrálovat obě skupiny a sleduj, zda se zopakuje.\n3. Trvá-li na jednom dieselu, stopni ho a jeď na druhou TS.\n4. Ukazuje-li monitor tlak vyšší, může jít o mylnou informaci – pro dojetí lze vytáhnout KR 176 (276); diesel dál chrání druhé čidlo (IPO).",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "yFPpmAydVkjOYCCKx0tA",
-    "kod": "TVO1, TVO2",
-    "loko": "843",
-    "nazev": "Vysoká teplota vody",
-    "popis": "Teplota chladicí vody vyšší než 105 °C – volnoběh.",
-    "postup": "1. Nech motor dochladit – jeď se zdravým dieselem, případně zapni ruční (trvalé) chlazení.\n2. Zkontroluj znečištění chladiče (vyfoukat stlačeným vzduchem).\n3. Relé přehřátí KR 176 (276) při skutečném přehřátí nevytahuj – hrozí havárie.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "yGXo52FKCiRZ9ShrZRG7",
-    "kod": "TVY1, TVY2",
-    "loko": "843",
-    "nazev": "Vysoká teplota výfuku",
-    "popis": "Teplota výfuku obou sekcí překročila 700 °C – volnoběh.",
-    "postup": "1. Informace z tabulky poruch; zmizí, když pomine příčina.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "yO8KhXxpF6w0EGnB5ALQ",
-    "kod": "ΣUTR, UTR",
-    "loko": "843",
-    "nazev": "Není žádný utrál",
-    "popis": "V soupravě jsou všechny trakční skupiny v neutrálu – výkon 0.",
-    "postup": "1. Uděl utrál alespoň jedné trakční skupině.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "ysSxtN0nbkho1hDEG4G3",
-    "kod": "OLEJ YHV8, To",
-    "loko": "843",
-    "nazev": "NESCHVÁLENÁ MANIPULACE – Teplota oleje – POČÍTAČ (YHV8 – To)",
-    "popis": "Vykrácení vadného čidla (teplota oleje, okruh POČÍTAČ (YHV8 – To)) propojením dvou svorek na svorkovnici nad sklem na boku trakčního rozvaděče. Propoj vždy jen dvojici svorek příslušné trakční skupiny.",
-    "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Svorkovnice je nad sklem na boku trakčního rozvaděče.\n3. TS I (1. diesel) – čidlo BT102:  propoj svorky  ▶ 516 ◀ ═ ▶ 517 ◀\n4. TS II (2. diesel) – čidlo BT202:  propoj svorky  ▶ 564 ◀ ═ ▶ 565 ◀\n5. Výsledek: v YHV8 zhasne kontrolka – ochrana ITD pro tuto veličinu je VYŘAZENA, při skutečném přehřátí hrozí havárie dieselu!",
-    "zavaznost": "info"
-  },
-  {
-    "id": "ghINN0001",
-    "kod": "INN",
-    "loko": "843",
-    "nazev": "Signál utrálu (negace neutrálu)",
-    "popis": "INN-A / INN-B jde z relé utrálu KR103 (KR203) do regulátoru ČKD na vstupní kartu YIN11 příslušného motoru (A = přední, B = zadní). Říká regulátoru, že skupina má utrál – „zařazená jízda“. U řady 810 to odpovídá přepínači N-J v poloze J.",
-    "postup": "1. Řetězec: KR137 (237) start-stop je podmínka pro utrál → KR114 (214) předvolba utrálu (přídrž přes SV11 v poloze 1/2, v poloze 0 odpadne) → KR103 (203) negace neutrálu: signalizace v RTr a signál INN do YIN11.\n2. Souvisí: KR116 (216) neutrál (tlačítko SB15 / NEUTR z CRV); KR23 v brzdě propojí utrály, aby brzdily všechny TM.\n3. V diagnostice: je RUO, ale chybí RIBG → jedna z možností je, že chybí INN, tedy skupina nemá utrál.\n4. Na monitoru v zobrazení POHON zkontroluj skutečný stav utrál/neutrál.\n5. Hláška „Není žádný utrál“ sama o sobě není porucha. Utrál uděl tlačítkem SB11 (start + utrál), jednotlivě nebo centrálně, ale až když se na obrazovce rozsvítí kurzor.\n6. Po přepnutí SV11 do polohy 0 a zpět se utrál musí udělit znovu.\n7. LED R2 (KR103) / R3 (KR203) na panelu vstupních signálů ukážou, jestli relé seplo.\n8. Když utrál nejde udělit ani jedné skupině, zkontroluj KR71 (sdružená porucha trakce) – jeho klidový kontakt po zásahu ochran rozpíná relé utrálu. Nejdřív najdi a odstraň příčinu ochrany, pak nuluj SB23.\n9. ZAKÁZÁNO: přemosťovat KR71 nebo ručně dotlačovat KR114/KR103, aby se utrál udělil při aktivní poruše trakce.",
-    "zavaznost": "nejedeš"
-  },
-  {
-    "id": "ghRUO0001",
-    "kod": "RUO",
-    "loko": "843",
-    "nazev": "PORUCHA RUO – PO ZAŘAZENÍ SMĚRU CHYBÍ RUO (NENÍ RUO), NEJEDE",
-    "popis": "RUO = SEPNUTÝ KM3 + KLIDOVÉ KONTAKTY BRZDOVÝCH STYKAČŮ (KM121, 221, 120, 220, 22, 123, 223).",
-    "postup": "1. SH1 DO 0 A ZNOVU ZAŘADIT SMĚR → RUO JE → JEĎ\n2. VYPNOUT EDB – SV27 (HR) DO 0 → VYKRÁTÍ KONTAKTY BRZDOVÝCH STYKAČŮ → RUO NASKOČÍ → BOD 3. RUO CHYBÍ → BOD 4\n3. KONTROLA V RTS, ZDA BRZDOVÝ STYKAČ NEVISÍ → NEVISÍ → JEĎ BEZ EDB. VISÍ → NEJEĎ\n4. FA21 (RTr), SB23 / KR70 (TLAK V HP – SP4 3,5 BAR), KU1 (IPI), QP SOUHLASÍ SE SMĚREM → ZÁVADA V OBVODU KM3 → OHLÁSIT\n5. V OBRAZOVCE CRV ZKONTROLUJ HVĚZDIČKY U TAS (SP4), TGS (SP1)\n6. TBS / TCS SVÍTÍ → NÍZKOTLAKÉ PŘEBITÍ (SB27)\n7. NEPOMŮŽE → NA SP9 / SP10 OTOČIT STAVĚCÍM ŠROUBEM CCA O 1 OTÁČKU DOPRAVA\n8. NEFUNGUJE → SV27 DO 0, JEĎ NA PNEUMATICKOU BRZDU, OHLÁSIT\n9. ⚠️ NOUZOVĚ: VYKRÁTIT KONTAKTY EDB PROPOJKOU MEZI VODIČI 2520 A 458 → POUZE PŘI SV27 V 0 A KDYŽ ŽÁDNÝ BRZDOVÝ STYKAČ FYZICKY NEVISÍ. JEĎ BEZ EDB A OHLÁSIT\n10. ⚠️ ZAKÁZÁNO: VYKRÁTIT 2520–458 NEBO JET BEZ EDB, KDYŽ BRZDOVÝ STYKAČ FYZICKY VISÍ. ZAKÁZÁNO TAKÉ PŘEMOSŤOVAT KONTAKTY KM3, KU1 A KR70, RUČNĚ DOTLAČOVAT STYKAČE A SEŘIZOVAT SP9 / SP10 BEZ OVĚŘENÍ, ŽE JE VŮZ ODBRZDĚNÝ.",
-    "zavaznost": "nejedeš"
-  }
+    {
+        "id": "0WKL46Bd6AbLvSerpApr",
+        "kod": "SP9, SP10 ZKRAT",
+        "loko": "843",
+        "nazev": "NESCHVÁLENÁ MANIPULACE – přemostění tlakových spínačů tBS/tCS",
+        "popis": "Trvalé hlášení „Tlak za rozvaděčem“ způsobené tlakovými spínači SP 9 (tBS) nebo SP 10 (tCS) za rozvaděčem vzduchu pod vozem.",
+        "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Odšroubuj přívodní kabel na tlakovém spínači.\n3. Nepomůže-li, vyzkratuj propojením 3 kontaktů (samec).\n4. Pozor: vůz pak nepozná zabrzděnou samočinnou brzdu – před jízdou ověř odbrzdění. Zvaž, zda není lepší objet soupravu.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "1EmYYlUXKODD3QyfMMXE",
+        "kod": "UIC",
+        "loko": "843",
+        "nazev": "Nejsou vidět údaje celé soupravy",
+        "popis": "Slabé baterie v některém voze nebo vadná karta ve vloženém voze.",
+        "postup": "1. Zkus vyměnit nebo zdvojit UIC kabely.\n2. Není-li souprava vidět a nejede, přeřaď motorový vůz dopředu a pokračuj.",
+        "zavaznost": "jedeš"
+    },
+    {
+        "id": "1F4eaGqJKJeK4o1jU8Pc",
+        "kod": "IPS1, IPS2",
+        "loko": "843",
+        "nazev": "Porucha startovacího stykače",
+        "popis": "Spečený startovací stykač KM 130 (KM 230) po ukončení startu. Často jde o mylné hlášení způsobené rušením.",
+        "postup": "1. HJP do polohy X a kvituj sdruženou poruchu.\n2. Pokud hlášení zmizí a vůz jede, šlo o mylné hlášení.\n3. Při skutečném spečení stopni diesel a stykač mechanicky rozpoj („utrhni“).",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "1FEP0CToAwL6BDyCIEOi",
+        "kod": "VODA DISPLEJ",
+        "loko": "843",
+        "nazev": "NESCHVÁLENÁ MANIPULACE – Teplota vody – DISPLEJ",
+        "popis": "Vykrácení vadného čidla (teplota vody, okruh DISPLEJ) propojením dvou svorek na svorkovnici nad sklem na boku trakčního rozvaděče. Propoj vždy jen dvojici svorek příslušné trakční skupiny.",
+        "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Svorkovnice je nad sklem na boku trakčního rozvaděče.\n3. TS I (1. diesel) – čidlo BT103:  propoj svorky  ▶ 512 ◀ ═ ▶ 513 ◀\n4. TS II (2. diesel) – čidlo BT203:  propoj svorky  ▶ 560 ◀ ═ ▶ 561 ◀\n5. Výsledek: na displeji se u této skupiny ukáže 0 °C – teplotu pak nevidíš, sleduj motor jinak.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "1TmELIeLjOw2Jx9YVMYF",
+        "kod": "10%, 10 % TAHU",
+        "loko": "843",
+        "nazev": "843 nejede – ukazuje 10 % tahu",
+        "popis": "Na displeji není žádná porucha. Nejčastěji nesepnuly klidové doteky stykačů brzdy (KM 121, 221, 120, 220, 22, 123, 223).",
+        "postup": "1. Natáhni EDB a pak dej do JÍZDY, několikrát opakuj – klidové doteky většinou sepnou a jízda se obnoví.\n2. Za jízdy raději vypni EDB vypínačem pod oknem vpravo.\n3. Vykracovat stykače EDB je ZAKÁZÁNO. Otevřením TR stopnou diesely.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "35hZ3tRwA1zcPyjuZ0S0",
+        "kod": "IVP",
+        "loko": "843",
+        "nazev": "Vysunutá plošina",
+        "popis": "Koncové spínače plošiny pro imobilní osoby hlásí vysunutí – nelze vyvinout tažnou sílu.",
+        "postup": "1. Zasuň a zajisti zvedací plošinu.\n2. Pozor: i s vysunutou plošinou se vůz může rozjet po spádu nebo tlačen jiným vozidlem.\n3. Jízdu blokují koncové spínače plošiny SQ1A83-4 – zkontroluj je a plošinu správně usaď.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "3Zt9XmTJHz75irUUB2PP",
+        "kod": "TOL1, TOL2",
+        "loko": "843",
+        "nazev": "Vysoká teplota oleje",
+        "popis": "Teplota oleje vyšší než 125 °C – volnoběh.",
+        "postup": "1. Nech motor dochladit, jeď se zdravým dieselem.\n2. Viz také ITD (přehřátí dieselu).",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "3hyfwBwehIe1gfGyYiJM",
+        "kod": "IPV",
+        "loko": "843",
+        "nazev": "Překročená maximální rychlost",
+        "popis": "Při 115 km/h sepne relé KA 17 a otevře šoupátko VZ (zabrzdí). Může nastat i při poruše rychloměru LTE.",
+        "postup": "1. Kvituj poruchu po snížení rychlosti.\n2. Pokud rychloměr trvale hlásí max. rychlost, i když vůz jede pomalu (porucha LTE), pro dojetí do nejbližší stanice dle ČD V8, T 108: vytáhni relé KA 17 v HR,\n3. nebo po zajištění vozidla vypni baterii, vypni jistič LTE na HR a baterii znovu zapni.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "3mSLa6j6LIWfXjEVbkF3",
+        "kod": "SA50, VODA",
+        "loko": "843",
+        "nazev": "Rozdělení vodních okruhů (uniká voda)",
+        "popis": "Někde vytéká chladicí voda ven.",
+        "postup": "1. Přepni SA 50 (nouzové rozpojení vodních okruhů) z „1“ do „0“ – třetí vypínač shora v horní polovině HR na 1. st.\n2. Tím se vypne EPV YV 1 a uzavírací ventily rozdělí okruhy. Chvíli to trvá – oranžová tyčinka se schová do ventilu.\n3. Dojeď na diesel, ve kterém zůstala voda. Pozor na nabíjení!\n4. Okruh je plněn nemrznoucí směsí. Doplníš-li obyčejnou vodu, zapiš to do knihy oprav (kontrola hustoty směsi).",
+        "zavaznost": "jedeš na jednu tr. skupinu"
+    },
+    {
+        "id": "3tqA6j5OCMk3NgYoM3xX",
+        "kod": "JÍMKA, ODKALOVÁNÍ",
+        "loko": "843",
+        "nazev": "Náhlý únik vzduchu z hlavní jímky",
+        "popis": "Tlak v hlavních jímkách prudce klesá až na 3 bar a méně. Nezavřel se elektromagnetický odkalovací ventil jímky (nečistota v sedle).",
+        "postup": "1. Obchůzkou najdi jímku, ze které uniká vzduch.\n2. Rukojeť jejího ventilu (pohled od čela 843) přestav doleva = ručně zavřeno. Vpravo = elektrické odkalování, uprostřed = ručně otevřeno.\n3. Tuto jímku pak odkaluj ručně a nahlas závadu.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "6L1sFj4n85S2I37UCTqw",
+        "kod": "KOL m, KOL1",
+        "loko": "843",
+        "nazev": "Kolize řízení",
+        "popis": "Klíček spínače řízení je na st. A i B v poloze „1“, nebo jsou ve vlaku dva spínače řízení v „1“.",
+        "postup": "1. Ponech spínač řízení v poloze „1“ jen na obsazeném stanovišti, na ostatních ho vypni.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "6LvCnIlDUNnds6lkaw3i",
+        "kod": "RELÉ OCHRAN",
+        "loko": "843",
+        "nazev": "NESCHVÁLENÁ MANIPULACE – vytažení relé ochran dieselu",
+        "popis": "Při nespínání stykače buzení (RIBG) nebo hlášení „jízda není skutečná“ se v provozu vytahují relé ochran 176, 276 (přehřátí), 173, 273 (tlak oleje), 177, 277 (vodní čerpadlo). Diesel pak není chráněn.",
+        "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Vytáhni v TR relé KR 176, 276, 173, 273, 177, 277 (otevřením TR stopnou diesely).\n3. Diesely nejsou chráněny proti přehřátí, nízkému tlaku oleje ani zastavení vodního čerpadla – sám hlídej teploty, tlak oleje a řemeny.\n4. Relé po dojetí vrať a závadu nahlas.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "7Bs1uPCvju4UVQhOBadu",
+        "kod": "PVT R178, R278",
+        "loko": "843",
+        "nazev": "NESCHVÁLENÁ MANIPULACE – vyřazení hlídání ventilace TM",
+        "popis": "Při poruše PVT se v provozu vytahují relé KR 178 / KR 278 a podkládá stykač 173 / 273.",
+        "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Vytáhni R 178 nebo R 278 a zkontroluj, zda se točí ventilátory TM.\n3. Nebo vytáhni R 178, R 278, podlož stykač 173 / 273 a vypni EDB.\n4. Ventilace TM pak není hlídána – při zastaveném ventilátoru hrozí přehřátí trakčních motorů. Nepomůže, je-li poškozený kabel k čidlu.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "7UJsRDxQauFlTgN3NYOp",
+        "kod": "Rucb",
+        "loko": "843",
+        "nazev": "Utažená ruční brzda",
+        "popis": "Utažená ruční brzda (od koncového spínače).",
+        "postup": "1. Odbrzdi ruční brzdu.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "8FsCb109Wj41FJkxUJzi",
+        "kod": "VÝKON, OTÁČKY",
+        "loko": "843",
+        "nazev": "Diesel nemá otáčky a výkon",
+        "popis": "Při velkém poměrném tahu diesel nenabere otáčky. Chybí tlak plnicího vzduchu ke vstřikovacímu čerpadlu, které pak nedodá plnou dávku paliva.",
+        "postup": "1. Zkontroluj trubičku tlakového vzduchu ke vstřikovacímu čerpadlu (u 6. hlavy – děravá nebo zmáčknutá od kamenů) a oba průtokové šrouby.\n2. Zkontroluj gumové přechodky od dmychadla přes mezichladič do sání.\n3. Hvízdání při výkonu = špatně usazená kónická příruba na dmychadle.\n4. Pokud nejde opravit, jeď s nižším výkonem nebo na druhou TS a nahlas závadu.",
+        "zavaznost": "jedeš"
+    },
+    {
+        "id": "94a8VfkXa2TsbKzj3rNv",
+        "kod": "STAVĚČ",
+        "loko": "843",
+        "nazev": "1. diesel zůstává v otáčkách",
+        "popis": "V nepravidelných intervalech nereaguje na jízdní páku; po pootočení ručním kolečkem na stavěči je chvíli vše v pořádku.",
+        "postup": "1. Pootoč ručním kolečkem na stavěči.\n2. Příčina: přerušený přívod k lamele motorku stavěče nebo úzký uhlík – nutná oprava nebo výměna motorku.",
+        "zavaznost": "jedeš"
+    },
+    {
+        "id": "9M2MYHD0vWzH4dmWrp27",
+        "kod": "RYCHLOMĚR",
+        "loko": "843",
+        "nazev": "Porucha rychloměru",
+        "popis": "Svítí červená LED v pravém horním rohu rychloměru.",
+        "postup": "1. Stiskni písmeno H – zobrazí se druh poruchy, později ji nahlas.\n2. Vypni jistič tachografu nejméně na 10 sekund (lze i za jízdy).\n3. Nepomine-li porucha, vůz odstav.",
+        "zavaznost": "jedeš"
+    },
+    {
+        "id": "AjO65Y6WY1x0W0sfaMCG",
+        "kod": "TVZ1, TVZ2",
+        "loko": "843",
+        "nazev": "Vysoká teplota sání",
+        "popis": "Teplota sání vyšší než 93 °C – volnoběh.",
+        "postup": "1. Informace z tabulky poruch; zmizí, když pomine příčina.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "Bc4T3utZhetgbgMCSZXi",
+        "kod": "IND1, IND2",
+        "loko": "843",
+        "nazev": "Přeotáčky – STOP",
+        "popis": "Otáčky dieselu nad 2 100/min – diesel stopne a zavře se solventil paliva. Vadné čidlo otáček BR 101/201 (voda, konektor) vyřadí pohon dieselu.",
+        "postup": "1. Jeď na zdravou TS.\n2. Do obvodu relé KR 174 (274) nezasahuj a relé nevytahuj – hrozí havárie dieselu!",
+        "zavaznost": "jedeš na jednu tr. skupinu"
+    },
+    {
+        "id": "BlPVKbJW6QAvjKQgfiYm",
+        "kod": "!DOB",
+        "loko": "843",
+        "nazev": "Nedobíjí baterie (porucha nabíjení)",
+        "popis": "Při chodu dieselu není dobíjena baterie.",
+        "postup": "1. Alternátor se NETOČÍ: zkontroluj slučovací převodovku, omezovací spojku před slučovačkou a řemeny.\n2. Alternátor se TOČÍ: zkontroluj zkratovač – pojistka 5 A, LED musí svítit (náhradní pojistky jsou u něj).\n3. Zkontroluj jističe nabíjení v TR a pojistky FU2 (pojistková skříň) a FU25 (usměrňovač) na pravé straně vně vozidla.\n4. Nepomůže-li, je vadný regulátor nebo alternátor – nahlas poruchu.\n5. Omez odběr (topení, osvětlení) a hlídej napětí baterie. Pod 42 V hrozí poruchy systému – co nejdříve ukonči jízdu.",
+        "zavaznost": "jedeš"
+    },
+    {
+        "id": "BqWkWkw1x2TmkvEbveRy",
+        "kod": "!RzS, !RZv",
+        "loko": "843",
+        "nazev": "Porucha řízený vůz",
+        "popis": "Druhý motorový vůz je v poruše s následkem stop (!RzS) nebo volnoběh (!RZv). Na 943 se zobrazí „POR. ŘÍZENÝ“.",
+        "postup": "1. Zjisti poruchu na druhém motorovém voze (displej / panel AH).",
+        "zavaznost": "jedeš na jednu tr. skupinu"
+    },
+    {
+        "id": "C5odxipROw4bmG69AYBS",
+        "kod": "NOD",
+        "loko": "843",
+        "nazev": "Nízké otáčky dieselu",
+        "popis": "Otáčky dieselu pod 530/min – volnoběh. Příčina: přetížení dieselu.",
+        "postup": "1. Odlehči zdrojovou soustavu (vypni zbytečné spotřebiče).\n2. Zkontroluj chod stavěče otáček a slučovací převodovku.\n3. Nepomůže-li, jeď na druhou TS.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "DnUy3PthYuE2qcDgrgoH",
+        "kod": "VODA YHV8, Tv",
+        "loko": "843",
+        "nazev": "NESCHVÁLENÁ MANIPULACE – Teplota vody – POČÍTAČ (YHV8 – Tv)",
+        "popis": "Vykrácení vadného čidla (teplota vody, okruh POČÍTAČ (YHV8 – Tv)) propojením dvou svorek na svorkovnici nad sklem na boku trakčního rozvaděče. Propoj vždy jen dvojici svorek příslušné trakční skupiny.",
+        "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Svorkovnice je nad sklem na boku trakčního rozvaděče.\n3. TS I (1. diesel) – čidlo BT107:  propoj svorky  ▶ 543 ◀ ═ ▶ 544 ◀\n4. TS II (2. diesel) – čidlo BT207:  propoj svorky  ▶ 591 ◀ ═ ▶ 592 ◀\n5. Výsledek: v YHV8 zhasne kontrolka – ochrana ITD pro tuto veličinu je VYŘAZENA, při skutečném přehřátí hrozí havárie dieselu!",
+        "zavaznost": "info"
+    },
+    {
+        "id": "G5Rxb4pSpvUIMUUKboE7",
+        "kod": "BSE, BRZDIČ",
+        "loko": "843",
+        "nazev": "Nouzové ovládání brzdiče DAKO BSE",
+        "popis": "Porucha elektrické části brzdiče (vadné EPV) – nelze naplnit HP nebo při brzdění neklesá tlak v HP. Nejdřív zkontroluj jistič „BRZDIČE“ na HR.",
+        "postup": "1. Zajisti vůz proti ujetí (ruční brzda, klíny).\n2. Na předním stanovišti zabrzdi přídavnou brzdu na plné provozní zabrzdění a zajisti, aby se na zadním stanovišti nedalo s ovladačem přídavné brzdy manipulovat.\n3. Ve vzduchovém rozvaděči na brzdiči BSE přestav zaplombovaný přestavovač E/N do polohy N. Kohouty pod BSE musí zůstat otevřené!\n4. Ověř ovladatelnost dle V15/I: odbrzdi přídavnou brzdu a vyprázdni BV – v HP musí být 5 bar; částečné zabrzdění přídavné = plynulý pokles tlaku v HP; odbrzdění = doplnění na 5 bar. Kolísá-li tlak samovolně, je vůz neschopný.\n5. Odstraň zajišťovací prostředky.\n6. Nová rychlost dle V15/I: max. 100 km/h, v rozsahu 60–110 km/h vždy o 10 km/h méně než stanovená rychlost v TJŘ.\n7. Po rozjezdu na vhodném místě proveď OÚPB a dojeď do cílové stanice. Vlak brzdíš přídavnou brzdou – ta současně mění tlak v HP.\n8. Nefunguje: ARR, nízkotlaké přebití, vysokotlaký švih; po vypnutí řízení se nevypouští HP. Poloha R na HJP funguje. Brzda je méně citlivá a HV nelze zabrzdit samostatně.",
+        "zavaznost": "jedeš"
+    },
+    {
+        "id": "Hib8E18dzMQPsCUaIX60",
+        "kod": "CRV",
+        "loko": "843",
+        "nazev": "Porucha řídicího počítače CRV",
+        "popis": "Volnoběh a neutrál všech TS, vůz zabrzdí průběžnou a doplňkovou brzdou. Na CRV svítí červená LED ERR. Hlášení tAS, tBCS, !DB+, !DB- jsou při této poruše jen druhotná.",
+        "postup": "1. Stiskni RESET na čelním panelu CRV.\n2. Nepomůže-li, vypni a zapni CRV vypínačem na čelním panelu.\n3. Nepomůže-li, přepni SV8 v TR z „R“ do „P“ (porucha) a uděl utrál.\n4. Pro odbrzdění přestav ovladač přídavné brzdy přechodně do plného zabrzdění (B2) a zpět – v nouzovém režimu nefunguje ARR, EDB, parkovací brzda a ukazatel PT ukazuje 0.\n5. Při držení HJP v „S“ počítej s prodlevou reakce.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "ICckpKsCkeYC5RHuuKQY",
+        "kod": "OLEJ DISPLEJ",
+        "loko": "843",
+        "nazev": "NESCHVÁLENÁ MANIPULACE – Teplota oleje – DISPLEJ",
+        "popis": "Vykrácení vadného čidla (teplota oleje, okruh DISPLEJ) propojením dvou svorek na svorkovnici nad sklem na boku trakčního rozvaděče. Propoj vždy jen dvojici svorek příslušné trakční skupiny.",
+        "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Svorkovnice je nad sklem na boku trakčního rozvaděče.\n3. TS I (1. diesel) – čidlo BT101:  propoj svorky  ▶ 514 ◀ ═ ▶ 515 ◀\n4. TS II (2. diesel) – čidlo BT201:  propoj svorky  ▶ 562 ◀ ═ ▶ 563 ◀\n5. Výsledek: na displeji se u této skupiny ukáže 0 °C – teplotu pak nevidíš, sleduj motor jinak.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "IxZkIENE5kooF1Wm09ir",
+        "kod": "ŘV, 80-29",
+        "loko": "843",
+        "nazev": "Přeprava (odtah) řídicího vozu 80-29 Bftn791",
+        "popis": "Řídicí vůz (ex 943) za pomocným vozidlem – jako klasický vagon. Bez propojeného NP nejdou dveře ani vypružení – max. 80 km/h, nelze s cestujícími ani rozsvítit návěst „Konec vlaku“.",
+        "postup": "1. Uzavři kohout BSE / HP pod brzdičem BSE (levý) v pultu na stanovišti.\n2. S NAPĚTÍM baterie: odbrzdi přídavnou brzdu (ovladač do O2).\n3. BEZ NAPĚTÍ baterie: v levé spodní části bočního pultu uzavři kohout přídavné brzdy (pravý motýlek), odvětrej větev přídavné brzdy stlačením jádra cívky pravého EPV YV71 (kontrola na manometru), utrhni plombu a uzavři žlutý kohout VZ v bočním pultu pod oknem.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "KQnbU9ehRN8IwNr6SV40",
+        "kod": "<ZK>",
+        "loko": "843",
+        "nazev": "Režim zkoušení",
+        "popis": "Přepínač režimu je v poloze „zkoušení“ – výkon 0 %.",
+        "postup": "1. Přepni přepínač režimu ze zkoušení do provozní polohy.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "L0AdVAu2dxhSOr0DKPeQ",
+        "kod": "!VOD",
+        "loko": "843",
+        "nazev": "Nízká hladina vody",
+        "popis": "Nízká hladina ve vyrovnávací nádrži. Dva pneuventily automaticky rozdělí vodní okruhy SM A a B, nejde zapnout Webasto. Na jízdu přímo nemá vliv.",
+        "postup": "1. Na 1. st. v HR přepni SA 50 (nouzové rozpojení vodních okruhů) z „1“ do „0“.\n2. Zkontroluj stavoznak vyrovnávací nádrže a únik z okruhů; kohouty přepadu a odvzdušnění zavřené, kohouty motorů A i B pod nádrží otevřené.\n3. Malý únik motoru A nebo topení: uzavři kohouty před místem úniku, doplň kapalinu, vypni topení, rozděl okruhy. Jeď hlavně na motor B, A šetři, dokud nestopne (IHV1).\n4. Velký únik motoru A nebo topení: uzavři kohouty před únikem, vypni topení a rozděl okruhy. Nejde-li doplnit, jeď na B, motor A stopni, vypni topení, jistič hořáku a oběhového čerpadla v RTO.\n5. Malý únik motoru B: doplň kapalinu, rozděl okruhy, jeď na motor A, B šetři, dokud nestopne (IHV2).\n6. Velký únik motoru B: uzavři ventil motoru B pod nádrží, rozděl okruhy, doplň kapalinu (oddělovací ventily mohou netěsnit). Jeď na A, motor B stopni, topení bez omezení.\n7. Podkládat relé KR 96 nebo propojovat plovákový spínač je ZAKÁZÁNO.",
+        "zavaznost": "jedeš"
+    },
+    {
+        "id": "LWirwfmI8etXqrK6Qv6W",
+        "kod": "IPI",
+        "loko": "843",
+        "nazev": "Porucha izolace",
+        "popis": "Porucha izolace silové části – sepnulo relé KU 1 se západkou (levý horní roh TR). Volnoběh a neutrál.",
+        "postup": "1. V TR nadzvedni západku relé KU 1 (otevřením TR stopnou diesely).\n2. Vyzkoušej vůz znovu.\n3. Při opakování: nadzvedni KU 1, vypni EDB a zkoušej trakční skupiny postupně udělováním utrálu.\n4. Poškozenou TS nech v neutrálu nebo její SM stopni a posuď, zda lze jet na zdravou TS.\n5. Známý případ: měděné lanko od uhlíku trakčního motoru se dotýkalo kostry (vidět po sundání krytu uhlíků TM). Lanko narovnat.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "M0rkoItGkHuJnad7dDOI",
+        "kod": "IHV1, IHV2",
+        "loko": "843",
+        "nazev": "Nízká hladina vody / podotáčky – STOP",
+        "popis": "Nedostatek chladicí kapaliny (čidla BC 102/202) nebo nízké otáčky dieselu (pod 530/min). Před STOP přichází IHV s volnoběhem – to je čas zjistit příčinu.",
+        "postup": "1. Zjisti příčinu úniku chladicí kapaliny.\n2. Rozděl vodní okruhy (SA 50) a přepínač signalizace hladiny vody v HR dej do polohy vypnuto.\n3. Před doplněním uzavři ventil k čerpadlu dieselu s nízkou hladinou a otevři odvzdušňovací ventil u vyrovnávací nádrže.\n4. Při zásahu kvůli podotáčkám kontroluj stav a funkčnost stavěče otáček.\n5. Relé KR 175 (275) nevytahuj – hrozí havárie dieselu!",
+        "zavaznost": "jedeš na jednu tr. skupinu"
+    },
+    {
+        "id": "MEhPFxyVlxuIEIpUoJmV",
+        "kod": "Vp=0",
+        "loko": "843",
+        "nazev": "Není navolena požadovaná rychlost",
+        "popis": "V režimu ARR není navolená rychlost – výkon 0.",
+        "postup": "1. Navol požadovanou rychlost v ARR.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "MpfpVedmqaccirq9m8pO",
+        "kod": "MĚCH",
+        "loko": "843",
+        "nazev": "Uchází vzduch u měchů vypružení",
+        "popis": "Nejčastěji nečistota v napouštěcím ventilu měchu (za ocelovou narážecí deskou).",
+        "postup": "1. Klíčem 13 povol táhlo napouštění, na spodním konci vyšroubuj matici a táhlo vysuň.\n2. Několikrát s táhlem zahýbej nahoru a dolů – nečistota se většinou uvolní.\n3. Táhlo nasaď zpět. POZOR: neotáčej s ním a neměň jeho délku – změnila by se výška nárazníků a nápravové tlaky.",
+        "zavaznost": "jedeš"
+    },
+    {
+        "id": "NONVQUIYxOouMMcTcbGw",
+        "kod": "Směr",
+        "loko": "843",
+        "nazev": "Nejde přestavit směr, není ruo",
+        "popis": "Porucha směrového válce nebo sepnuté relé KA 22.",
+        "postup": "1. Zkusit manuálně přestavit směr. Pokud to funguje, podložit a jedeš. Může to být doprovázeno silným únikem vzduchu – prasklá membrána v EP ventilu.\n2. Zůstalo sepnuté relé KA 22. Je to relé, které spíná při rychlosti větší než 5 km/h a blokuje přestavení směru, pokud vůz jede. Relé je umístěno ve skříni s elektronikou rychloměru a Deugry (hasicí zařízení) nad brzdovou skříní v malém nástupním prostoru, vlevo od vany Deugry. Je tam pouze jedno telefonní relé – KA 22.\n3. Vytáhnu relé KA 22 ven – odpadne blokovací relé směru KR 15 a povolí přestavení směru při klidu vozidla. Signál pro sepnutí relé KA 22 jde z rychloměru.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "OWAMYRQ4c3BmU8BxhWAb",
+        "kod": "1TS",
+        "loko": "843",
+        "nazev": "Jedna trakční skupina nejede (bez hlášení)",
+        "popis": "Nejsou ampéry a otáčky se nezvyšují, displej nic nehlásí, všechny stykače i relé sepnuly.",
+        "postup": "1. Okamžitá náprava: SV8 přepni z „R“ do „P“ – 843 jede.\n2. Příčina bývá vadná karta YKS 12 v GM 15 (horní analogová vana, první zleva), kterou SV8 v „P“ přemostí.\n3. Jiná známá příčina: vadné čidlo skluzu US 1 – regulátor stáhne výkon bez hlášení (signál Iso na obrazovce „pohon“ vpravo dole).",
+        "zavaznost": "jedeš na jednu tr. skupinu"
+    },
+    {
+        "id": "OeCS6RqIW2pYTMXt8unA",
+        "kod": "PŘEPRAVA",
+        "loko": "843",
+        "nazev": "Přeprava nečinného MV 843",
+        "popis": "Postup pro přepravu (odtah) nečinného 843 za pomocným vozidlem. Bez propojeného napájecího potrubí nejdou dveře ani vypružení – max. 80 km/h, nelze s cestujícími.",
+        "postup": "1. Uzavři kohout BSE / HP pod brzdičem BSE (levý).\n2. S NAPĚTÍM baterie: ovladač přídavné brzdy do O2 (odbrzděno), při zapnutém řízení zruš parkovací brzdu (HJP do BE + tlačítko – 5 km/h).\n3. BEZ NAPĚTÍ baterie: utrhni plombu a uzavři žlutý kohout VZ na 1. st. pod oknem; uzavři kohout přídavné brzdy (motýlek na panelu č. 1) a odvětrej větev přídavné brzdy stlačením jádra cívky EPV YV71 na panelu 1 (kontrola na manometru).\n4. Zavři kohoutky parkovací, doplňkové a přídavné brzdy.\n5. Spoj HP i NP s pomocným vozidlem. Nelze-li propojit NP, otevři kohout HP / NP do svislé polohy (motýlek na vzduchovém panelu č. 2).\n6. Proveď úplnou zkoušku brzdy. POZOR – bez propojení NP nebo otevření kohoutu HP / NP vůz NEBRZDÍ!\n7. Bez propojeného NP nejdou dveře ani vzduchové vypružení – max. 80 km/h, nelze provozovat s cestujícími.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "PraUBFPCxJCvmASLpKBg",
+        "kod": "IPO1, IPO2",
+        "loko": "843",
+        "nazev": "Tlak oleje – STOP",
+        "popis": "Tlak mazacího oleje pod 0,6 bar – diesel samočinně stopne (relé KR 173/273, čidla BP 102/202). Stopne jen postižený diesel.",
+        "postup": "1. Postižený diesel nech stát a jeď na druhou TS.\n2. Do obvodu relé KR 173 (273) nezasahuj a relé nevytahuj – hrozí havárie dieselu!",
+        "zavaznost": "jedeš na jednu tr. skupinu"
+    },
+    {
+        "id": "RYwPKu791NmkgCgKcJkg",
+        "kod": "IFV1, IFV2, IFO1, IFO2",
+        "loko": "843",
+        "nazev": "Zanesený filtr vzduchu / oleje",
+        "popis": "Podtlak na vzduchovém filtru nad 0,6 bar (IFV) nebo na olejovém filtru nad 0,55 bar (IFO).",
+        "postup": "1. Informativní hlášení; zmizí, když pomine příčina.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "ReGUowbLWAyKwHo4TpW5",
+        "kod": "BSE NEBRZDÍ",
+        "loko": "843",
+        "nazev": "Provozní brzdění nesnižuje tlak v HP",
+        "popis": "V poloze provozního brzdění neklesá tlak v průběžném potrubí a vůz nebrzdí. Častá závada – zadřený (přehřátý) EPV provozního brzdění na DAKO BSE.",
+        "postup": "1. Brzdi rychlobrzdou, nebo kohoutem postupného vypouštění HP pod oknem vpravo na stanovišti.\n2. Pro další jízdu použij nouzové ovládání brzdiče DAKO BSE (přestavovač E/N do N, viz samostatný postup).\n3. Nahlas závadu.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "S20zd3qBaNnYOyS1Qvzs",
+        "kod": "!PTS",
+        "loko": "843",
+        "nazev": "Porucha protismyku",
+        "popis": "Protismyk se nezapnul.",
+        "postup": "1. Informativní hlášení; zmizí, když pomine příčina.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "S4CpCP0zGPCIFFQQtznL",
+        "kod": "!KOM",
+        "loko": "843",
+        "nazev": "Vysoká teplota kompresoru",
+        "popis": "Teplota kompresoru vyšší než 105 °C.",
+        "postup": "1. Informativní hlášení; zmizí, když pomine příčina.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "T2Wa0dcDbflOg6SVCbCe",
+        "kod": "Rele",
+        "loko": "843",
+        "nazev": "Přehled důležitých relé",
+        "popis": "Výpis všech nejdůležitějších relátek.",
+        "postup": "171, 271 – sdružené poruchy dieselu\n173, 273 – tlak oleje\n174, 274 – nízká hladina vody\n176, 276 – teploty dieselu\n177, 277 – vodní čerpadlo\n178, 278 – ventilace TM\n179, 279 – nouzový stop\n103, 104 – negace utrálu",
+        "zavaznost": "info"
+    },
+    {
+        "id": "Tx3ecdep3tWIaFaVPYkq",
+        "kod": "ZemS",
+        "loko": "843",
+        "nazev": "Zemní spojení baterie",
+        "popis": "Zemní spojení v řídicích obvodech.",
+        "postup": "1. Informativní hlášení; zmizí, když pomine příčina.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "U4PeT5dXCck3PIVitEAc",
+        "kod": "DOPLŇKOVÁ",
+        "loko": "843",
+        "nazev": "Do brzdových válců nabíhá okamžitě plný tlak",
+        "popis": "Při brzdění jízdní pákou (ARR i ruční řízení) okamžitě naběhne plný tlak do válců – porucha doplňkové brzdy (kontakty EPV).",
+        "postup": "1. Doplňkovou brzdu vypni a znovu zapni, naplň potrubí a zkus zabrzdit.\n2. Opakuje-li se, vypni doplňkovou brzdu v brzdovém rozvaděči otočením ventilu a pokračuj bez ní.\n3. Při trvalé závadě vůz odstav do dílny.",
+        "zavaznost": "jedeš"
+    },
+    {
+        "id": "UiI9ne7i5QDgfTEMIBKl",
+        "kod": "943 VYPNUTÍ",
+        "loko": "843",
+        "nazev": "Řídicí vůz 943 se vypne a zabrzdí",
+        "popis": "Celý řídicí vůz je bez napětí, otevřený VZ, nejde el. závěr brzdy – nelze naplnit HP ani odbrzdit. Známá příčina: nejde stabilizátor Melcher 48/24 V (napájí DPV), takže nesepne stykač baterií.",
+        "postup": "1. Zkus znovu zapnout spotřebu / baterie. Nouzové sepnutí spotřeby: 5× za sebou zmáčkni tlačítko spotřeby.\n2. Na stykači připojení baterií (vpravo dole, modrý pruh) zkus zatlačit na modrý pruh – Melcher se může rozběhnout.\n3. Nejde-li: v pultu zavři oba kohouty DAKO BSE a žlutý kohout VZ pod oknem.\n4. Pravý černý motýlek pod třemi EPV dej svisle (zavřeno) a zmáčkni jádro pravého EPV YV 71 – vůz odbrzdí a dál průběžně brzdí.\n5. Domluv se s výpravčím.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "UnMDv1Wx1PsRjAvT8eNs",
+        "kod": "STOPMAGNET",
+        "loko": "843",
+        "nazev": "Motor nejde stopnout",
+        "popis": "Diesel nejde stopnout tlačítkem ze stanoviště – nejspíš vypadlé táhlo stopmagnetu na straně pod vstřikovacím čerpadlem.",
+        "postup": "1. Kombinačkami ručně otoč šroub se závlačkou na bloku čerpadla do koncové polohy – diesel stopne.\n2. Nahlas závadu.",
+        "zavaznost": "jedeš"
+    },
+    {
+        "id": "UnOqUIdK5cM3XKOLqDQL",
+        "kod": "tBS, tCS",
+        "loko": "843",
+        "nazev": "Tlak za rozvaděčem tBS nebo tCS",
+        "popis": "Nízký tlak vzduchu v hlavním potrubí.",
+        "postup": "1. Zavedeme nízkotlaké přebití 5,4 bar (HJP do „J“), tlačítko drž alespoň 5 s.\n2. Přepnu displej na obrazovku CRV a vyhledám kolonky „tBS“ a „tCS“, kde nesmí být hvězdičky (*) v Souhlase.\n3. Jsou-li hvězdičky (stačí i jedna), nedošlo k rozepnutí tlakových spínačů tBS = SP 9 = 2,5 bar nebo tCS = SP 10 = 0,3 bar. Pak je možno na čele SP 9 nebo SP 10 otočit čelním stavěcím šroubem doprava asi o 1 otáčku (tím se zvýší spínací tlak) a tlakový spínač dříve rozepne.\n4. Kontrola: na displeji v CRV zmizí hvězdičky u kolonek „tBS“ a „tCS“. Pokud tam už nejsou, 843 jede.\n5. Nepodaří-li se spínače opravit, přepni regulátor do PORUCHY (nouzový provoz) a zkontroluj odbrzdění samočinné brzdy.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "UojdkV8UaauhGDbk2vp2",
+        "kod": "DVEŘE ZAVŘENÍ",
+        "loko": "843",
+        "nazev": "Zavření dveří jinak než ovladačem",
+        "popis": "Uzavření dveří při stojící soupravě přes rychloměr.",
+        "postup": "1. Na rychloměru zadej kód 011357.\n2. Stiskni šipku vpravo.\n3. Navol rychlost na rychloměru.\n4. Volbu zruš tlačítkem jízda „J“.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "UsLP2ae0mR7QnrHf5hDg",
+        "kod": "START NOUZOVÝ",
+        "loko": "843",
+        "nazev": "Nouzové startování motoru",
+        "popis": "Start při slabé baterii.",
+        "postup": "1. Baterie by neměly klesnout pod 20 V.\n2. Zajisti stopák (klín stopmagnetu), nastartuj motor, případně přes stykač.\n3. Pak nastartuj druhý motor a zkontroluj dobíjení.\n4. Klín stopmagnetu nezapomeň vytáhnout.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "VYr7qmHxUocLeIKBkZuJ",
+        "kod": "KVZ1, KVZ2",
+        "loko": "843",
+        "nazev": "Teplota nasávaného vzduchu – výpadek výkonu",
+        "popis": "Omezení nebo úplný výpadek výkonu jedné TS, ampérmetr kolísá 0–50 A nebo ukazuje nic. Bývá to uvolněné čidlo teploty sání pod motorem (projevuje se při otřesech).",
+        "postup": "1. Zvenku pod motorem dotáhni koncovku čidla sání, případně ho vyšroubuj a znovu dotáhni.\n2. Nejde-li dotáhnout, dojeď na druhou TS.",
+        "zavaznost": "jedeš na jednu tr. skupinu"
+    },
+    {
+        "id": "VmSg8WP1Ww9I1lTN0kMp",
+        "kod": "CIZÍ ZDROJ",
+        "loko": "843",
+        "nazev": "Start dieselu z cizího zdroje",
+        "popis": "Start při vybité baterii pomocí vnějšího zdroje napětí.",
+        "postup": "1. Vnější napětí přiváděj i po startu, dokud nenaroste nabíjecí proud (regulátor buzení reaguje se zpožděním).\n2. Kolísání napětí (měřidla, osvětlení) je způsobeno připínáním motorů ventilátorů TM – není to porucha.\n3. Pro dobíjení v depu lze použít vestavěný dobíječ (zásuvka 230 V u pojistkové skříně).",
+        "zavaznost": "info"
+    },
+    {
+        "id": "Vpxi5apqqd06zB5JsXZb",
+        "kod": "tGS",
+        "loko": "843",
+        "nazev": "Nenapájená přídavná brzda",
+        "popis": "Přídavná brzda není v pohotovosti – nespíná tlakový spínač SP1 (2,5 bar). Výkon 0, volnoběh.",
+        "postup": "1. Zkontroluj tlak pro přídavnou brzdu.\n2. Tlakový spínač SP1 je v brzdovém rozvaděči na horní brzdové desce.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "YAT6Ab0nNO924ofx5Wit",
+        "kod": "KVY1, KVY2, KVZ, KVO, POL3",
+        "loko": "843",
+        "nazev": "Korekce výkonu",
+        "popis": "Regulátor snižuje výkon: teplota výfuku nad 650 °C (KVY), teplota sání nad 60 °C (KVZ), teplota chladicí kapaliny nad 98 °C (KVO), tlak oleje pod 1,5 bar (POL3 – výkon 60 %).",
+        "postup": "1. Výkon se sníží automaticky; zmizí, když pomine příčina.\n2. Sleduj teploty a tlak oleje, při růstu viz TVO, TOL1, POL.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "YnrjCFHxXFJtM7Rs6J3v",
+        "kod": "KR114, UTRÁL",
+        "loko": "843",
+        "nazev": "Nejdou přiutrálovat motory z řídicího vozu (943)",
+        "popis": "Po přechodu z 843 na řídicí vůz nejdou utrály.",
+        "postup": "1. Na motorovém voze otevři skříň (rozvaděč vlevo na 1. st.) a najdi relé předvolby jízdy KR 114 a KR 214.\n2. Propiskou zmáčkni modré čudlíky na relé – tím sepnou.\n3. Vrať se na řídicí vůz – mělo by to jet. Vytažení relé nepomůže!",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "ZBDs6VtomJhD17GtjhLR",
+        "kod": "POS1, POS2",
+        "loko": "843",
+        "nazev": "Porucha stavěče",
+        "popis": "Porucha stavěče.",
+        "postup": "1. Funkčnost motoru stavěče MR101 (201).\n2. Funkčnost polohového potenciometru R135 (235).\n3. Přítomnost signálu v regulátoru GM-15 (jednotka YIN11).\n4. Funkčnost relé KR157, 158 (257, 258), KR140 (240).",
+        "zavaznost": "jedeš na jednu tr. skupinu"
+    },
+    {
+        "id": "ZOz2HJyJbikV4T9xttKE",
+        "kod": "START, STUDENÝ",
+        "loko": "843",
+        "nazev": "Start při studených dieselech (voda 0–10 °C)",
+        "popis": "Postup startu při nízké teplotě chladicí vody.",
+        "postup": "1. Zapni naftové topení do polohy „Temperování motoru“ (nejmenší zatížení baterie).\n2. Ohřeje se jen 1. motor – počkej na 10–15 °C a nastartuj ho.\n3. Počkej, až se nafouká vzduch a otevřou se ventily k 2. motoru; až má 2. motor 10–15 °C, nastartuj ho.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "Zplv3BlKTaqp0YoQ0B3w",
+        "kod": "!DVE, DNZ",
+        "loko": "843",
+        "nazev": "Porucha dveří / dveře nezajištěny",
+        "popis": "Porucha některého počítače dveří (!DVE) nebo nezajištěné dveře (DNZ).",
+        "postup": "1. Zkontroluj a zajisti dveře.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "a7hx5VFi4bazx9aOKGHY",
+        "kod": "ITD1, ITD2",
+        "loko": "843",
+        "nazev": "Sdružená porucha – teplota vody, tlak oleje",
+        "popis": "Lokomotiva nejede, nejde vymáčknout tlačítkem poruch. Dojde k odpojení utrálu, při nízkém tlaku oleje diesel stopne.",
+        "postup": "1. Nechat vychladit jízdou pouze se zdravým dieselem (možno zapnout trvalé chlazení dieselů).\n2. Došlo-li ke stopnutí dieselu, po chvilce nastartovat, trochu pohonit v „dieselu“, sepne tlakový spínač oleje, přiutrálovat a jedu.\n3. Lze také špatnou sondu vyzkratovat – na displeji teplot se objeví 0 °C nebo v YHV8 zhasne kontrolka přehřátí To, Tv.\n4. Při opakování je možno vytáhnout relé KR 176 pro ITD1 nebo KR 276 pro ITD2 (relé v trakčním rozváděči). Potom jsme zodpovědní za teploty i tlak oleje – pokud je porucha jen v indikaci.\n5. Někdy je nutno pro dojetí vytáhnout i relé KR 173 nebo KR 273 v trakčním rozváděči – pro nízký tlak oleje (pokud je vadný vysílač tlaku oleje).\n6. Závada u jednoho motoru odpojí utrály u obou motorů!\n7. Sdružená porucha: tlak oleje < 1 bar, teplota oleje > 125 °C, teplota chladicí kapaliny > 102 °C. Zásah poznáš na kartě YHV8 motoru A nebo B.\n8. Jsou-li hodnoty na obrazovce v pořádku, zjisti, který motor odpojuje utrály, a podle YHV8 najdi vadné čidlo.\n9. Zkontroluj konektor čidla a relé KR 176/276 v TR, nebo vadný motor stopni a jeď na druhý.\n10. Skutečně vysoké teploty: požaduj vyčištění chladiče. Nízký tlak oleje může způsobit netěsná příruba olejové trubky nad sacím košem (přisávání vzduchu).",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "aODW8Y2QP016Ym4vYDU4",
+        "kod": "SONDA ZKRAT",
+        "loko": "843",
+        "nazev": "NESCHVÁLENÁ MANIPULACE – náhrada / zkrat sondy teploty (ITD)",
+        "popis": "Při vadné sondě teploty, která falešně hlásí ITD.",
+        "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Místo sondy teploty připoj přípravek asi 100 Ω (odpovídá asi 90 °C),\n3. nebo vadnou sondu vyzkratuj – na displeji se objeví 0 °C nebo v YHV8 zhasne kontrolka přehřátí To/Tv.\n4. Teplota pak není hlídána – sleduj ji jinak, při skutečném přehřátí hrozí havárie.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "avBQzD8TbNxIPN0tepmA",
+        "kod": "SVĚTLA",
+        "loko": "843",
+        "nazev": "Nesvítí poziční světla při běžících motorech",
+        "popis": "Při stopnutých motorech svítí. Vadný stabilizátor napětí A32, A33 (strop velkého nástupního prostoru u vyrovnávací nádrže) – spálená dioda.",
+        "postup": "1. Pomoc na trati: na A32 a A33 vytáhni vodiče „+S“ – stykač nesepne a poziční světla svítí (bez stabilizace).",
+        "zavaznost": "jedeš"
+    },
+    {
+        "id": "aylXOdhy6R3ZCHdWrl4K",
+        "kod": "BVS, xBC, xBD, pBC, PBD, zBC",
+        "loko": "843",
+        "nazev": "Přerušení / průraz / zkrat na kartě BVS",
+        "popis": "Porucha výkonového spínače v bloku BVS v CRV nebo DPV.",
+        "postup": "1. Vypni vypínače CRV a DPV.\n2. Vadnou kartu BVS nahraď třetí kartou BVS v DPV – ovládá jen sklápění zrcátek, takže lze zaměnit s kteroukoliv z ostatních pěti (nepůjde jen sklápění zrcátek).",
+        "zavaznost": "info"
+    },
+    {
+        "id": "beVPKrBaY70StM8WpvgJ",
+        "kod": "tHS",
+        "loko": "843",
+        "nazev": "Zabrzděno přídavnou brzdou",
+        "popis": "Vůz je zabrzděn přídavnou brzdou.",
+        "postup": "1. Odbrzdi přídavnou brzdu.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "bjB2fAkdEia67sPifLGh",
+        "kod": "KR173, KR273",
+        "loko": "843",
+        "nazev": "NESCHVÁLENÁ MANIPULACE – vytažení relé tlaku oleje",
+        "popis": "Vytažení relé tlaku oleje KR 173 / KR 273 v TR při vadném vysílači tlaku oleje. Příručka to výslovně zakazuje – je to poslední ochrana dieselu, hrozí havárie.",
+        "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Pouze při jisté poruše indikace (vadný vysílač tlaku), ne při skutečném poklesu tlaku.\n3. Vytáhni KR 173 (1. diesel) nebo KR 273 (2. diesel) v TR – otevřením TR stopnou diesely.\n4. Diesel pak není chráněn proti nízkému tlaku oleje – sám hlídej tlak oleje na displeji.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "cBVUD2VrUW23w4dxynbY",
+        "kod": "DVY, dtV1, dtV2",
+        "loko": "843",
+        "nazev": "Rozdíl teplot výfukových plynů",
+        "popis": "Rozdíl teplot výfuku obou řad válců větší než 70 °C – jen upozornění. Příčina: porucha spalování.",
+        "postup": "1. Informativní hlášení, nahlas poruchu.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "cjicHYKLjFe6E7yOlagC",
+        "kod": "PVT1, PVT2, PVTM1, PVTM2",
+        "loko": "843",
+        "nazev": "Porucha ventilace trakce",
+        "popis": "Trakční motory pracují, ale nejsou chlazeny nuceným chlazením. Za určitou dobu by došlo k přehřátí trakčních motorů a jejich poškození.",
+        "postup": "1. I za jízdy vlaku: jízdní páku dáme do Výběhu, směrovou páku do polohy „X“ a pod oknem vymáčkneme červené tlačítko sdružené poruchy. Potom zkusíme znovu přiutrálovat, dáme Směr a do Jízdy. Jede-li to, byla to náhodná porucha ventilace trakce. Jestli se to opakuje, např. „PVT 1“: směrovou páku do polohy „X“, jízdní páku do Výběhu a I. trakční skupinu odutrálujeme bílým tlačítkem. I. diesel pak bude jen na volnoběhu, II. diesel přiutrálujeme zeleným tlačítkem a jedeme pouze na II. el. trakci.\n2. Je-li čas v žst., zjistíme, jestli se otáčí el. motory chlazení trakčních motorů I. trakce (přiutrálujeme I. trakci, dáme na chvíli, cca 3 s, jízdní páku do Souhlasu, tím se roztočí el. motory chlazení trakčních motorů, a podíváme se u 1. a 2. nápravy, jestli se točí el. motory ventilátorů chlazení TM). Nyní lze přepnout přepínač „SV 8“ z polohy „R“ do polohy „P“ – porucha (Nouze). Tím se zbavíme vadných indukčních čidel i vadných el. karet v regulátoru ČKD. El. motory ventilace trakce se připojí paralelně k napájecí síti 48 V a po sepnutí el. trakce chladí na max. výkon bez ohledu na vadná ind. čidla nebo el. karty.\n3. Nyní jedeme dále v režimu „P“ Nouze, tedy platí zásady: neukazuje ručka Tahu, stojí uprostřed. Parkovací brzda je trvale zabrzděna (nelze klasicky EDB + minus), musíme přídavnou brzdou zabrzdit až do aretované polohy a potom odbrzdit, tím se odparkuje i parkovací brzda – jinak to neodparkujete! Asi budou potíže s volnoběžnými otáčkami. Z řídicího vozu není možná jízda na nouzi.\n4. Jen v EDB: vypni EDB a pokračuj.\n5. Jen u jedné TS v jízdě: odutráluj vadnou TS, jeď na schopnou. Kontroluj KM 171, 172, 173 / KM 271, 272, 273, jističe, točení ventilátorů a čidla (karty YVZ1 – spodní dvě LED).\n6. U obou TS: zkontroluj stykače KM 70, 74, když nespínají, klidové doteky KM 71, 75 a kontakty relé KR 9 a KR 21.\n7. Ventilátory po odpadu výkonu dobíhají asi 30 s – to je chvíle na kontrolu, zda se točí (u 1. a 2. nápravy, plíšek L). Čidlo lze ověřit: po stažení zelené hadičky musí LED pulzovat podle plíšku.\n8. Nesmí být poškozený kabel k čidlu – pak nepomůže nic.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "dBdLZ2lAcGB6IBnnncqN",
+        "kod": "IPE",
+        "loko": "843",
+        "nazev": "Přetížení EDB",
+        "popis": "Brzdný proud vyšší než 560 A – volnoběh a neutrál obou TS. Relé KU 21 (se západkou) a KU 22 jsou v levém horním rohu TR.",
+        "postup": "1. V TR odblokuj západku relé KU 21.\n2. Při opakování vypni EDB spínačem na HR (st. A); KU 21 je přesto nutné vybavit.\n3. Brzdová váha se nemění. Na výkon jen po nezbytně nutnou dobu do opravy (ČD V2, příloha 9).",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "eeUXbYJYzX8u4Zccndg0",
+        "kod": "SMER",
+        "loko": "843",
+        "nazev": "Není navolen směr",
+        "popis": "Není navolen směr směrovou pákou – výkon 0.",
+        "postup": "1. Navol směr směrovou pákou.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "fIECIZhqO1mY4NJ4BgEA",
+        "kod": "NSTP",
+        "loko": "843",
+        "nazev": "Na 943 stopnou motory při aktivním stanovišti",
+        "popis": "Řídicí vůz samovolně posílá do motorového vozu nouzový stop.",
+        "postup": "1. Na motorovém voze v CRV zkontroluj řádek NSTP – nesmí tam být hvězdička.\n2. Na řídicím voze shoď jistič spotřeby.\n3. Na motorovém voze shoď baterie a motory znovu nastartuj.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "fgkP83dlWVrfnGn6LRQ5",
+        "kod": "IKS",
+        "loko": "843",
+        "nazev": "Dveře trakčního rozvaděče – STOP",
+        "popis": "Otevřený vstup do TR (koncové spínače SQ 5, 6, 7) – stopnou oba diesely.",
+        "postup": "1. Zavři a zajisti všechny vstupy do TR: velké dveře od st. A, dvířka pod signalizačním panelem a vstup z WC (pozor na přebalovací pult).\n2. Diesely znovu nastartuj.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "gTzszk399KA0If68odFf",
+        "kod": "VÝFUK DISPLEJ",
+        "loko": "843",
+        "nazev": "NESCHVÁLENÁ MANIPULACE – Teplota výfukových plynů – DISPLEJ",
+        "popis": "Vykrácení vadného čidla (teplota výfukových plynů, okruh DISPLEJ) propojením dvou svorek na svorkovnici nad sklem na boku trakčního rozvaděče. Propoj vždy jen dvojici svorek příslušné trakční skupiny.",
+        "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Svorkovnice je nad sklem na boku trakčního rozvaděče.\n3. TS I (1. diesel) – čidlo BT104:  propoj svorky  ▶ 525 ◀ ═ ▶ 527 ◀\n4. TS II (2. diesel) – čidlo BT204:  propoj svorky  ▶ 573 ◀ ═ ▶ 575 ◀\n5. Výsledek: na displeji se u této skupiny ukáže 0 °C – teplotu pak nevidíš, sleduj motor jinak.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "gVYixWWDcXAKFYBmJoCZ",
+        "kod": "WEBASTO",
+        "loko": "843",
+        "nazev": "Webasto netopí",
+        "popis": "Topení zhasíná, kouří, nesvítí kontrolka plamene (při dostatku vody ve vyrovnávací nádrži).",
+        "postup": "1. Spouštět topení s otevřenou hlavou je ZAKÁZÁNO – nebezpečí výbuchu!\n2. Sundej kulatý kryt (6 šroubů), na pravé straně spalovací hlavy povol šroub a hlavu odklop doleva.\n3. Vytáhni elektrody a talířek se sklíčkem, vyčisti sklíčko a fotobuňku.\n4. Hlavu zavři a zajisti, nasaď kryt. Zkontroluj i filtr nafty (asi metr vlevo od Webasta v plechové krabici).\n5. Nepomůže-li čištění, přepni topení do „TOPENÍ – NOUZOVÁ REGULACE“.",
+        "zavaznost": "jedeš"
+    },
+    {
+        "id": "ghjgTbHt9u0oucXJ1JaZ",
+        "kod": "SUŠIČKA",
+        "loko": "843",
+        "nazev": "Porucha sušičky vzduchu",
+        "popis": "Slyšitelný únik vzduchu z odkalovacího ventilu sušičky – může být tak velký, že ho kompresor nestačí doplnit.",
+        "postup": "1. Ověř, že vzduch opravdu uniká z odkalovacího ventilu sušičky.\n2. Na tělese sušičky přestav táhlo zprava doleva do polohy BYPAS ON.\n3. POZOR: sušička je vyřazená, vzduch jde do hlavních vzduchojemů nevysušený – častěji ručně odkaluj (hlavně v zimě).",
+        "zavaznost": "jedeš"
+    },
+    {
+        "id": "gpR407EmQzn4Zf0eyN1b",
+        "kod": "ZKR1, ZKR2",
+        "loko": "843",
+        "nazev": "Zkrat trakce",
+        "popis": "Některý ze zkratů ZKI, ZU, ZKB, ZKA (viz diagnostika DgTr) – volnoběh.",
+        "postup": "1. Informace z tabulky poruch; zmizí, když pomine příčina.\n2. Podrobně: ZKA (AZI > 4900 – vadné čidlo proudu/napětí), ZBK (budicí proud > 470 A po > 2 s – trakční usměrňovač GU 101/201 nebo čidlo UA 105), ZKU (napětí za usměrňovačem > 1000 V – buzení alternátoru), ZKI (kotevní proud TM > 1000 A – zkrat v trakčním motoru). Na trati řešitelné jen jízdou na druhou TS, nahlas poruchu.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "h1xDOnc9z7wB33IOCulK",
+        "kod": "DISPLEJ",
+        "loko": "843",
+        "nazev": "Nerozsvítí se displej, trvale svítí červené tlačítko",
+        "popis": "Není napájení displeje, nefunguje DPV ani CRV. SV8 nepomůže.",
+        "postup": "1. Poklepej na stykač napájení displeje – je pod DPV vedle stykače kompresoru.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "hzGlSB37jX26LntK7Z11",
+        "kod": "JS",
+        "loko": "843",
+        "nazev": "Jízda není skutečná (JS)",
+        "popis": "Hlášení „jízda není skutečná“.",
+        "postup": "1. Shoď řídicí vůz do baterií a shoď jistič Start/Stop.\n2. Přebij HP a natáhni EDB.\n3. Zdvoj UIC kabely.\n4. Na motorovém voze zmáčkni propiskou modré čudlíky na KR 114 a KR 214.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "ijed0gcQvLu0iLvcsuDb",
+        "kod": "D1, PODVOZEK",
+        "loko": "843",
+        "nazev": "Vyřazení brzdy jednoho podvozku (ventily DAKO D1)",
+        "popis": "Vedle vzduchového panelu č. 1 (malý nástupní prostor) jsou dva ventily DAKO D1, které plní brzdové válce podvozků.",
+        "postup": "1. Kohoutem u ventilu D1 lze uzavřít vzduch k brzdovým válcům jednoho nebo druhého podvozku.\n2. Na panelu č. 1 musí být za provozu otevřené kohouty brzd doplňkové, parkovací a přídavné (motýlky svisle).\n3. Je-li vůz tažen bez vzduchu v hlavních jímkách (nepropojené žluté hadice), musí být kohout HP / NP na panelu č. 2 otevřen – jinak vůz nebrzdí.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "j3ARbWYZscfeMdsE0kfW",
+        "kod": "SVORKY, SVORKOVNICE",
+        "loko": "843",
+        "nazev": "NESCHVÁLENÁ MANIPULACE – přehled svorek čidel",
+        "popis": "Přehled všech svorek pro vykrácení čidel teploty na svorkovnici nad sklem na boku trakčního rozvaděče. Propoj vždy jen dvojici svorek příslušné trakční skupiny.",
+        "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. DISPLEJ – teplota vody:  TS I ▶ 512 ═ 513 ◀ (BT103)   |   TS II ▶ 560 ═ 561 ◀ (BT203)\n3. DISPLEJ – teplota oleje:  TS I ▶ 514 ═ 515 ◀ (BT101)   |   TS II ▶ 562 ═ 563 ◀ (BT201)\n4. DISPLEJ – teplota výfukových plynů:  TS I ▶ 525 ═ 527 ◀ (BT104)   |   TS II ▶ 573 ═ 575 ◀ (BT204)\n5. DISPLEJ – teplota plnicího vzduchu:  TS I ▶ 529 ═ 530 ◀ (BT106)   |   TS II ▶ 577 ═ 578 ◀ (BT206)\n6. POČÍTAČ YHV8 – teplota vody (Tv):  TS I ▶ 543 ═ 544 ◀ (BT107)   |   TS II ▶ 591 ═ 592 ◀ (BT207)\n7. POČÍTAČ YHV8 – teplota oleje (To):  TS I ▶ 516 ═ 517 ◀ (BT102)   |   TS II ▶ 564 ═ 565 ◀ (BT202)\n8. Displej: ukáže 0 °C, teplota se nezobrazuje. Počítač YHV8: vyřadí ochranu ITD – hrozí havárie dieselu!",
+        "zavaznost": "info"
+    },
+    {
+        "id": "kt74KMUhvFx0qLjP4CmR",
+        "kod": "VODA DOPLNĚNÍ",
+        "loko": "843",
+        "nazev": "Doplnění chladicí kapaliny",
+        "popis": "Pod vyrovnávací nádrží (strop velkého nástupního prostoru) jsou 4 kohouty: dva větší k okruhům SM A a SM B (za provozu otevřené), dva menší – odvzdušnění a přepad (za provozu zavřené).",
+        "postup": "1. Tlakově: hrdlo + otevři kohout za hrdlem + společný kohout (je jen jeden, na levé straně) + kohout pod vyrovnávací nádrží + odvzdušnění a přepad. Odvzdušnění a přepad potom zavři.\n2. Ručním čerpadlem (menší množství): otevři kohout u čerpadla + společný kohout. Odvzdušnění a přepad otvírat nemusíš.\n3. Při úniku: vypni SA 50 v HR na 1. st. (rychlé rozdělení okruhů), zjisti netěsný okruh a zavři k němu kohout pod vyrovnávací nádrží.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "l3hsF8xziZpSHzwKq4a7",
+        "kod": "BH1, BH2",
+        "loko": "843",
+        "nazev": "Blok ovládání chlazení dieselů",
+        "popis": "Bloky BH jsou v TR vpravo nahoře, dole svítí zelená (napájení) a žlutá (povel ke chlazení) LED. Nesvítí-li zelená, je prasklá pojistka 0,5 A – ventilátor pak běží jen na střední otáčky.",
+        "postup": "1. V teplém počasí přepni za sklem SA 51 na ruční chlazení.\n2. Výměna pojistky: vyloupni dvě krytky nahoře, povytáhni tištěné spoje, pojistka je na předním (dát 0,8 A, snese i 1 A).\n3. Chlazení blokuje i relé požáru KR 69 (při požáru vypíná chlazení).",
+        "zavaznost": "jedeš"
+    },
+    {
+        "id": "lj4yMQi9IE7C5KAM5o9v",
+        "kod": "DVEŘE",
+        "loko": "843",
+        "nazev": "Zlobí otvírání dveří",
+        "popis": "Dveře se neotvírají spolehlivě.",
+        "postup": "1. Otoč ovládáním dveří o 360°.\n2. Zkontroluj, povol, případně vyměň mezivozové (MZ) kabely.",
+        "zavaznost": "jedeš"
+    },
+    {
+        "id": "mAAW6Cl2vkQ5dr4gWTcC",
+        "kod": "IPC1, IPC2",
+        "loko": "843",
+        "nazev": "Vodní čerpadlo – STOP",
+        "popis": "Otáčky vodního čerpadla pod 95/min – diesel stopne (asi po 20 s) a znovu nenastartuje. Na GM 15 (horní vana, 5. karta zleva) svítí LED „NV“.",
+        "postup": "1. Zkontroluj řemen náhonu vodního čerpadla.\n2. Zkontroluj čidlo otáček čerpadla BR 102 (202) u plechového kříže – bývá povolené nebo uražené. Přiblížíš-li kov, musí svit červené LED na čidle pohasínat.\n3. Pomoc na trati: vytáhni relé KR 177 (KR 277) v TR, spodní řada telefonních relé (177 šesté zprava, 277 páté zprava).\n4. Pozor: pak se nehlídá oběh vody – sleduj teplotu vody!",
+        "zavaznost": "jedeš na jednu tr. skupinu"
+    },
+    {
+        "id": "maOZKcXymwgujmnhLrLZ",
+        "kod": "SKL1, SKL2",
+        "loko": "843",
+        "nazev": "Skluz",
+        "popis": "Skluz nebo smyk – regulátor snižuje výkon.",
+        "postup": "1. Snížení výkonu je automatické; zmizí, když pomine příčina.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "nr5zkxtGGKCUuTvNI5wB",
+        "kod": "ICO",
+        "loko": "843",
+        "nazev": "Chybná manipulace (SV7 Bo–BoBo)",
+        "popis": "Přepínač SV7 je v poloze BoBo a oba diesely mají utrál – pohon nedovolí jízdu na 4 TM z jednoho agregátu.",
+        "postup": "1. HJP do „Výběh“.\n2. Jedné TS uděl neutrál, nebo vrať SV7 do základní polohy Bo.\n3. V poloze BoBo smí mít utrál jen jedna TS.\n4. Hlášení se občas objeví i bez chyby obsluhy při spínání relé KR 23 (relé brzdy).",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "pG4LQ7V5ykKhVfanLrvK",
+        "kod": "!CER, !VEN",
+        "loko": "843",
+        "nazev": "Porucha čerpadla / ventilátoru topení",
+        "popis": "Porucha oběhového čerpadla topení (!CER) nebo ventilátoru topení (!VEN).",
+        "postup": "1. Informativní hlášení; zmizí, když pomine příčina.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "pJNwozQtIArB8mVlq7Gt",
+        "kod": "EDB VYKRÁCENÍ",
+        "loko": "843",
+        "nazev": "NESCHVÁLENÁ MANIPULACE – vykrácení stykačů EDB",
+        "popis": "Když 843 nejede a ukazuje 10 % tahu, protože nesepnuly klidové doteky stykačů brzdy. Příručka vykrácení EDB stykačů výslovně zakazuje.",
+        "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Otevřením TR stopnou diesely.\n3. Na KM 223 (stykač první zleva ve třetí řadě odspodu, dolní krabička, dotek vlevo, č. 2520) propoj s KM 121 (stykač druhý zprava ve spodní řadě, dolní krabička, dotek vpravo, č. 458).\n4. Při jízdě raději vypni EDB z činnosti vypínačem pod oknem vpravo.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "rU1PJLHch9fR2paNfYT9",
+        "kod": "RTr, JSK 314",
+        "loko": "843",
+        "nazev": "Není spojení s RTr",
+        "popis": "Na displeji „není spojení s RTr“ a dokola běží několik poruch. Známá příčina: vadná karta YRP1 v GM 15 a současně karta JSK 314 v CRV (karty spolu komunikují).",
+        "postup": "1. Zkus RESET CRV a DPV, případně vypnout a zapnout.\n2. Zkus nouzový provoz (SV8 do „P“).\n3. Nepomůže-li, nahlas poruchu – nutná výměna karet.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "sRGIMgithlR1rlZidc6r",
+        "kod": "!DEU",
+        "loko": "843",
+        "nazev": "Porucha hasicího zařízení",
+        "popis": "Porucha hasicí ústředny Deugra.",
+        "postup": "1. Informativní hlášení; zmizí, když pomine příčina.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "thhMwTcxkYmSq2CtN4Ip",
+        "kod": "tAS",
+        "loko": "843",
+        "nazev": "Není tlak v HP",
+        "popis": "Tlak v hlavním potrubí pod 3,0 bar (při pomocném pojezdu pod 2,5 bar) – výkon 0, volnoběh. Nesepnul tlakový spínač SP4.",
+        "postup": "1. Doplň tlak v hlavním potrubí (SP4 spíná při 4,6 bar).\n2. Zkontroluj tlakový spínač SP4 – 1. stanoviště pod pravým oknem dole, těsně pod kohoutem VZ.\n3. SP4 ovládá relé KA 19 (HR na 1. st., nahoře, 2. řada shora, 2. zprava). V krajním případě pro dojetí podlož KA 19 do sepnutého stavu.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "unkquRXVrLQVWYLvd4Tr",
+        "kod": "SÁNÍ DISPLEJ",
+        "loko": "843",
+        "nazev": "NESCHVÁLENÁ MANIPULACE – Teplota plnicího vzduchu – DISPLEJ",
+        "popis": "Vykrácení vadného čidla (teplota plnicího vzduchu, okruh DISPLEJ) propojením dvou svorek na svorkovnici nad sklem na boku trakčního rozvaděče. Propoj vždy jen dvojici svorek příslušné trakční skupiny.",
+        "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Svorkovnice je nad sklem na boku trakčního rozvaděče.\n3. TS I (1. diesel) – čidlo BT106:  propoj svorky  ▶ 529 ◀ ═ ▶ 530 ◀\n4. TS II (2. diesel) – čidlo BT206:  propoj svorky  ▶ 577 ◀ ═ ▶ 578 ◀\n5. Výsledek: na displeji se u této skupiny ukáže 0 °C – teplotu pak nevidíš, sleduj motor jinak.",
+        "zavaznost": "info"
+    },
+    {
+        "id": "v1kzXM9a1W6G80fZymiw",
+        "kod": "DPV",
+        "loko": "843",
+        "nazev": "Porucha diagnostického počítače DPV",
+        "popis": "Volnoběh a neutrál všech TS, na DPV svítí LED ERR. Monitor může zhasnout, ARR a regulace výkonu obvykle fungují.",
+        "postup": "1. Stiskni RESET na čelním panelu DPV.\n2. Nepomůže-li, vypni a zapni DPV vypínačem.\n3. Přepni SB84 v HR na st. A do polohy „porucha DPV“ a uděl utrál.\n4. Při zhaslém monitoru zjišťuj další poruchy na panelu AH v RTr a podle LED na trakčním regulátoru.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "v5Izt1bhGIfEu5WBe9yP",
+        "kod": "NOUZE, SV8",
+        "loko": "843",
+        "nazev": "Nouzový provoz 843",
+        "popis": "Postup pro jízdu v nouzovém režimu (porucha počítačů CRV/DPV).",
+        "postup": "1. Při stojícím vozidle přepni SV8 v TR za sklem z „R“ do „P“ (porucha).\n2. Přepínač DPV v HR na 1. st. (horní dvířka) přepni do polohy „P“.\n3. Zabrzdi přídavnou brzdu naplno v aretované poloze (B2) – po odbrzdění se zruší parkovací brzda (HJP BE + tlačítko v režimu „P“ nefunguje).\n4. Podle teploty vody vypni naftové topení z „AUTOM 1/2“ a zapni „TOPENÍ – NOUZOVÁ REGULACE“; když teplota dál roste, zapni „NOUZOVÉ CHLAZENÍ“ a hlídej chlazení spalovacích motorů.\n5. V režimu „P“ nefunguje: EDB, ARR, přepínač „Závěr brzdy“, parkovací brzda, ukazatel poměrného tahu. Vůz nelze dálkově řídit, není hlídána ventilace TM a nešuntuje.\n6. Nad 80 km/h sniž výkon, výkonem raději nejezdi nad cca 85 km/h (nebezpečné napětí na alternátoru).\n7. Při postrku ručně zavři v brzdovém rozvaděči 2 kohouty k panelu DAKO BSE (nefunguje „Závěr brzdy“).",
+        "zavaznost": "jedeš"
+    },
+    {
+        "id": "vctxpi4dUCdslYdiC44A",
+        "kod": "SGC",
+        "loko": "843",
+        "nazev": "Porucha vypružení",
+        "popis": "Většinou jen signalizace, bez poruchy.",
+        "postup": "1. Pokud je jeden nebo více měchů prázdných nebo z kostky silně uniká vzduch, vypnout kohouty na podélníku na celé lokomotivě. S vadným měchem rychlost max. 80 km/h.\n2. Špatně sepnutý jistič FA 56 – jistič „Větrání rozváděčů a signalizace vzduch. vypružení“ v RTO.",
+        "zavaznost": "jedeš"
+    },
+    {
+        "id": "w5s51OyST3XC7EYoRac6",
+        "kod": "RIBG, RIB, IBJ",
+        "loko": "843",
+        "nazev": "Nespíná stykač buzení",
+        "popis": "Vůz naběhne, za chvíli shodí výkon a rozsvítí se červené tlačítko pod oknem. Porucha pomocných klidových doteků stykačů.",
+        "postup": "1. Někdy stačí zastavit – motor znovu naběhne bez poruchy.\n2. Přebij tlak vzduchu (nízkotlaké přebití) a vypni EDB.\n3. Zkus nouzový provoz (SV8 do „P“).\n4. Shoď vůz do baterií a znovu zapni.\n5. Zkontroluj pomocné kontakty linkových stykačů (čtyři úplně dole).",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "xeitPYRjjBsfJUSWv9dB",
+        "kod": "IPT",
+        "loko": "843",
+        "nazev": "Odpojené vstupní signály trakce",
+        "popis": "Spínač vstupních signálů SV6 je v poloze „0“ – nejde START ani UTRÁL.",
+        "postup": "1. Přepni SV6 z polohy „0“ do provozní polohy.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "xfRNHs7sN11IJdrh8Prx",
+        "kod": "POL1, POL2",
+        "loko": "843",
+        "nazev": "Nízký tlak oleje (pod 1 bar)",
+        "popis": "Tlak oleje nižší než 1,0 bar – neutrál a volnoběh. Pod 1,5 bar regulátor sníží výkon na 60 % (POL3), pod 0,6 bar diesel stopne (IPO).",
+        "postup": "1. V diagnostice pohonu (login 0,3) ověř skutečný tlak oleje.\n2. Když závada pomine, zkus utrálovat obě skupiny a sleduj, zda se zopakuje.\n3. Trvá-li na jednom dieselu, stopni ho a jeď na druhou TS.\n4. Ukazuje-li monitor tlak vyšší, může jít o mylnou informaci – pro dojetí lze vytáhnout KR 176 (276); diesel dál chrání druhé čidlo (IPO).",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "yFPpmAydVkjOYCCKx0tA",
+        "kod": "TVO1, TVO2",
+        "loko": "843",
+        "nazev": "Vysoká teplota vody",
+        "popis": "Teplota chladicí vody vyšší než 105 °C – volnoběh.",
+        "postup": "1. Nech motor dochladit – jeď se zdravým dieselem, případně zapni ruční (trvalé) chlazení.\n2. Zkontroluj znečištění chladiče (vyfoukat stlačeným vzduchem).\n3. Relé přehřátí KR 176 (276) při skutečném přehřátí nevytahuj – hrozí havárie.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "yGXo52FKCiRZ9ShrZRG7",
+        "kod": "TVY1, TVY2",
+        "loko": "843",
+        "nazev": "Vysoká teplota výfuku",
+        "popis": "Teplota výfuku obou sekcí překročila 700 °C – volnoběh.",
+        "postup": "1. Informace z tabulky poruch; zmizí, když pomine příčina.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "yO8KhXxpF6w0EGnB5ALQ",
+        "kod": "ΣUTR, UTR",
+        "loko": "843",
+        "nazev": "Není žádný utrál",
+        "popis": "V soupravě jsou všechny trakční skupiny v neutrálu – výkon 0.",
+        "postup": "1. Uděl utrál alespoň jedné trakční skupině.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "ysSxtN0nbkho1hDEG4G3",
+        "kod": "OLEJ YHV8, To",
+        "loko": "843",
+        "nazev": "NESCHVÁLENÁ MANIPULACE – Teplota oleje – POČÍTAČ (YHV8 – To)",
+        "popis": "Vykrácení vadného čidla (teplota oleje, okruh POČÍTAČ (YHV8 – To)) propojením dvou svorek na svorkovnici nad sklem na boku trakčního rozvaděče. Propoj vždy jen dvojici svorek příslušné trakční skupiny.",
+        "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Svorkovnice je nad sklem na boku trakčního rozvaděče.\n3. TS I (1. diesel) – čidlo BT102:  propoj svorky  ▶ 516 ◀ ═ ▶ 517 ◀\n4. TS II (2. diesel) – čidlo BT202:  propoj svorky  ▶ 564 ◀ ═ ▶ 565 ◀\n5. Výsledek: v YHV8 zhasne kontrolka – ochrana ITD pro tuto veličinu je VYŘAZENA, při skutečném přehřátí hrozí havárie dieselu!",
+        "zavaznost": "info"
+    },
+    {
+        "id": "ghINN0001",
+        "kod": "INN",
+        "loko": "843",
+        "nazev": "Signál utrálu (negace neutrálu)",
+        "popis": "INN-A / INN-B jde z relé utrálu KR103 (KR203) do regulátoru ČKD na vstupní kartu YIN11 příslušného motoru (A = přední, B = zadní). Říká regulátoru, že skupina má utrál – „zařazená jízda“. U řady 810 to odpovídá přepínači N-J v poloze J.",
+        "postup": "1. Řetězec: KR137 (237) start-stop je podmínka pro utrál → KR114 (214) předvolba utrálu (přídrž přes SV11 v poloze 1/2, v poloze 0 odpadne) → KR103 (203) negace neutrálu: signalizace v RTr a signál INN do YIN11.\n2. Souvisí: KR116 (216) neutrál (tlačítko SB15 / NEUTR z CRV); KR23 v brzdě propojí utrály, aby brzdily všechny TM.\n3. V diagnostice: je RUO, ale chybí RIBG → jedna z možností je, že chybí INN, tedy skupina nemá utrál.\n4. Na monitoru v zobrazení POHON zkontroluj skutečný stav utrál/neutrál.\n5. Hláška „Není žádný utrál“ sama o sobě není porucha. Utrál uděl tlačítkem SB11 (start + utrál), jednotlivě nebo centrálně, ale až když se na obrazovce rozsvítí kurzor.\n6. Po přepnutí SV11 do polohy 0 a zpět se utrál musí udělit znovu.\n7. LED R2 (KR103) / R3 (KR203) na panelu vstupních signálů ukážou, jestli relé seplo.\n8. Když utrál nejde udělit ani jedné skupině, zkontroluj KR71 (sdružená porucha trakce) – jeho klidový kontakt po zásahu ochran rozpíná relé utrálu. Nejdřív najdi a odstraň příčinu ochrany, pak nuluj SB23.\n9. ZAKÁZÁNO: přemosťovat KR71 nebo ručně dotlačovat KR114/KR103, aby se utrál udělil při aktivní poruše trakce.",
+        "zavaznost": "nejedeš"
+    },
+    {
+        "id": "ghRUO0001",
+        "kod": "RUO",
+        "loko": "843",
+        "nazev": "PORUCHA RUO – PO ZAŘAZENÍ SMĚRU CHYBÍ RUO (NENÍ RUO), NEJEDE",
+        "popis": "RUO = SEPNUTÝ KM3 + KLIDOVÉ KONTAKTY BRZDOVÝCH STYKAČŮ (KM121, 221, 120, 220, 22, 123, 223).",
+        "postup": "1. SH1 DO 0 A ZNOVU ZAŘADIT SMĚR → RUO JE → JEĎ\n2. VYPNOUT EDB – SV27 (HR) DO 0 → VYKRÁTÍ KONTAKTY BRZDOVÝCH STYKAČŮ → RUO NASKOČÍ → BOD 3. RUO CHYBÍ → BOD 4\n3. KONTROLA V RTS, ZDA BRZDOVÝ STYKAČ NEVISÍ → NEVISÍ → JEĎ BEZ EDB. VISÍ → NEJEĎ\n4. FA21 (RTr), SB23 / KR70 (TLAK V HP – SP4 3,5 BAR), KU1 (IPI), QP SOUHLASÍ SE SMĚREM → ZÁVADA V OBVODU KM3 → OHLÁSIT\n5. V OBRAZOVCE CRV ZKONTROLUJ HVĚZDIČKY U TAS (SP4), TGS (SP1)\n6. TBS / TCS SVÍTÍ → NÍZKOTLAKÉ PŘEBITÍ (SB27)\n7. NEPOMŮŽE → NA SP9 / SP10 OTOČIT STAVĚCÍM ŠROUBEM CCA O 1 OTÁČKU DOPRAVA\n8. NEFUNGUJE → SV27 DO 0, JEĎ NA PNEUMATICKOU BRZDU, OHLÁSIT\n9. ⚠️ NOUZOVĚ: VYKRÁTIT KONTAKTY EDB PROPOJKOU MEZI VODIČI 2520 A 458 → POUZE PŘI SV27 V 0 A KDYŽ ŽÁDNÝ BRZDOVÝ STYKAČ FYZICKY NEVISÍ. JEĎ BEZ EDB A OHLÁSIT\n10. ⚠️ ZAKÁZÁNO: VYKRÁTIT 2520–458 NEBO JET BEZ EDB, KDYŽ BRZDOVÝ STYKAČ FYZICKY VISÍ. ZAKÁZÁNO TAKÉ PŘEMOSŤOVAT KONTAKTY KM3, KU1 A KR70, RUČNĚ DOTLAČOVAT STYKAČE A SEŘIZOVAT SP9 / SP10 BEZ OVĚŘENÍ, ŽE JE VŮZ ODBRZDĚNÝ.",
+        "zavaznost": "nejedeš"
+    }
 ]
