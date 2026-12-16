@@ -27,15 +27,6 @@
   "zavaznost": "nejedeš"
  },
  {
-  "id": "1FEP0CToAwL6BDyCIEOi",
-  "kod": "VODA DISPLEJ",
-  "loko": "843",
-  "nazev": "NESCHVÁLENÁ MANIPULACE – Teplota vody – DISPLEJ",
-  "popis": "Vykrácení vadného čidla (teplota vody, okruh DISPLEJ) propojením dvou svorek na svorkovnici nad sklem na boku trakčního rozvaděče. Propoj vždy jen dvojici svorek příslušné trakční skupiny.",
-  "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Svorkovnice je nad sklem na boku trakčního rozvaděče.\n3. TS I (1. diesel) – čidlo BT103:  propoj svorky  ▶ 512 ◀ ═ ▶ 513 ◀\n4. TS II (2. diesel) – čidlo BT203:  propoj svorky  ▶ 560 ◀ ═ ▶ 561 ◀\n5. Výsledek: na displeji se u této skupiny ukáže 0 °C – teplotu pak nevidíš, sleduj motor jinak.",
-  "zavaznost": "info"
- },
- {
   "id": "1TmELIeLjOw2Jx9YVMYF",
   "kod": "10%, 10 % TAHU",
   "loko": "843",
@@ -59,7 +50,7 @@
   "loko": "843",
   "nazev": "Vysoká teplota oleje",
   "popis": "Teplota oleje vyšší než 125 °C – volnoběh.",
-  "postup": "1. Nech motor dochladit, jeď se zdravým dieselem.\n2. Viz také ITD (přehřátí dieselu).",
+  "postup": "1. Nech motor dochladit, jeď se zdravým dieselem.\n2. Viz také ITD (přehřátí dieselu).\n3. ⚠ NESCHVÁLENÁ MANIPULACE – VADNÉ ČIDLO: VYKRÁTIT ČIDLO NA SVORKOVNICI NAD SKLEM NA BOKU TR\n- PŘED VYKRÁCENÍM ZKONTROLUJ NÁPLŇ OLEJE (MĚRKA OLEJE NA DIESELU)\n- TS I (BT101): 514 ═ 515\n- TS II (BT201): 562 ═ 563\n- NA DISPLEJI 0 °C → SLEDUJ MOTOR JINAK",
   "zavaznost": "nejedeš"
  },
  {
@@ -158,7 +149,7 @@
   "loko": "843",
   "nazev": "Vysoká teplota sání",
   "popis": "Teplota sání vyšší než 93 °C – volnoběh.",
-  "postup": "1. Informace z tabulky poruch; zmizí, když pomine příčina.",
+  "postup": "1. Informace z tabulky poruch; zmizí, když pomine příčina.\n2. ⚠ NESCHVÁLENÁ MANIPULACE – VADNÉ ČIDLO: VYKRÁTIT ČIDLO NA SVORKOVNICI NAD SKLEM NA BOKU TR\n- TS I (BT106): 529 ═ 530\n- TS II (BT206): 577 ═ 578\n- NA DISPLEJI 0 °C → SLEDUJ MOTOR JINAK",
   "zavaznost": "nejedeš"
  },
  {
@@ -198,15 +189,6 @@
   "zavaznost": "nejedeš"
  },
  {
-  "id": "DnUy3PthYuE2qcDgrgoH",
-  "kod": "VODA YHV8, Tv",
-  "loko": "843",
-  "nazev": "NESCHVÁLENÁ MANIPULACE – Teplota vody – POČÍTAČ (YHV8 – Tv)",
-  "popis": "Vykrácení vadného čidla (teplota vody, okruh POČÍTAČ (YHV8 – Tv)) propojením dvou svorek na svorkovnici nad sklem na boku trakčního rozvaděče. Propoj vždy jen dvojici svorek příslušné trakční skupiny.",
-  "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Svorkovnice je nad sklem na boku trakčního rozvaděče.\n3. TS I (1. diesel) – čidlo BT107:  propoj svorky  ▶ 543 ◀ ═ ▶ 544 ◀\n4. TS II (2. diesel) – čidlo BT207:  propoj svorky  ▶ 591 ◀ ═ ▶ 592 ◀\n5. Výsledek: v YHV8 zhasne kontrolka – ochrana ITD pro tuto veličinu je VYŘAZENA, při skutečném přehřátí hrozí havárie dieselu!",
-  "zavaznost": "info"
- },
- {
   "id": "G5Rxb4pSpvUIMUUKboE7",
   "kod": "BSE, BRZDIČ",
   "loko": "843",
@@ -223,15 +205,6 @@
   "popis": "Volnoběh a neutrál všech TS, vůz zabrzdí průběžnou a doplňkovou brzdou. Na CRV svítí červená LED ERR. Hlášení tAS, tBCS, !DB+, !DB- jsou při této poruše jen druhotná.",
   "postup": "1. Stiskni RESET na čelním panelu CRV.\n2. Nepomůže-li, vypni a zapni CRV vypínačem na čelním panelu.\n3. Nepomůže-li, přepni SV8 v TR z „R“ do „P“ (porucha) a uděl utrál.\n4. Pro odbrzdění přestav ovladač přídavné brzdy přechodně do plného zabrzdění (B2) a zpět – v nouzovém režimu nefunguje ARR, EDB, parkovací brzda a ukazatel PT ukazuje 0.\n5. Při držení HJP v „S“ počítej s prodlevou reakce.",
   "zavaznost": "nejedeš"
- },
- {
-  "id": "ICckpKsCkeYC5RHuuKQY",
-  "kod": "OLEJ DISPLEJ",
-  "loko": "843",
-  "nazev": "NESCHVÁLENÁ MANIPULACE – Teplota oleje – DISPLEJ",
-  "popis": "Vykrácení vadného čidla (teplota oleje, okruh DISPLEJ) propojením dvou svorek na svorkovnici nad sklem na boku trakčního rozvaděče. Propoj vždy jen dvojici svorek příslušné trakční skupiny.",
-  "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Svorkovnice je nad sklem na boku trakčního rozvaděče.\n3. TS I (1. diesel) – čidlo BT101:  propoj svorky  ▶ 514 ◀ ═ ▶ 515 ◀\n4. TS II (2. diesel) – čidlo BT201:  propoj svorky  ▶ 562 ◀ ═ ▶ 563 ◀\n5. Výsledek: na displeji se u této skupiny ukáže 0 °C – teplotu pak nevidíš, sleduj motor jinak.",
-  "zavaznost": "info"
  },
  {
   "id": "IxZkIENE5kooF1Wm09ir",
@@ -518,17 +491,8 @@
   "loko": "843",
   "nazev": "Sdružená porucha – teplota vody, tlak oleje",
   "popis": "Lokomotiva nejede, nejde vymáčknout tlačítkem poruch. Dojde k odpojení utrálu, při nízkém tlaku oleje diesel stopne.",
-  "postup": "1. Nechat vychladit jízdou pouze se zdravým dieselem (možno zapnout trvalé chlazení dieselů).\n2. Došlo-li ke stopnutí dieselu, po chvilce nastartovat, trochu pohonit v „dieselu“, sepne tlakový spínač oleje, přiutrálovat a jedu.\n3. Lze také špatnou sondu vyzkratovat – na displeji teplot se objeví 0 °C nebo v YHV8 zhasne kontrolka přehřátí To, Tv.\n4. Při opakování je možno vytáhnout relé KR 176 pro ITD1 nebo KR 276 pro ITD2 (relé v trakčním rozváděči). Potom jsme zodpovědní za teploty i tlak oleje – pokud je porucha jen v indikaci.\n5. Někdy je nutno pro dojetí vytáhnout i relé KR 173 nebo KR 273 v trakčním rozváděči – pro nízký tlak oleje (pokud je vadný vysílač tlaku oleje).\n6. Závada u jednoho motoru odpojí utrály u obou motorů!\n7. Sdružená porucha: tlak oleje < 1 bar, teplota oleje > 125 °C, teplota chladicí kapaliny > 102 °C (čidla BT107/207 voda, BT102/202 olej, BP101/201 tlak oleje; relé KR 176/276). Zásah poznáš na kartě YHV8 motoru A nebo B. Pozor: TVO (volnoběh) hlídá vodu jiným čidlem BT103/203 až nad 105 °C.\n8. Jsou-li hodnoty na obrazovce v pořádku, zjisti, který motor odpojuje utrály, a podle YHV8 najdi vadné čidlo.\n9. Zkontroluj konektor čidla a relé KR 176/276 v TR, nebo vadný motor stopni a jeď na druhý.\n10. Skutečně vysoké teploty: požaduj vyčištění chladiče. Nízký tlak oleje může způsobit netěsná příruba olejové trubky nad sacím košem (přisávání vzduchu).",
+  "postup": "1. Nechat vychladit jízdou pouze se zdravým dieselem (možno zapnout trvalé chlazení dieselů).\n2. Došlo-li ke stopnutí dieselu, po chvilce nastartovat, trochu pohonit v „dieselu“, sepne tlakový spínač oleje, přiutrálovat a jedu.\n3. ⚠ NESCHVÁLENÁ MANIPULACE – VADNÉ ČIDLO (HODNOTY NA OBRAZOVCE V POŘÁDKU): VYKRÁTIT ČIDLO NA SVORKOVNICI NAD SKLEM NA BOKU TR. PODLE KONTROLKY NA YHV8 ZJISTI, KTERÉ ČIDLO HLÁSÍ\n- PŘED VYKRÁCENÍM ZKONTROLUJ NÁPLNĚ: CHLADICÍ KAPALINU (STAVOZNAK VYROVNÁVACÍ NÁDRŽE) A OLEJ (MĚRKA OLEJE)\n- VODA Tv – TS I (BT107): 543 ═ 544, TS II (BT207): 591 ═ 592\n- OLEJ To – TS I (BT102): 516 ═ 517, TS II (BT202): 564 ═ 565\n- MÍSTO ZKRATU LZE PŘIPOJIT PŘÍPRAVEK CCA 100 Ω (ODPOVÍDÁ CCA 90 °C)\n- V YHV8 ZHASNE KONTROLKA → OCHRANA ITD JE VYŘAZENA, PŘI SKUTEČNÉM PŘEHŘÁTÍ HROZÍ HAVÁRIE DIESELU!\n4. Při opakování je možno vytáhnout relé KR 176 pro ITD1 nebo KR 276 pro ITD2 (relé v trakčním rozváděči). Potom jsme zodpovědní za teploty i tlak oleje – pokud je porucha jen v indikaci.\n5. Někdy je nutno pro dojetí vytáhnout i relé KR 173 nebo KR 273 v trakčním rozváděči – pro nízký tlak oleje (pokud je vadný vysílač tlaku oleje).\n6. Závada u jednoho motoru odpojí utrály u obou motorů!\n7. Sdružená porucha: tlak oleje < 1 bar, teplota oleje > 125 °C, teplota chladicí kapaliny > 102 °C (čidla BT107/207 voda, BT102/202 olej, BP101/201 tlak oleje; relé KR 176/276). Zásah poznáš na kartě YHV8 motoru A nebo B. Pozor: TVO (volnoběh) hlídá vodu jiným čidlem BT103/203 až nad 105 °C.\n8. Jsou-li hodnoty na obrazovce v pořádku, zjisti, který motor odpojuje utrály, a podle YHV8 najdi vadné čidlo.\n9. Zkontroluj konektor čidla a relé KR 176/276 v TR, nebo vadný motor stopni a jeď na druhý.\n10. Skutečně vysoké teploty: požaduj vyčištění chladiče. Nízký tlak oleje může způsobit netěsná příruba olejové trubky nad sacím košem (přisávání vzduchu).",
   "zavaznost": "nejedeš"
- },
- {
-  "id": "aODW8Y2QP016Ym4vYDU4",
-  "kod": "SONDA ZKRAT",
-  "loko": "843",
-  "nazev": "NESCHVÁLENÁ MANIPULACE – náhrada / zkrat sondy teploty (ITD)",
-  "popis": "Při vadné sondě teploty, která falešně hlásí ITD.",
-  "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Místo sondy teploty připoj přípravek asi 100 Ω (odpovídá asi 90 °C),\n3. nebo vadnou sondu vyzkratuj – na displeji se objeví 0 °C nebo v YHV8 zhasne kontrolka přehřátí To/Tv.\n4. Teplota pak není hlídána – sleduj ji jinak, při skutečném přehřátí hrozí havárie.",
-  "zavaznost": "info"
  },
  {
   "id": "avBQzD8TbNxIPN0tepmA",
@@ -619,15 +583,6 @@
   "popis": "Otevřený vstup do TR (koncové spínače SQ 5, 6, 7) – stopnou oba diesely.",
   "postup": "1. Zavři a zajisti všechny vstupy do TR: velké dveře od st. A, dvířka pod signalizačním panelem a vstup z WC (pozor na přebalovací pult).\n2. Diesely znovu nastartuj.",
   "zavaznost": "nejedeš"
- },
- {
-  "id": "gTzszk399KA0If68odFf",
-  "kod": "VÝFUK DISPLEJ",
-  "loko": "843",
-  "nazev": "NESCHVÁLENÁ MANIPULACE – Teplota výfukových plynů – DISPLEJ",
-  "popis": "Vykrácení vadného čidla (teplota výfukových plynů, okruh DISPLEJ) propojením dvou svorek na svorkovnici nad sklem na boku trakčního rozvaděče. Propoj vždy jen dvojici svorek příslušné trakční skupiny.",
-  "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Svorkovnice je nad sklem na boku trakčního rozvaděče.\n3. TS I (1. diesel) – čidlo BT104:  propoj svorky  ▶ 525 ◀ ═ ▶ 527 ◀\n4. TS II (2. diesel) – čidlo BT204:  propoj svorky  ▶ 573 ◀ ═ ▶ 575 ◀\n5. Výsledek: na displeji se u této skupiny ukáže 0 °C – teplotu pak nevidíš, sleduj motor jinak.",
-  "zavaznost": "info"
  },
  {
   "id": "gVYixWWDcXAKFYBmJoCZ",
@@ -792,15 +747,6 @@
   "zavaznost": "nejedeš"
  },
  {
-  "id": "unkquRXVrLQVWYLvd4Tr",
-  "kod": "SÁNÍ DISPLEJ",
-  "loko": "843",
-  "nazev": "NESCHVÁLENÁ MANIPULACE – Teplota plnicího vzduchu – DISPLEJ",
-  "popis": "Vykrácení vadného čidla (teplota plnicího vzduchu, okruh DISPLEJ) propojením dvou svorek na svorkovnici nad sklem na boku trakčního rozvaděče. Propoj vždy jen dvojici svorek příslušné trakční skupiny.",
-  "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Svorkovnice je nad sklem na boku trakčního rozvaděče.\n3. TS I (1. diesel) – čidlo BT106:  propoj svorky  ▶ 529 ◀ ═ ▶ 530 ◀\n4. TS II (2. diesel) – čidlo BT206:  propoj svorky  ▶ 577 ◀ ═ ▶ 578 ◀\n5. Výsledek: na displeji se u této skupiny ukáže 0 °C – teplotu pak nevidíš, sleduj motor jinak.",
-  "zavaznost": "info"
- },
- {
   "id": "v1kzXM9a1W6G80fZymiw",
   "kod": "DPV",
   "loko": "843",
@@ -860,7 +806,7 @@
   "loko": "843",
   "nazev": "Vysoká teplota vody",
   "popis": "Teplota chladicí vody vyšší než 105 °C (čidlo BT103 / BT203, regulátor YVZ1) – volnoběh. Ochrana ITD hlídá vodu jiným čidlem (BT107 / BT207, YHV8) a zasáhne už nad 102 °C.",
-  "postup": "1. Nech motor dochladit – jeď se zdravým dieselem, případně zapni ruční (trvalé) chlazení.\n2. Zkontroluj znečištění chladiče (vyfoukat stlačeným vzduchem).\n3. Relé přehřátí KR 176 (276) při skutečném přehřátí nevytahuj – hrozí havárie.",
+  "postup": "1. Nech motor dochladit – jeď se zdravým dieselem, případně zapni ruční (trvalé) chlazení.\n2. Zkontroluj znečištění chladiče (vyfoukat stlačeným vzduchem).\n3. ⚠ NESCHVÁLENÁ MANIPULACE – VADNÉ ČIDLO (TEPLOTA NA MOTORU JE V POŘÁDKU): VYKRÁTIT ČIDLO NA SVORKOVNICI NAD SKLEM NA BOKU TR\n- PŘED VYKRÁCENÍM ZKONTROLUJ NÁPLŇ CHLADICÍ KAPALINY (STAVOZNAK VYROVNÁVACÍ NÁDRŽE, ÚNIK Z OKRUHU)\n- TS I (BT103): 512 ═ 513\n- TS II (BT203): 560 ═ 561\n- NA DISPLEJI SE UKÁŽE 0 °C → TEPLOTU NEVIDÍŠ, SLEDUJ MOTOR JINAK\n4. Relé přehřátí KR 176 (276) při skutečném přehřátí nevytahuj – hrozí havárie.",
   "zavaznost": "nejedeš"
  },
  {
@@ -869,7 +815,7 @@
   "loko": "843",
   "nazev": "Vysoká teplota výfuku",
   "popis": "Teplota výfuku obou sekcí překročila 700 °C – volnoběh.",
-  "postup": "1. Informace z tabulky poruch; zmizí, když pomine příčina.",
+  "postup": "1. Informace z tabulky poruch; zmizí, když pomine příčina.\n2. ⚠ NESCHVÁLENÁ MANIPULACE – VADNÉ ČIDLO: VYKRÁTIT ČIDLO NA SVORKOVNICI NAD SKLEM NA BOKU TR\n- TS I (BT104): 525 ═ 527\n- TS II (BT204): 573 ═ 575\n- NA DISPLEJI 0 °C → SLEDUJ MOTOR JINAK",
   "zavaznost": "nejedeš"
  },
  {
@@ -880,15 +826,6 @@
   "popis": "V soupravě jsou všechny trakční skupiny v neutrálu – výkon 0.",
   "postup": "1. Uděl utrál alespoň jedné trakční skupině.",
   "zavaznost": "nejedeš"
- },
- {
-  "id": "ysSxtN0nbkho1hDEG4G3",
-  "kod": "OLEJ YHV8, To",
-  "loko": "843",
-  "nazev": "NESCHVÁLENÁ MANIPULACE – Teplota oleje – POČÍTAČ (YHV8 – To)",
-  "popis": "Vykrácení vadného čidla (teplota oleje, okruh POČÍTAČ (YHV8 – To)) propojením dvou svorek na svorkovnici nad sklem na boku trakčního rozvaděče. Propoj vždy jen dvojici svorek příslušné trakční skupiny.",
-  "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – odporuje příručce a vyřazuje ochranu. Jen na vlastní odpovědnost.\n2. Svorkovnice je nad sklem na boku trakčního rozvaděče.\n3. TS I (1. diesel) – čidlo BT102:  propoj svorky  ▶ 516 ◀ ═ ▶ 517 ◀\n4. TS II (2. diesel) – čidlo BT202:  propoj svorky  ▶ 564 ◀ ═ ▶ 565 ◀\n5. Výsledek: v YHV8 zhasne kontrolka – ochrana ITD pro tuto veličinu je VYŘAZENA, při skutečném přehřátí hrozí havárie dieselu!",
-  "zavaznost": "info"
  },
  {
   "id": "ghINN0001",
