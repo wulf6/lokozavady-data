@@ -302,7 +302,7 @@
   "loko": "843",
   "nazev": "Tlak oleje – STOP",
   "popis": "Tlak mazacího oleje pod 0,6 bar – diesel samočinně stopne (relé KR 173/273, čidla BP 102/202). Stopne jen postižený diesel.",
-  "postup": "1. Postižený diesel nech stát a jeď na druhou TS.\n2. Do obvodu relé KR 173 (273) nezasahuj a relé nevytahuj – hrozí havárie dieselu!",
+  "postup": "1. Postižený diesel nech stát a jeď na druhou TS.\n2. ZKONTROLUJ HLADINU OLEJE (MĚRKA OLEJE NA DIESELU) → NÍZKÁ HLADINA → DIESEL NESTARTUJ, JEĎ NA DRUHOU TS\n3. ⚠ NESCHVÁLENÁ MANIPULACE – HLADINA OLEJE V POŘÁDKU (VADNÝ VYSÍLAČ TLAKU): VYŘADIT RELÉ KR 173 (1. DIESEL) / KR 273 (2. DIESEL) V TR – VYTÁHNOUT\n- OTEVŘENÍM TR STOPNOU DIESELY\n- DIESEL PAK NENÍ CHRÁNĚN PROTI NÍZKÉMU TLAKU OLEJE → HLÍDEJ TLAK OLEJE NA DISPLEJI, PŘI POKLESU DIESEL OKAMŽITĚ STOPNI",
   "zavaznost": "jedeš na jednu tr. skupinu"
  },
  {
