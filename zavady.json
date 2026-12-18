@@ -844,5 +844,239 @@
   "popis": "RUO = SEPNUTÝ KM3 + KLIDOVÉ KONTAKTY BRZDOVÝCH STYKAČŮ (KM121, 221, 120, 220, 22, 123, 223).",
   "postup": "1. SH1 DO 0 A ZNOVU ZAŘADIT SMĚR → RUO JE → JEĎ\n2. VYPNOUT EDB – SV27 (HR) DO 0 → VYKRÁTÍ KONTAKTY BRZDOVÝCH STYKAČŮ → RUO NASKOČÍ → BOD 3. RUO CHYBÍ → BOD 4\n3. KONTROLA V RTS, ZDA BRZDOVÝ STYKAČ NEVISÍ → NEVISÍ → JEĎ BEZ EDB. VISÍ → NEJEĎ\n4. FA21 (RTr), SB23 / KR70 (TLAK V HP – SP4 3,0 BAR), KU1 (IPI), QP SOUHLASÍ SE SMĚREM → ZÁVADA V OBVODU KM3 → OHLÁSIT\n5. RUO JE, ALE PT = 0 % → V OBRAZOVCE CRV ZKONTROLUJ HVĚZDIČKY U TAS (SP4), TGS (SP1)\n6. SVÍTÍ HVĚZDIČKA U TBS (SP9) / TCS (SP10) → NÍZKOTLAKÉ PŘEBITÍ (SB27)\n7. NEPOMŮŽE → NA SP9 / SP10 OTOČIT STAVĚCÍM ŠROUBEM CCA O 1 OTÁČKU DOPRAVA\n8. ⚠️ NOUZOVĚ: VYKRÁTIT KONTAKTY EDB PROPOJKOU MEZI VODIČI 2520 A 458 → POUZE PŘI SV27 V 0 A KDYŽ ŽÁDNÝ BRZDOVÝ STYKAČ FYZICKY NEVISÍ. JEĎ BEZ EDB A OHLÁSIT\n9. ⚠️ ZAKÁZÁNO: VYKRÁTIT 2520–458 NEBO JET BEZ EDB, KDYŽ BRZDOVÝ STYKAČ FYZICKY VISÍ. ZAKÁZÁNO TAKÉ PŘEMOSŤOVAT KONTAKTY KM3, KU1 A KR70, RUČNĚ DOTLAČOVAT STYKAČE A SEŘIZOVAT SP9 / SP10 BEZ OVĚŘENÍ, ŽE JE VŮZ ODBRZDĚNÝ.",
   "zavaznost": "nejedeš"
+ },
+ {
+  "id": "gh814001",
+  "kod": "PŘEPRAVA, VLEČENÍ",
+  "loko": "814",
+  "nazev": "Přeprava nečinné jednotky 814/914",
+  "popis": "Bez dalších opatření lze MJ přepravit max. 60 km/h na vzdálenost 40 km, pokud je v pořádku mechanická část pohonu (kardan, nápravová převodovka) – např. chybí palivo nebo vytekla chladicí kapalina. Se zařazeným neutrálem NKR 16 lze táhnout až 80 km/h. Při mechanickém poškození kardanu zařaď neutrál vždy!",
+  "postup": "1. Proveď aretaci nápravové převodovky NKR 16 do neutrálu (samostatná závada „NEUTRÁL, NKR 16“).\n2. Uzavři hlavní kohout na vzduchovém rozvaděči pod sedačkou v oddíle pro cestující vpravo – odvětrá se řadicí válec.\n3. Našroubuj přípravek z výbavy do pístu aretačního zařízení, tahem nahoru odblokuj řazení a nouzovou pákou nastav střední polohu – aretační píst musí zapadnout do středního otvoru.\n4. S NAPĚTÍM baterie: při zapnutém řízení rozsviť poziční světla, přímočinná brzda v poloze O2, Závěr v poloze I. Bez chodu SM je topení a osvětlení omezené kapacitou baterií. MJ lze provozovat s cestujícími.\n5. BEZ NAPĚTÍ baterie: ještě se zapnutými bateriemi odbrzdi přímočinnou brzdu, pak uzavři její kohout na horní desce vzduchového rozvaděče (spodní), uzavři kohout KBS-E a kohout za brzdičem DAKO BSE, potom vypni baterie. Konec vlaku označ viaflexovými deskami. MJ nelze provozovat s cestujícími.\n6. Bez zařazeného neutrálu: max. 40 km rychlostí max. 60 km/h, pak na 5 minut nastartuj motor (převodovka v neutrálu) a lze vléct dalších 40 km.",
+  "zavaznost": "info"
+ },
+ {
+  "id": "gh814002",
+  "kod": "NEUTRÁL, NKR 16",
+  "loko": "814",
+  "nazev": "Aretace NKR 16 do neutrálu bez nářadí",
+  "popis": "Podmínky: zapnutá baterie, tlak v napájecím potrubí nejméně 6 bar, stopnutý spalovací motor.",
+  "postup": "1. Ve vzduchovém rozvaděči pod sedačkou v oddíle pro cestující UZAVŘI kohout nad EPV OPAČNÉHO směru, než je zařazený. Ventily zleva: Vpřed – Vzad – Blokování.\n2. Na stanovišti přepínačem směru zvol opačný směr.\n3. Nouzovou pákou na nápravové převodovce posuň řadicí vidlici do střední polohy.\n4. V rozvaděči pod sedačkou uzavři hlavní přívodní kohout.\n5. Na převodovce nouzovou pákou dolaď neutrál – aretační píst zapadne do středního otvoru a pákou už nejde pohnout.\n6. Kontrola: kardanem jde ručně pootočit, nebo se při krátkém pohybu za záchranným vozidlem kardan netočí.\n7. S přípravkem: směrový přepínač do středu, uzavři hlavní kohout „Napájení“, odšroubuj zátku na blokovacím válci, našroubuj přípravek, tahem nahoru odblokuj a pákou ručního řazení posuň zhruba do polohy rovnoběžné s nápravou – blokovací píst zapadne do středního otvoru.",
+  "zavaznost": "info"
+ },
+ {
+  "id": "gh814003",
+  "kod": "CHLAZENÍ, TVCH, UT2, SA24",
+  "loko": "814",
+  "nazev": "Motor se přehřívá – nespíná chlazení",
+  "popis": "Normální teplota SM je 80–95 °C. U III. série se nad 96 °C omezuje poměrný tah (hláška na obrazovce), při 106 °C na 50 %. Série I a II (do 814 137 vč. Tria): chlazení spíná podle čidla za chladičem – Tvch 75 °C zapne, 64 °C vypne. III. série (od 814 138): spíná podle teploty za motorem, za turbem (nad 50 °C) a při retardéru.",
+  "postup": "1. Na Provozní obrazovce č. 1 pod „?“ zkontroluj hlášku „Nízká hladina chladicí kapaliny“. Doplň kapalinu do vyrovnávací nádrže ve vzduchovém rozvaděči (stavoznak na nádrži).\n2. POZOR: systém je pod tlakem – opatrně při otevírání víčka vyrovnávací nádrže.\n3. Zkontroluj klínový řemen vodního čerpadla – vidět po zvednutí boční klapky před chladičem na levé straně. Chybí-li nebo je spadlý, vozidlo je neschopné provozu.\n4. Svítí zelená vrtulka, ale teplota roste: zkontroluj termoregulátory – opatrně přiblíž ruku k výstupnímu potrubí z chladiče (pozor na popálení).\n5. Série I a II – nesvítí vrtulka: na Provozní informační obrazovce č. 1 vpravo dole zkontroluj Tvch. Je-li nízká (vadné čidlo BT 2), rozdíl proti teplotě za motorem větší než asi 10 °C, chlazení nesepne.\n6. Od 814 080: přepni spínač nouzového chlazení SA 24 v bočním rozvaděči na pravé straně do polohy I.\n7. Do 814 079 (bez spínače): odpoj jeden vodič 593 nebo 594 na převodníku teploty UT 2 (rozvaděč na pravé straně 814 ve skříni s dobíječem). Intelo pak ukáže Tvch 149 °C a chlazení běží trvale (zelený čtyřlístek). Motor se nepodchladí – má bypass.\n8. III. série (od 814 138): přepni spínač nouzového chlazení v rozvaděči na pravé straně do I. Když se ventilátor nerozběhne (vadný proporcionální ventil), na regulačním bloku na nádrži hydraulického oleje (skříň Chvalis, levá strana) povol pojistnou matku – zadní kolečko proti směru hodin – a přední rýhované kolečko točte doprava, dokud se ventilátor nerozběhne.\n9. Nepodaří-li se chlazení zprovoznit, motor stopni a vozidlo nelze provozovat – hrozí poškození motoru vysokou teplotou.",
+  "zavaznost": "nejedeš"
+ },
+ {
+  "id": "gh814004",
+  "kod": "DVEŘE",
+  "loko": "814",
+  "nazev": "Porucha dveří",
+  "popis": "Pro správnou funkci dveří musí být zářezy na 4hranech nouzových madel vodorovně.",
+  "postup": "1. Lze-li křídlo zavřít, uzamkni ho 4hranem v křídle (zářez vodorovně) a polep žlutou nálepkou „Dveře nepoužitelné“. Netěsnost vzduchu: uzavři modrý kohout u EPV dveří.\n2. Na 014 nebo 914 mysli na cestující s kolem či kočárkem, kteří by vystupovali na straně uzamčených dveří.\n3. Svítí-li stále žlutá kontrolka dveří a modrý symbol otevřených dveří, přepni v elektrickém rozvaděči zaplombovaný spínač „Blok dveří“. U III. série má opačnou logiku: v poloze 0 je blokování zapnuto, v poloze 1 vypnuto.\n4. POZOR: po přepnutí „Blok dveří“ svítí žlutá kontrolka trvale a blokování je zrušené pro všechny dveře – hrozí odjezd s otevřenými dveřmi. Sleduj dveře v zrcátkách, z okna a na obrysu vozidel na Základní obrazovce.\n5. Nouzová páka odjištění dveří odpojí elektrické i pneumatické ovládání. Pro obnovení vrať páku do svislé polohy – odjisti vytažením červeného tlačítka pod sklíčkem.\n6. POZOR u III. série: je-li 4hran v rukojeti nouzového otevření vypnutý (zářez svisle) a křídlo zavřené, dveře nesignalizují otevření a neblokují trakci – až po posunutí křídla vypne trakce a objeví se „Nezavřené dveře“.\n7. U III. série se po vypnutí baterií otevřené dveře samy nezavřou – při odstavení je zavři rukou, zajistí se západkou.\n8. MJ je schopná provozu s cestujícími, když je křídlo uzamčené a polepené; nejde-li křídlo zavřít, bezpečnost v prostoru dveří zajistí vlakový doprovod.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh814005",
+  "kod": "OPTICKÁ ZÁVORA",
+  "loko": "814",
+  "nazev": "Dveře nejdou zavřít – optická závora",
+  "popis": "Optická závora se někdy přepne do „inverzního“ režimu: za ochranným plechem trvale svítí červená LED a po zakrytí čidla svítí červená i zelená.",
+  "postup": "1. Pomalu zakrývej optickou závoru odshora (třeba kouskem papíru), dokud nesvítí jen zelená LED.\n2. Zakrytou část čidla přelep neprůhlednou izolepou nebo papírem. Závora zůstává dál v činnosti.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh814006",
+  "kod": "RAMPY",
+  "loko": "814",
+  "nazev": "Nájezdové rampy – dveře se samy zavírají",
+  "popis": "Dveře se po určité době samy zavírají, i když je u nich nájezdová rampa pro vozíčkáře.",
+  "postup": "1. Před usazením (nebo u 814/914 019 vyklopením) rampy zajisti trvalé otevření dveří otočením 4hranů v pákách nouzového otevření.\n2. Po manipulaci vrať 4hrany do provozní polohy (zářez vodorovně).",
+  "zavaznost": "info"
+ },
+ {
+  "id": "gh814007",
+  "kod": "WC",
+  "loko": "814",
+  "nazev": "WC zablokované / závady WC",
+  "popis": "Projeví se zablokováním dveří WC, na ukazateli svítí červeně škrtnuté WC. WC funguje až při tlaku 6 bar v napájecím potrubí.",
+  "postup": "1. Do buňky se dostaneš po vypnutí pohonu dveří spínačem za dvířky vpravo dole u dveří (pravá krajní poloha), pak dveře otevři ručně.\n2. Na diagnostice WC podle LED: bez vody – doplň vodojem; bez tlaku vzduchu – zkontroluj, že je kohoutek přívodu vzduchu otevřený.\n3. Stojan plný (zaplavené nebo znečištěné čidlo): tlačítkem „S“ odčerpej náplň, znečištěné čidlo umyj.\n4. Fekální nádrž plná: odsát, nebo nouzově vypustit kohoutem pod 4sedačkou v oddíle za WC (jen na určených kolejích). Chybné hlášení „Naplnění odpadní nádrže“ (žlutě): jemně poklepej kličkou na horní čidlo za dvířky pod 4sedačkou za WC – pozor na vodiče.\n5. Ucpaný odpad stojanu: tlačítkem „R“ spustíš opačné splachování. Sklop sedátko a víko a po stisku „R“ odejdi. Maximální tlak dá „R“ + „S“ současně.\n6. „Přetlak místo vakua“ (hlavně v zimě): zamrzla odvětrávací hadička pod podlahou – vtáhni ji dovnitř nebo ji uřízni nad podlahou.\n7. Protéká voda v umyvadle (neuzavřený dávkovací ventil): uzavři regulační ventil průtoku vody do umyvadla (imbus 8 nebo Torx 40 podle čísla vozu).\n8. Po odstranění příčiny zprovozni WC tlačítkem „RST“ ve výřezu krytu elektrického rozvaděče (u starších modré tlačítko reset za zrcadlem).\n9. Při odstavení je dobré uzavřít modrý kohoutek přívodu vzduchu za zrcadlem – WC jinak splachuje i při vypnutých bateriích. Po uvedení do provozu a natlakování na min. 6 bar kohoutek otevři a dej reset.\n10. Odstavení v mrazu bez temperace: odvodni nádrž ve stropě WC (kohout za zrcadlem a ve stropě), bojler a odpadní nádrž. WC bez vody nehrozí poškození mrazem.",
+  "zavaznost": "info"
+ },
+ {
+  "id": "gh814008",
+  "kod": "BSE, BRZDIČ",
+  "loko": "814",
+  "nazev": "Nouzové ovládání brzdiče DAKO BSE",
+  "popis": "Zavádí se, když nelze naplnit průběžné potrubí, tlak v něm roste nad 5 bar, nebo se brzdič chová jinak nestandardně.",
+  "postup": "1. Na stanovišti zabrzdi přídavnou brzdou do polohy B2. Na brzdiči BSE po uvolnění plomby přestav páčku z „E“ do „N“.\n2. V elektrickém rozvaděči vypni jistič BSE FA 7.\n3. Zajisti MJ proti ujetí ruční brzdou a proveď ověření ovladatelnosti dle V15/I: odbrzdi přídavnou brzdu – v HP musí být 5 bar; částečně zabrzdi – tlak v HP plynule klesá; odbrzdi – tlak se plynule doplní na 5 bar.\n4. POZOR při změně stanoviště: nejdřív na opačném stanovišti zabrzdi přídavnou brzdu, pak se vrať, odbrzdi ovladač přídavné brzdy na opouštěném stanovišti a vypni spínač řízení.\n5. POZOR: ovládání průběžné brzdy není tak citlivé, nelze použít nízkotlaké přebití, vysokotlaký švih ani ARR.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh814009",
+  "kod": "YV65, RYCHLOČINNÁ BRZDA",
+  "loko": "814",
+  "nazev": "Prudký únik vzduchu při plnění HP – rychločinná brzda",
+  "popis": "Závada v okruhu rychločinné brzdy se projeví prudkým únikem vzduchu při plnění průběžného potrubí.",
+  "postup": "1. Po zapnutí baterií zkontroluj ve vzduchovém rozvaděči svit LED na ventilu YV 65 (druhý zleva na brzdiči BSE).\n2. Nesvítí: zkontroluj (procvakni) jistič FA 6.\n3. Zkontroluj HJP na obou stanovištích (u Tria jen na stanovišti příslušné 814), že není v poloze „R“ – případně procvakni do „R“ a vrať do „V“.\n4. Pořád nesvítí a nejde naplnit HP: odstraň plombu z kohoutu vlevo pod EPV brzdiče a kohout uzavři.\n5. Rychločinné brzdění pak zaveď zaplombovaným táhlem záklopky záchranné brzdy vpravo vedle ovládacího pultu. Po použití ji ve dvířkách pultu znovu uzavři.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh814010",
+  "kod": "HP, ÚNIK VZDUCHU",
+  "loko": "814",
+  "nazev": "Nelze naplnit HP / uniká tlak z brzdového potrubí",
+  "popis": "Po zapnutí řízení a HJP do „J“ prudce klesá tlak v napájecím potrubí, nebo uniká tlak z HP za jízdy. Lepší je nejdřív nechat naplnit hlavní vzduchojem a teprve pak HJP do „J“ a zrušit „Závěr“. V zimě na 914 někdy přimrzne tlakové relé a HP nejde naplnit.",
+  "postup": "1. Zapni jistič FA 29 napájení radiostanice. Aktivovaný signál STOP z RDST (otevřený ventil KBS-E) zrušíš vypnutím a zapnutím jističe FA 29.\n2. Ovladače KBS-E dej do „Vypnuto“. Do „Provozu“ je lze zapnout při spínači řízení v I a zabrzdění přímočinnou nebo parkovací brzdou na min. 1,5 bar.\n3. Neobsloužené tlačítko bdělosti: po zastavení vypni KBS-E a po zabrzdění na min. 1,5 bar ho opět zapni. KBS-E zasáhne i po ujetí 10 m opačným směrem, než je nastavený.\n4. Aktivovaná záchranná brzda v oddíle: uzavři ventily ZB 4hranem tak, aby zářezy byly svisle.\n5. Zkontroluj, že není otevřený kohout brzdového potrubí na čele a že nejsou rozpojené brzdové hadice.\n6. Hledání úniku: uzavírej červené kohouty odzadu. POZOR – kohouty se uzavírají směrem dolů, opačně než obvykle.\n7. U nižších čísel 914/014 se prodíralo plastové ovládací vedení záchranné brzdy ve stropě – neuzavře ventil PZ 4. Netěsné vedení zaslep zalomením hadičky a zajištěním. Záchranná brzda na tomto vozidle pak nefunguje.\n8. Ve všech případech mimo „Přemostění ZB“ co nejdřív přepni ovladač „Závěru“ do polohy I. Jednotka je schopná jízdy s cestujícími.\n9. POZOR: u 814/914 působí přímočinná a parkovací brzda na obě vozidla, u Tria jen na 814 se spínačem řízení v poloze 1 (Master).",
+  "zavaznost": "nejedeš"
+ },
+ {
+  "id": "gh814011",
+  "kod": "ZB, PZB, ZÁCHRANNÁ BRZDA",
+  "loko": "814",
+  "nazev": "Záchranná brzda a přemostění ZB",
+  "popis": "Táhla ZB ovládají ventily DAKO PZ 4 – na 814 ve vzduchových rozvaděčích, na 014 a 914 za dvířky vpravo dole za přechodovým měchem. Plomba se při použití nemusí porušit.",
+  "postup": "1. Série I a II: stržené táhlo najdeš podle zářezu na 4hranu – v provozu svisle, po použití šikmo 45°.\n2. Série III (od 814 136/138): použití signalizuje akustický signál na stanovišti, blikání žluté kontrolky „Přemostění ZB“ a symbol místa aktivace na základní obrazovce. U táhla píská houkačka, dokud ventil neuzavřeš.\n3. Strženou ZB uzavři kličkou – otoč 4hranem proti směru hodin, aby zářez byl svisle.\n4. Bez přemostění: přelož HJP do „R“ – vypne se akustický signál a podpoří se zastavení.\n5. V úseku, kde se má použít přemostění: stiskni žlutě blikající tlačítko PZB vpravo na pultu (zůstane svítit), vypne se signál, EPV uzavře ovládací potrubí, a je-li HJP v „J“, brzdič doplní HP. Zastav až na konci úseku. Jednej rychle – Regionova zastaví velmi brzy.\n6. O nezastavení informuj cestující a vlakový doprovod hlášením interkomem.\n7. Nepoužiješ-li přemostění, co nejdřív přepni „Závěr“ do I – jinak se přes brzdič vypouští hlavní jímka.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh814012",
+  "kod": "START, STARTÉR",
+  "loko": "814",
+  "nazev": "Nesepne startér",
+  "popis": "Po stisku tlačítka startu nespíná startér – nejsou splněny podmínky pro sepnutí relé startu.",
+  "postup": "1. Zapnutý odpojovač baterií a spínač řízení na stanovišti.\n2. Přepínač směrů ve střední poloze.\n3. Přepínač Master/Slave v poloze Master (v poloze Slave se startují motory řízených 814).\n4. Přepínač „Nouze“ v elektrickém rozvaděči v poloze I.\n5. Napětí provozní baterie víc než 20 V.\n6. III. série (od 814 138): uvolni červený hříbek nouzového stopu na pultu (pootočit). Zkontroluj pojistku 30 A napájení vstřikovacího čerpadla v červeném pouzdře na startéru.",
+  "zavaznost": "nejedeš"
+ },
+ {
+  "id": "gh814013",
+  "kod": "NECHYTÁ, NOUZOVÝ STOP",
+  "loko": "814",
+  "nazev": "Motor se točí, ale nechytá",
+  "popis": "Startér točí motorem, ale motor nenaskočí.",
+  "postup": "1. Zkontroluj tlačítka „Nouzového stopu“ – mají aretaci v rozpojeném stavu, pootočením doprava hříbek vyskočí. Na 814/914 na obou stanovištích, u Tria jen tlačítko té 814, která nechytá.\n2. Zkontroluj palivo v nádrži a zavzdušnění palivového systému.\n3. Stopmagnet nepřitáhl páku čerpadla do polohy „Běh“ (mechanické přidření) – zkus mu pomoct. Od 814 138 je stopmagnet menší a táhlo vede pod vstřikovacími trubičkami.\n4. Slabá startovací baterie: startér neroztočí motor do zážehových otáček, nebo jen vysune pastorek.\n5. Sepne stopmagnet, ale startér se netočí – závada ve startéru, vozidlo je neschopné (všechny série).",
+  "zavaznost": "nejedeš"
+ },
+ {
+  "id": "gh814014",
+  "kod": "NOUZOVÝ START, KR3",
+  "loko": "814",
+  "nazev": "Nouzový start při slabé baterii",
+  "popis": "Pod asi 19 V přestává pracovat řídicí systém Intelo Maxi a po stisku startu nesepne relé startu KR 3.",
+  "postup": "1. Je-li v dosahu 230 V, připoj statický dobíječ a po zvednutí napětí nastartuj normálně. Po startu kabel odpoj – baterii dobíjejí alternátory.\n2. Série I a II (do 814 137 vč. Tria) bez 230 V: pod podlahou odpoj na jednom konci stopovací pružinu a táhlo čerpadla zasuň do stopmagnetu (pracovní poloha).\n3. V rozvaděči na pravé straně 814 (skříň s dobíječem) stiskni modrou páčku ručního sepnutí levého relé KR 3 a nastartuj.\n4. Zkontroluj dobíjení na ampérmetru v rozvaděči; nenabudí-li se alternátory, přidej otáčky na regulátoru vstřikovacího čerpadla. Obvykle stačí 10–15 minut.\n5. Po obnovení napětí stiskni na stanovišti tlačítko Start (řízení zapnuté, směrový přepínač v „D“) – nabudí se cívka stopmagnetu. Ve dvou stačí držet natažený stopmagnet od stisku KR 3 do stisku Startu.\n6. Nezapomeň zapojit zpět stopovací pružinu – je to jediná ochrana motoru při ztrátě tlaku oleje.\n7. III. série (od 814 138): relé KR 3 chybí. Zbývá 230 V dobíječ, nebo propojení startovací a provozní baterie startovacími kabely (nejsou ve výbavě).\n8. Slabá startovací baterie (všechny série): propoj baterie startovacími kabely nebo připoj startovací baterii na nabíječku.",
+  "zavaznost": "nejedeš"
+ },
+ {
+  "id": "gh814015",
+  "kod": "STOPMAGNET, 600 OT",
+  "loko": "814",
+  "nazev": "Motor nestopne nebo běží jen na 600 ot/min",
+  "popis": "Prasklá stopovací pružina, přidřený stopmagnet nebo vadná dioda na akčním členu Woodward (série I a II). Po stisku Stop motor nestopne, jen spadne na 600 ot/min; nebo regulátor povolí jízdu, ale otáčky se nezvednou ani v poloze „D“.",
+  "postup": "1. Motor nestopne: stopni ho mechanicky (ručně nebo nohou) na táhle stopmagnetu a znovu nastartuj – jinak nesepne převodovka. Samotné stisknutí Startu nestačí.\n2. Prasklou pružinu nějak zprovozni (uvaž), aby byla funkční.\n3. Série I a II – vadná dioda Woodward: je-li ve výbavě náhradní, vyměň ji.\n4. Není-li: uvaž palivovou páku Woodwardu (drát, tkanička) na asi 1000–1200 ot/min a nouzově dojeď zadáváním tahu HJP. Ve dvou může kolega šlapat na páku vstřikovacího čerpadla.\n5. III. série (od 814 138): přerušená pojistka napájení ovládání vstřikovacího čerpadla na přívodu startéru – motor stopne a startér se při Startu netočí.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh814016",
+  "kod": "STOPUJE, TLAK OLEJE, BP1",
+  "loko": "814",
+  "nazev": "Motor sám stopuje (tlak oleje)",
+  "popis": "Motor po startu nebo za provozu stopne, jde nastartovat, ale po 6–10 s stopne znovu. Minimální tlak oleje je 0,5 bar.",
+  "postup": "1. Zkontroluj hladinu oleje ve spalovacím motoru.\n2. Série I a II: sleduj ukazatel tlaku oleje (první vlevo nahoře). Kolísá-li pod 0,9–1,0 bar, bývá vinen snímač tlaku BP 1.\n3. Povol zajišťovací šroubek konektoru na hlavě čidla a konektor několikrát sejmi a nasaď (posuň nahoru a dolů) – přechodový odpor od prachu.\n4. POZOR: odpojený konektor ukazuje tlak 0 bar a motor stopne asi 6–10 s po startu.\n5. Stopuje-li dál, MJ je neschopná provozu – nech se odtáhnout.",
+  "zavaznost": "nejedeš"
+ },
+ {
+  "id": "gh814017",
+  "kod": "ARR, KT03, TK3",
+  "loko": "814",
+  "nazev": "Jízda v ARR – sjíždí z výkonu nebo nejede",
+  "popis": "Po přestavení HJP ze „Souhlasu“ do „Jízdy“ (i při vyšší rychlosti) jednotka sjede z výkonu a aktivuje parkovací brzdu; v „Souhlasu“ jede. Zůstal sepnutý tlakový spínač brzdových válců TK 3 – signál KT 03. Stává se po odpojení od vozidla, které přebilo brzdový rozvaděč.",
+  "postup": "1. Nejede vůbec po „Souhlasu“: zkontroluj, že je na klávesnici navolená rychlost Vž a potvrzený směr směrovým přepínačem.\n2. Zaveď nízkotlaké přebití, nebo na vhodném místě odvětrej brzdové válce táhlem odbrzďovače pod vozidlem.\n3. Zůstane-li tlakový spínač sepnutý, vypni ARR a jeď dál bez ní. TK 3 je jen na 814 v pultu u EPV houkaček.\n4. NESCHVÁLENÁ MANIPULACE: odpojení vodiče 534 v rozvaděči zruší signál KT 03. Signál je ale nutný pro dotočení směru v nápravové převodovce – před přestavením směru zajisti vozidlo a vodič vrať asi na 6 s do svorkovnice, pak ho znovu odpoj.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh814018",
+  "kod": "NEPOVOLENA JÍZDA OD PŘEVODOVKY",
+  "loko": "814",
+  "nazev": "„Nepovolena jízda od převodovky“",
+  "popis": "Po zadání Souhlasu se objeví červená hláška „Nepovolena jízda od převodovky“.",
+  "postup": "1. Zabrzdi samočinnou brzdou, vypni KBS-E a spínač Závěru dej do I.\n2. Vypni radiostanici a řízení.\n3. V elektrickém rozvaděči vypni tlačítkem baterie, po 10 sekundách je zapni a vozidlo znovu zprovozni.",
+  "zavaznost": "nejedeš"
+ },
+ {
+  "id": "gh814019",
+  "kod": "SKLUZ, V1, V2",
+  "loko": "814",
+  "nazev": "Porucha skluzového čidla V1 / V2",
+  "popis": "Jednotka po zadání poměrného tahu najíždí a sjíždí z výkonu. V1 = hnací náprava, V2 = volná náprava.",
+  "postup": "1. Na Provozní informační obrazovce č. 1 vpravo dole porovnej V1 a V2. Rozcházejí-li se, jedno čidlo je vadné.\n2. V elektrickém rozvaděči vypni „Skluzovou ochranu“.\n3. POZOR: za zhoršené adheze sleduj V1. Převodovka řadí podle otáček výstupního hřídele – při skluzu může zařadit až 4. stupeň a hnací náprava se točí jako při 125 km/h!\n4. Vadné čidlo V1: MJ nejezdí v ARR. Vadné čidlo V2: nefunguje automatický režim ISC.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh814020",
+  "kod": "SMĚR, NKR 16, KBLK, SBS",
+  "loko": "814",
+  "nazev": "Nejde přestavit směr / „Nezajištěn směr“",
+  "popis": "Přestavení směru: při rychlosti pod 2 km/h a PT 0 regulátor sepne EPV blokování, blokovací píst uvolní kulisu (signál KBLK) a sepne EPV zvoleného směru. Při „zub na zub“ po 6 s žádá signálem SBS dotočení převodovky – podmínkou je tlak v brzdových válcích (KT 03), proto u Tria a vícečlenného řízení zabrzdi průběžně. Po přestavení sepne čidlo směru (KP/KZ) a blokování zapadne.",
+  "postup": "1. Převodovka se dotáčí a zůstane zatížená: pod podlahovou klapkou zkontroluj polohu červené ruční páky (ukazuje vždy opačně, než se jede). Je-li ve správném směru, vadí čidlo směru – v elektrickém rozvaděči propoj vodiče 202 a 558 pro směr P, nebo 202 a 559 pro směr Z.\n2. Po přeložení přepínače se nic nestane: ve skříni pod druhou sedačkou vlevo svítí zelená LED na EPV blokování a neslyšíš únik vzduchu – vadí čidlo blokování. Propoj vodiče 202 a 557, počkej na přeřazení a propojku odpoj.\n3. Na obrazovce svítí oba směry (v zimě prašan v čidlech): odpoj vodič opačného směru, než jedeš (P = 558, Z = 559).\n4. V zimě přimrzne blokovací píst: zkus poklep kladivem; jinak odšroubuj zátku blokovacího válce, našroubuj přípravek a vší silou zatáhni nahoru.\n5. Syčí vzduch u blokovacího válce (netěsná hadice): našroubuj přípravek, proti pružině vytáhni píst, počkej na přestavení a přípravek vyšroubuj. Jako náhradní hadici lze použít hadici přímočinné brzdy mezi 814 a 914 (předtím uzavři kohout na straně 814) – pak přímočinná brzdí jen 814!\n6. Praskne hadice jednoho směru: po přestavení ovladače směru přestav směr ručně ruční pákou.\n7. Od III. série jsou vodiče 557, 558, 559 na svorkovnici v bočním rozvaděči na pravé straně 814 – u zvýšeného nástupiště nedostupné.",
+  "zavaznost": "nejedeš"
+ },
+ {
+  "id": "gh814021",
+  "kod": "NOUZE, TRIO",
+  "loko": "814",
+  "nazev": "Porucha SM nebo převodovky u Tria / vícečlenného řízení",
+  "popis": "U Tria nebo vícečlenného řízení lze dojet na zdravé vozidlo. Bez přepnutí NOUZE povolí regulátor jen 10 % PT.",
+  "postup": "1. Na nemocné 814 přepni spínač „NOUZE“ v elektrickém rozvaděči do polohy 1 – stopne SM a zruší napájení EPV směrů.\n2. Zaaretuj nápravovou převodovku nemocné 814 do neutrálu.\n3. Jeď plným výkonem na zdravé vozidlo (vozidla).\n4. Lichá 814 má k sobě 014, sudá je samostatná – po rozpojení sudé a 014 by měly obě části jet samostatně. Samotná 814.0 a 814.1 jezdit neumí.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh814022",
+  "kod": "KOMPRESOR, BP3, YV21",
+  "loko": "814",
+  "nazev": "Kompresor neplní hlavní vzduchojem",
+  "popis": "Do 814 099 je regulace tlaku jako u 810 (vypínač kompresoru a spouštěč). Od 814 100 a u Tria spíná tlakový spínač BP 3 a EPV YV 21 v bočním rozvaděči pod řídicí jednotkou Voith.",
+  "postup": "1. Do 814 099 (v zimě přimrzlý spouštěč): po zastavení stopni motor, vypusť hlavní jímku a znovu nastartuj. Jinak pomůže až odtah do teplého stání.\n2. Od 814 100: při selhání BP 3 nouzově sepni EPV YV 21 propojením vodičů 202 a 548 v hlavním elektrickém rozvaděči.\n3. Kompresor pak plní trvale – tlak upouštěj přiotevřením žlutého kohoutu na čele.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh814023",
+  "kod": "TOPENÍ, HYDRONIC",
+  "loko": "814",
+  "nazev": "Závady topení",
+  "popis": "Ventily topení jsou bez napájení otevřené a topí.",
+  "postup": "1. 814 001–079: 814 topí stále i po vypnutí (zůstal otevřený el. ventil): uzavři kulový kohout na vratné větvi topení vlevo dole u chladiče, nebo (od 814 074) kohout na výstupu topení za palivovými filtry mezi skříní Hydroniku a chlazení. Stačí jeden. Řekni to střídajícímu kolegovi.\n2. Od 814 080: netopí oddíl 814, 014 nebo 914 (agregáty běží) – neotevřel vzduchový ventil: uzavři vzduchový kohoutek ovládání ventilu ve skříni topení na levé straně 814 (vlevo dole ve skříni Hydroniku). Pro 014/914 jsou kohoutky ve stropě nad klapkou levých dvojitých dveří. Oddíly pak topí bez regulace.\n3. Netopí na stanovišti: sejmi elektromagnetickou cívku z jádra ventilu, nebo uzavři vzduchový kohout – podle provedení.\n4. Oddíl po natopení přestane topit (hlavně 914/014): zkus krátce vyvětrat, nebo na Intelu nastav vyšší teplotu.\n5. Hydronic hlásí poruchy (zážehy, fotobuňka) a nejde: reset jističem v rozvaděči nebo rozpojením a spojením autokonektorů ve skříni topení; promačkej gumovou pumpu na přívodu paliva; vypni, nech vyvětrat a zapni znovu.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh814024",
+  "kod": "PÍSKOVÁNÍ, MAZÁNÍ NÁKOLKŮ",
+  "loko": "814",
+  "nazev": "Únik vzduchu z pískování nebo mazání nákolků",
+  "popis": "Od 814 080 je pískování a mazání nákolků Tribotec s vlastními uzavíracími kohouty.",
+  "postup": "1. Trvalý únik vzduchu z profuku písečníků: uzavři kohout ve skříni EPV ovládání směrů a pískování pod druhou sedačkou vpravo v oddíle 814.\n2. Netěsné mazání nákolků nebo prázdný zásobník: uzavři kohout soupravy mazání – na 814 vpravo pod stanovištěm v plechové skříni (zámky na 4hran, pozor na zemnicí vodič), na 914 za dvířky v boční stěně WC pod mikrofonem ISC.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh814025",
+  "kod": "KLIMATIZACE, HA, AL, FC, F1, F2",
+  "loko": "814",
+  "nazev": "Poruchy klimatizace stanoviště",
+  "popis": "Kódy poruch na displeji ovladače klimatizace stanoviště.",
+  "postup": "1. HA – porucha jističe tlaku: vypne se ventilátor kondenzátoru a elektromagnetická spojka kompresoru.\n2. Al – porucha dobíjení alternátoru.\n3. FC – porucha komunikace.\n4. F1 – porucha čidla vnitřní teploty (bliká).\n5. F2 – porucha čidla vnější teploty (bliká).\n6. Spuštění kompresoru klimatizace má 30s časovou pojistku – v té době tlačítko nereaguje.",
+  "zavaznost": "info"
+ },
+ {
+  "id": "gh814026",
+  "kod": "SP1, SP9 PŘEMOSTĚNÍ",
+  "loko": "814",
+  "nazev": "NESCHVÁLENÁ MANIPULACE – přemostění tlakových spínačů SP1/SP9",
+  "popis": "Závada na tlakovém spínači SP 1 (tlak v průběžném potrubí) nebo SP 9 (tlak v hlavním vzduchojemu) – oba jsou potřeba pro jízdu.",
+  "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – vyřazuje kontrolu tlaku vzduchu. Jen na vlastní odpovědnost.\n2. SP 1: v hlavním elektrickém rozvaděči propoj svorky 202 a 532.\n3. SP 9: propoj svorky 202 a 536.\n4. Vozidlo pak nehlídá tlak v HP / hlavním vzduchojemu – sleduj manometry sám.",
+  "zavaznost": "info"
  }
 ]
