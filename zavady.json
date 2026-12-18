@@ -1078,5 +1078,284 @@
   "popis": "Závada na tlakovém spínači SP 1 (tlak v průběžném potrubí) nebo SP 9 (tlak v hlavním vzduchojemu) – oba jsou potřeba pro jízdu.",
   "postup": "1. ⚠ NESCHVÁLENÁ MANIPULACE – vyřazuje kontrolu tlaku vzduchu. Jen na vlastní odpovědnost.\n2. SP 1: v hlavním elektrickém rozvaděči propoj svorky 202 a 532.\n3. SP 9: propoj svorky 202 a 536.\n4. Vozidlo pak nehlídá tlak v HP / hlavním vzduchojemu – sleduj manometry sám.",
   "zavaznost": "info"
+ },
+ {
+  "id": "gh471001",
+  "kod": "BEZPEČNÝ STAV",
+  "loko": "471",
+  "nazev": "Zavedení bezpečného stavu (vstup do zadní strojovny)",
+  "popis": "Postup před vstupem do zadní strojovny nebo před prací na VN obvodech.",
+  "postup": "1. Stáhni sběrač, ovladač HV+SBĚRAČE (S121) nech v aretované poloze DOLŮ.\n2. Vypni hlavní vypínač (S123) a na displeji zkontroluj, že je vypnutý.\n3. Na displeji zkontroluj beznapěťový stav (U < 50 V) trolejového napětí a napětí vstupního filtru.\n4. Řízení (S101) nech zapnuté.\n5. Vizuálně zkontroluj stažení sběrače.\n6. Hned po vstupu do zadní strojovny zkontroluj voltmetry P30 (trolejové napětí) a P31 (topná spojka) – musí být pod 50 V.\n7. Deaktivuj sběrač: EJ 471.001–016 a 066–083 uzavřením kohoutku na vzduchovém panelu (hmatník rovnoběžně s kratší hranou); EJ 471.017–065 vypínačem el. sběrače S248 do polohy ODPOJENO (hmatník se bíle prosvítí).\n8. Uzemni trakční obvod – ruční zkratovač Q38 do zeleného pole ZAP. Bezpečný stav je zaveden.",
+  "zavaznost": "info"
+ },
+ {
+  "id": "gh471002",
+  "kod": "K35, CID1",
+  "loko": "471",
+  "nazev": "Porucha stykače hlavního obvodu K35",
+  "popis": "Hlášení: „NEVYPNUL K35 na X. vozu“, „HV blokován od CID1 na X. vozu“, „Nesoulad pom. kontaktů K35 na X. vozu“.",
+  "postup": "1. Vybav ochrany – ovladač HV+SBĚRAČE do aretované polohy DOLŮ.\n2. Zadej povel START. Sepnul K35? Pokračuj v jízdě.\n3. Nesepnul: zaveď bezpečný stav EJ.\n4. Několikrát stiskni jádro EP ventilu stykače K35.\n5. POZOR: nezaměň EP ventil stykače K35 s EP ventily přepojovače topení Q86!\n6. Zruš bezpečný stav, zadej START a pokračuj v provozu.",
+  "zavaznost": "nejedeš"
+ },
+ {
+  "id": "gh471003",
+  "kod": "F02, TROLEJOVÉ NAPĚTÍ",
+  "loko": "471",
+  "nazev": "Porucha měření trolejového napětí (pojistka F02)",
+  "popis": "Na displeji je v poli trolejového napětí trvale 0, i když je trolej pod napětím. K35 nejde zapnout. Hlášení: „K35 trvale vypnul podpětím na X. vozu“.",
+  "postup": "1. Zastav, vizuálně zkontroluj trolej a sběrač ze stanoviště a ohlas situaci řízení dopravy.\n2. Není-li trolej pod napětím, vyčkej obnovení napětí (při delším výpadku viz „Nepředpokládaná napěťová výluka“).\n3. Je-li trolej pod napětím: zaveď bezpečný stav.\n4. Zkontroluj pojistku měření F02 na rámu VN pod HV (vedle bývá náhradní). Vadnou vyměň.\n5. Není-li náhradní: použij pojistku FU7 z bloku VN (BVN – ve voze 471 naproti WC v 1. třídě).\n6. Po vyjmutí FU7 zhasne LED HL53 „VN ve vedení“ – klimatizace a topení dál fungují.\n7. Zruš bezpečný stav a pokračuj.",
+  "zavaznost": "nejedeš"
+ },
+ {
+  "id": "gh471004",
+  "kod": "VÝLUKA, NAPĚTÍ, FA41",
+  "loko": "471",
+  "nazev": "Nepředpokládaná napěťová výluka",
+  "popis": "Trolejové vedení je delší dobu bez napětí (porucha měnírny, TV). Cílem je šetřit baterii.",
+  "postup": "1. Zajisti EJ proti ujetí Mgp brzdou (S105 do B2).\n2. Stáhni sběrač a vypni HV.\n3. Vypni informační systém (tabule mají velký odběr).\n4. Ve voze 471 ručně vypni stykač FA41 za RTO (hmatník dolů = baterie připojena, nahoru = odpojena).\n5. S cestujícími: informuj je rozhlasem o situaci a zpoždění, osvětlení v RTO přepni do NOUZE, vypni klimatizaci-topení, podle počasí otevři okna nouzového větrání.\n6. Bez cestujících: zhasni osvětlení.\n7. POZOR: odblokování nástupních dveří mimo nástupiště je zakázáno!\n8. Po obnovení napětí zapni baterii dálkově tlačítkem na mezistěně stanoviště, při nízkém tlaku v přístrojovém vzduchojemu ihned pomocný kompresor (S115 do PK).\n9. Uveď EJ do provozu, zapni osvětlení, klimatizaci-topení a IS.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh471005",
+  "kod": "NADPROUD TOPENÍ, Q85",
+  "loko": "471",
+  "nazev": "Zásah nadproudu topení vlaku",
+  "popis": "Hlášení: „Nadproud topení vlaku na X. vozu“, „HV blokován od CID1 na X. vozu“.",
+  "postup": "1. Vybav ochrany – ovladač HV+SBĚRAČE do DOLŮ.\n2. Zadej START. Nadproud se neopakuje – pokračuj.\n3. Opakuje se: zaveď bezpečný stav.\n4. Vyjmi ruční nožový odpojovač topení vlaku Q85 (rám VN pod HV, vlevo od pojistky měření).\n5. Zruš bezpečný stav a pokračuj. EJ nebude topit, klimatizace a ventilace oddílů fungují.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh471006",
+  "kod": "PRIMÁRNÍ MĚNIČ, U50, 540V",
+  "loko": "471",
+  "nazev": "Porucha primárního měniče",
+  "popis": "Hlášení: „Na X. vozu není 540 V“, „HV blokován od CID1“, „Přepětí/Nadproud primárního měniče na X. vozu“.",
+  "postup": "1. Vybav ochrany – HV+SBĚRAČE do DOLŮ, pak START. Pomohlo – pokračuj.\n2. Nepomohlo: stáhni sběrač (DOLŮ) a vypni HV.\n3. Reset měniče: spínačem „Reset driverů“ na mezistěně (471 i 971), nebo jističi na mezistěně 471.\n4. Pořadí jističů je závazné: VYPÍNÁNÍ nejdřív F114 Řízení měničů 1, pak F178 Driver měniče 1. ZAPÍNÁNÍ nejdřív F178 Driver, pak F114 Řízení.\n5. Zadej START. Pomohlo – pokračuj.\n6. Stále blokování HV od CID1 nebo chybí 540 V: ve snímku „Blokování“ zablokuj vadný primární měnič, dej DOLŮ a START.\n7. Jedna EJ: podle zásoby vzduchu v hlavním vzduchojemu a chlazení trakce dojeď sníženým výkonem do nejbližší ŽST, odtud je EJ neschopná.\n8. Dvě a více EJ: propoj sítě 540 V (samostatná závada), nebo zablokuj HV vadné EJ a odtáhni ji ve vícenásobném řízení jako nečinnou.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh471007",
+  "kod": "SBĚRAČ, F176",
+  "loko": "471",
+  "nazev": "Nouzové stažení sběrače (471.017–065)",
+  "popis": "Elektricky ovládaný sběrač Schunk nejde stáhnout. Hlášení: „Nesoulad pom. kontaktů sběrače“, „Sběrač na X. vozu není asi stažen“.",
+  "postup": "1. Vypni HV a zkontroluj na displeji.\n2. Na mezistěně stanoviště vadného vozu 471 vypni jistič F176 MOTOR SBĚRAČE.\n3. Vezmi kliku pro nouzové stahování (průchozí ulička přední strojovny, na stěně proti trakčnímu kontejneru).\n4. Otevři stropní dvířka ve zvýšeném meziprostoru nad krajní sedačkou u dveří, zasuň kliku do hřídelky a točte ve vyznačeném směru (cca 100 otáček), dokud neucítíš odpor – sběrač je stažen a zajištěn.\n5. Jedna EJ: EJ je neschopná.\n6. Více EJ: zvaž propojení sítí 540 V, případně topné spojky, nebo zablokuj HV vadné EJ a odtáhni ji jako nečinnou.",
+  "zavaznost": "nejedeš"
+ },
+ {
+  "id": "gh471008",
+  "kod": "SBĚRAČ, POJISTNÝ VENTIL",
+  "loko": "471",
+  "nazev": "Sběrač spadl po nárazu (pneumatický sběrač)",
+  "popis": "U pneumatického sběrače (do 016 a od 076) pojistný ventil (koleno sběrače) při nárazu vypustí vzduch a sběrač klesne. Normálně ho pak nelze zvednout.",
+  "postup": "1. Stáhni sběrač ovladačem (DOLŮ).\n2. Zaveď bezpečný stav, prohlédni sběrač.\n3. Ručně vrať páku pojistného ventilu do původní polohy.\n4. Je-li sběrač nepoškozený, zruš bezpečný stav a zvedni ho povelem START.",
+  "zavaznost": "nejedeš"
+ },
+ {
+  "id": "gh471009",
+  "kod": "TOPNÁ SPOJKA, Q85",
+  "loko": "471",
+  "nazev": "Propojení topné spojky mezi jednotkami",
+  "popis": "Napájení topení, větrání a dobíjení nečinné EJ z jiné EJ. Platí: při normálním provozu spřažených EJ nesmí být topné spojky na oblých čelech propojeny!",
+  "postup": "1. Stáhni sběrače (DOLŮ), vypni HV, na displeji zkontroluj U < 50 V troleje a filtrů, ve „Servis pohonu“ U < 50 V primárního měniče. Řízení nech zapnuté, vizuálně zkontroluj sběrače.\n2. Na nečinné EJ dokonči bezpečný stav (P30, P31, deaktivace sběrače, Q38 do ZAP).\n3. Vyjmi ruční odpojovač topení Q85 (rám VN pod HV, vlevo od pojistky měření).\n4. Q38 přelož do červeného pole VYP (odzemněno) a aktivuj sběrač (vypínač/kohoutek).\n5. Na všech vozech nečinné EJ (471, 071, 971) vypni v rozvaděči klimatizace (RK) jističe FA12 a FA13 – kompresory klimatizace. Chlazení oddílů pak nebude.\n6. Propoj topnou spojku mezi jednotkami (závěrný klíč je v inventáři každé EJ).\n7. Na obou stanovištích u místa spojení zapni spínače S60 do ZAPNUTO.\n8. Na aktivním stanovišti ve snímku „Blokování“ zablokuj zapnutí HV nečinné EJ.\n9. Zadej START. Nečinná EJ se dobíjí, větrá a topí.",
+  "zavaznost": "info"
+ },
+ {
+  "id": "gh471010",
+  "kod": "540V, S60",
+  "loko": "471",
+  "nazev": "Propojení sítí 540 V",
+  "popis": "Napájení EJ s vadným primárním měničem z jiné EJ. Takto lze napájet jen JEDNU EJ s vadným PM.",
+  "postup": "1. Vypni HV obou EJ a zkontroluj na displeji.\n2. Ve „Servis pohonu“ zkontroluj U < 50 V primárního měniče.\n3. Ve snímku „Blokování“ zablokuj vadný primární měnič.\n4. Na obou stanovištích u místa spojení zapni S60 do ZAPNUTO (spínače jsou plombované).\n5. S cestujícími ve vadné EJ: na všech jejích vozech vypni v RK jističe FA12 a FA13 (kompresory klimatizace) – chlazení nepojede, topení a větrání ano. Bez cestujících: vypni klimatizaci v RTO každého vozu vadné EJ.\n6. Zapni HV a zvedni sběrače obou EJ.\n7. POZOR: před rozpojením jednotek dej oba S60 zpět do VYP – jinak řízení povel ROZPOJ nepřijme. Požádej o nové zaplombování.",
+  "zavaznost": "info"
+ },
+ {
+  "id": "gh471011",
+  "kod": "PŘEPRAVA, VLEČENÍ",
+  "loko": "471",
+  "nazev": "Přeprava nečinné EJ s vypnutou baterií",
+  "popis": "Výchozí stav: EJ odstavená, baterie vypnuté, zajištěná Mgp brzdou a ruční brzdou motorového vozu. Tažení jinou EJ 471 nebo lokomotivou.",
+  "postup": "1. Na nečinné EJ deaktivuj svorkovnice automatického spřáhla – Dellner: uzavři 2 kohoutky, Faiveley: 1 kohoutek. Zkontroluj otevřené kohouty HP a NP na čele.\n2. Vůz 471: v postranní uličce přední strojovny uzavři kohout VZ a výstupní kohout brzdiče DAKO-BSE. V zadní strojovně na pomocném panelu uzavři kohoutek přídavné brzdy a stiskací záklopkou odvětrej tlakové relé.\n3. Bude propojeno jen HP: v zadní strojovně 471 na panelu proti dveřím otevři kohoutek HLAVNÍ (hmatník rovnoběžně s delší stranou).\n4. Vůz 971: uzavři výstupní kohout brzdiče DAKO-BSE a kohout VZ, na pomocném panelu uzavři kohoutek přídavné brzdy a odvětrej tlakové relé.\n5. Překontroluj zajištění Mgp brzdou a povol ruční brzdu motorového vozu.\n6. Tažení EJ: deaktivuj svorkovnice, zkontroluj otevřené HP a NP, zruš parkovací brzdu, spoj jednotky, zajisti Mgp (B2) a odbrzdi přídavnou (O1).\n7. Tažení lokomotivou: nasaď adaptér (55 kg – pozor na BOZP), propoj potrubí, spoj, ověř spojení krátkým couvnutím lokomotivy, zajisti lokomotivu a otevři spojkové kohouty.\n8. Vyčkej naplnění HP a NP, vykonej zkoušku brzdy a před odbrzděním Mgp zajisti soupravu průběžnou brzdou.\n9. Je propojené NP (dost vzduchu): na všech vozech odbrzdi Mgp zeleným tlačítkem v RTO.\n10. Otevři (odvětrej) pracovní vzduchojem řídicí jednotky Mgp každého vozu.\n11. Zkontroluj zdvižení trámců Mgp. Spuštěné (bez NP všechny) zvedni hydraulickým přípravkem nebo páčidlem z obou stran podvozku (přípravek je v přední strojovně 471 nad vstupními dveřmi).\n12. Konec vlaku označ koncovkami VIAFLEX (v inventáři EJ).",
+  "zavaznost": "info"
+ },
+ {
+  "id": "gh471012",
+  "kod": "CAN, KOMUNIKACE, FA112",
+  "loko": "471",
+  "nazev": "Ztráta komunikace CAN",
+  "popis": "Porucha komunikace centrálního počítače s řídicí logikou trakce. Hlášení: „ZTRÁTA KOM. CAN: Tr. střídač U21/U22 / Pulzní měnič EDB / Primární měnič PP na X. vozu“.",
+  "postup": "1. Po zastavení zcela odvětrej HP průběžným brzděním (HJP do BP).\n2. Zkontroluj stažení sběračů a vypnutí HV soupravy. Řízení nech zapnuté!\n3. Vadný 471 je MASTER: reset jističem FA112 Centrální počítač (nech ho cca 20 s vypnutý).\n4. Vadný 471 je SLAVE: použij přepínač/tlačítko dálkového RESETU (v poloze reset vyčkej cca 20 s) – funguje jen když jím jsou vybaveny všechny EJ. Jinak dojdi na stanoviště vadného 471 a resetuj FA112.\n5. Při resetu FA112 nebo dálkovým resetem nezhasne osvětlení, nevypne se radiostanice a dveře fungují.\n6. Vyčkej konfigurace soupravy a pokračuj. Bateriový reset jen jako poslední možnost.",
+  "zavaznost": "nejedeš"
+ },
+ {
+  "id": "gh471013",
+  "kod": "BATERIOVÝ RESET",
+  "loko": "471",
+  "nazev": "Bateriový reset soupravy",
+  "popis": "Vykonání bateriového resetu vždy předem zkonzultuj s pracovníkem Zkušebny 471.",
+  "postup": "1. Po zastavení zcela odvětrej HP (HJP do BP).\n2. Zkontroluj stažení sběračů a vypnutí HV. Řízení nech zapnuté!\n3. Rozhlasem upozorni cestující (zhasne osvětlení, vypne se IS, nepůjdou dveře).\n4. Zablokuj nástupní dveře soupravy – i na nástupišti.\n5. Ohlas výpravčímu, že během resetu nebudeš na radiostanici.\n6. V GSM-R odregistruj číslo vlaku a vypni radiostanici.\n7. Vypni soupravu červeným tlačítkem Baterie VYP na mezistěně, vyčkej cca 1 minutu.\n8. Zapni dlouhým stiskem zeleného tlačítka Baterie ZAP, vyčkej konfigurace soupravy a pokračuj.",
+  "zavaznost": "info"
+ },
+ {
+  "id": "gh471014",
+  "kod": "BSE, BRZDIČ, S129",
+  "loko": "471",
+  "nazev": "Nouzové ovládání brzdiče DAKO-BSE",
+  "popis": "Hlášení: „Přerušení v obvodech BSE na X. vozu“, současně uniká vzduch z HP. Brzdič je na 471 v postranní uličce přední strojovny, na 971 za stanovištěm u schodiště do patra.",
+  "postup": "1. Po zastavení zajisti soupravu přídavnou brzdou (S105 do B2).\n2. Přepínač „Ovládání brzdiče“ (S129) na mezistěně přepni do NOUZOVĚ.\n3. Přestavovač E-N na brzdiči přepni do N.\n4. Uzavři kohoutek rychlobrzdy (hmatník rovnoběžně s kratší hranou).\n5. Naplň HP ovladačem přídavné brzdy polohou O1 (ne O2 – neodbrzdí se Mgp).\n6. Zkouška ovladatelnosti: přídavnou brzdou stupňovitě brzdi a odbrzďuj a sleduj tlak v HP na manometru.\n7. POZOR: kolísá-li samovolně nastavený stupeň nebo je jiná závada brzdy, je EJ z tohoto stanoviště neschopná!\n8. Opouštění stanoviště: B2, uzavři výstupní kohout vadného brzdiče (vždy ten levý), vypni stanoviště, odbrzdi do O2.\n9. Návrat na stanoviště: B2, zapni řízení, otevři výstupní kohout, znovu zkouška ovladatelnosti.\n10. Omezení: HJP v R neodvětrá HP – k rychlému brzdění použij záklopku záchranné brzdy. Nefunguje nízkotlaké přebití ani švih, nelze CB ani AUT. Rychlost max. 100 km/h; při stanovené 60–110 km/h jeď vždy aspoň o 10 km/h pomaleji než TJŘ. Parkovací brzda a EDB fungují.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh471015",
+  "kod": "ROZPOJOVÁNÍ, S165, Y122.S",
+  "loko": "471",
+  "nazev": "Jednotky se nechtějí rozpojit",
+  "popis": "Doporučený postup rozpojení a co dělat, když spřáhlo nerozpojí.",
+  "postup": "1. Po zastavení odjisti dveře cestujícím a přepni řízení do režimu M.\n2. Zkontroluj tlak v hlavním vzduchojemu (10 bar), případně ručně sepni kompresor a dopusť.\n3. Zruš parkovací brzdu, zajisti soupravu přídavnou brzdou bez Mgp (B1), HJP do J, aby byl zbytek soupravy odbrzděný.\n4. Zadej ROZP přepínačem S165. Mechanické rozpojení poznáš podle toho, že přestane pulzovat tlak v HP. Pokud jsou zapnuté S60, dej je nejdřív do VYP.\n5. Nepřestalo pulzovat: zajisti Mgp (B2), dojdi do posledního vozu jednotky MASTER, zkontroluj otevřený kohoutek ventilu automatického spřáhla Y122.S a zkusmo stiskni jeho jádro (471 – přední strojovna vlevo dole, 971 – u schodiště za stanovištěm).\n6. Nepomohlo: rozpoj ručním rozpojovacím táhlem (to větší), ideálně ve dvou – každý jedno spřáhlo. U Dellneru obsluž i druhé (menší) táhlo – uzavře HP ve spřáhle.\n7. Nejde zatáhnout: v místě spojení uzavři na jedné jednotce červený kohout HP, z aktivního stanoviště namáčkni soupravu (PT max. 30 %), zabrzdi a znovu ručním táhlem rozpoj. Pak kohout HP opět otevři.\n8. Uzavři dveře, odbrzdi přídavnou (O2), zadej cca 10 % PT a popotáhni, zastav a zajisti EJ.\n9. Přepni S165 do polohy 0, na displeji zvol „Sestava NESOUHLASÍ“ a vyčkej nové konfigurace.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh471016",
+  "kod": "SPOJOVÁNÍ, RESET, KONFIGURACE",
+  "loko": "471",
+  "nazev": "EJ po spojení nejdou do tahu / chybná sestava",
+  "popis": "Po spojení nebo rozpojení je chybně vypsaný počet vozů nebo EJ nejdou do tahu.",
+  "postup": "1. Na displeji vždy zvol „Sestava vozů NESOUHLASÍ“ – proběhne nová konfigurace (až 15 s).\n2. Na základním snímku musí být všechny vozy a u WTB linky hvězdičky u A i B.\n3. Zkontroluj, že spínač řízení S101 je zapnutý jen na jednom stanovišti (jinak hláška „SPÍNAČ ŘÍZENÍ JE SEPNUT NA VÍCE STANOVIŠTÍCH“ – jeden vrať do 0).\n4. Zkontroluj kohouty svorkovnic pod spřáhlem, HP a NP. Najížděná EJ musí mít zapnuté baterie.\n5. Na řízených (SLAVE) stanovištích musí být ovladač přídavné brzdy S105 v O2.\n6. Nepomůže: RESET spínačem RESET nebo vypnutím a zapnutím baterie. S cestujícími nech zapnutý S101, aby se neuvolnilo blokování dveří.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh471017",
+  "kod": "KLIMATIZACE, VENTILACE, FA93, FA111",
+  "loko": "471",
+  "nazev": "Nefunguje ventilace / klimatizace oddílů",
+  "popis": "Předpoklad: funkční primární měnič U50 (540 V), zapojený Q85 (ZS) a propojené topné spojky. RTO = rozvaděč topení a osvětlení, RK = rozvaděč klimatizace, BVN = blok VN (naproti WC).",
+  "postup": "1. Svítí LED HL48 (zapnutí)? Zapni klimatizaci vozu spínačem SB36 v RTO. Nejde: zkontroluj jistič FA93 OVLÁDÁNÍ KLIMATIZACE (RTO) a znovu SB36. Na 471 a 971 zkontroluj polohu SB44 na pomocném pultu (JEN VŮZ / VŮZ+STANOVIŠTĚ / JEN STANOVIŠTĚ).\n2. Svítí LED HL52 (pohotovost VN)? Zkontroluj jistič FA111 VYPNUTÍ VN (RTO). Nejde zapnout = je aktivní tlačítko SB50 nebo SB51 NOUZOVÉ VYPNUTÍ VN (na rámu nástupních dveří za sklem) – pootoč (odcvakne) a zapni FA111.\n3. Zkontroluj vypínač SA84 VYPNUTÍ VN (RTO) a dovření dveří BVN (koncový spínač Q10.2) – domáčkni levý dolní roh plechových dveří BVN.\n4. Svítí LED HL46 (provoz)? Zkontroluj jistič FA91 REGULÁTOR KLIMATIZACE (RTO) a zaplombované páky SQ18, SQ19 vně vozu.\n5. Svítí LED HL61 (zdroj 380 V)? Zkontroluj jistič FA46 ŘÍZENÍ U79 (RTO). Při alarmu „Trvalá porucha stříd. vl. spot.“ resetuj U79 vypnutím a zapnutím FA46. Neúspěch – kontaktuj Zkušebnu 471.\n6. Zkontroluj třífázové jističe FA7 VENTILACE ODDÍLŮ a FA8 VENTILACE STAN. v RK (přelepené = trvale vypnuté Zkušebnou, nezapínat).\n7. Ventilace stále nejde – závada mimo tvé možnosti.\n8. Svítí LED HL62 PORUCHA REGULÁTORU („Porucha klimatizace na X. vozu“): vypni klimatizaci vozu, vyčkej 30 s a zapni. I při svícení HL62 může klimatizace fungovat. Rozběh po resetu může trvat i několik minut.",
+  "zavaznost": "info"
+ },
+ {
+  "id": "gh471018",
+  "kod": "KLIMATIZACE, NECHLADÍ, FA12, FA13",
+  "loko": "471",
+  "nazev": "Ventilace jde, ale nechladí",
+  "popis": "Ventilace oddílů funguje, ale klimatizace nechladí.",
+  "postup": "1. Zkontroluj volič teploty oddílů (RTO).\n2. Zkontroluj třífázové jističe FA12 KOMPRESOR-PŘEDNÍ AGREGÁT a FA13 KOMPRESOR-ZADNÍ AGREGÁT v RK (přelepené nezapínat).\n3. Vypadl-li střídač U79 (alarm „Trvalá porucha stříd. vl. spot. na X. vozu (TOI)“): vypni FA12 i FA13 a resetuj U79 jističem FA46 ŘÍZENÍ U79 (RTO).\n4. Střídavým zapínáním FA12 a FA13 zjistíš, který kompresor přetěžuje U79. Vadný nech vypnutý, zdravý zapni – bude chladit aspoň polovina vozu.\n5. Pamatuj: regulátor hlídá max. rozdíl vnitřní a venkovní teploty – při 40 °C venku nelze čekat 20 °C uvnitř.\n6. Stále nechladí – závada mimo tvé možnosti (nízký tlak média, tepelná ochrana).",
+  "zavaznost": "info"
+ },
+ {
+  "id": "gh471019",
+  "kod": "TOPENÍ, NETOPÍ, FA92",
+  "loko": "471",
+  "nazev": "Ventilace jde, ale netopí",
+  "popis": "Ventilace oddílů funguje, ale netopí.",
+  "postup": "1. Zkontroluj volič teploty oddílů (RTO).\n2. Zkontroluj jistič FA92 OVLÁDÁNÍ VN STYKAČŮ (RK).\n3. Zaveď BEZPEČNÝ STAV a v BVN (naproti WC) zkontroluj VN pojistky a stav VN stykačů (procvakej).\n4. PRASKLOU VN POJISTKU NEMĚŇ!\n5. Stále netopí – závada mimo tvé možnosti (topnice, řízení stykačů).",
+  "zavaznost": "info"
+ },
+ {
+  "id": "gh471020",
+  "kod": "KLIMATIZACE STANOVIŠTĚ",
+  "loko": "471",
+  "nazev": "Nefunguje klimatizace / topení stanoviště",
+  "popis": "Vadné vytápění nebo klimatizace kabiny: ve středisku údržby nesmí být strojvedoucí nucen vozidlo převzít. Při přípravě ve vratné stanici nebo převzetí „na ose“ to není důvod k nepřevzetí – o výměně rozhoduje strojmistr.",
+  "postup": "1. Na pultu zkontroluj SB44 – nesmí být v poloze JEN VŮZ.\n2. Zkontroluj spínač množství vzduchu SA119 (MIN/STŘ/MAX) a potenciometr teploty R140 v HR.\n3. Zapni klimatizaci stanoviště tlačítkem SB67 (SB68 vypíná).\n4. V RK zkontroluj jistič FA8 VENTILACE STAN. (přelepený nezapínat).\n5. Pokračuj kontrolou jako u závady „Nefunguje ventilace / klimatizace oddílů“ (FA93, FA111, FA91, FA46).\n6. Nepomůže – nahlas strojmistrovi, rozhodne o dalším postupu.",
+  "zavaznost": "info"
+ },
+ {
+  "id": "gh471021",
+  "kod": "U79, U77, ZÁSKOK",
+  "loko": "471",
+  "nazev": "Porucha střídače kompresoru (U77) nebo vlastní spotřeby (U79)",
+  "popis": "Při poruše U79 počítač omezí výkon trakce (přehřívání) a vypíše hlášení k záskoku. Nedojde-li do 20 minut k záskoku, vypne HV.",
+  "postup": "1. U79 nejdřív zkus resetovat jističem FA46 ŘÍZENÍ U79 v RTO.\n2. Na displeji otevři snímek DÁLKOVÉ BLOKOVÁNÍ – tlačítka ZÁSKOK.\n3. Porucha střídače kompresoru: stiskni „komp. U77“ – vedle se objeví ANO. Kompresor napájí střídač ventilátoru EDB.\n4. Porucha střídače vlastní spotřeby: stiskni „vl. spotřeba U79“ – ANO.\n5. Při záskoku U79 jsou napájeny jen pomocné pohony měničových skříní, klimatizace a vozová spotřeba ne.\n6. Návrat do normálu opětovným stiskem tlačítka (NE).",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh471022",
+  "kod": "PORUCHOVÁ JÍZDA, S197, PODVOZEK",
+  "loko": "471",
+  "nazev": "Porucha pohonu podvozku – poruchová jízda",
+  "popis": "Lze odpojit měnič jednoho nebo obou podvozků vozu 471.",
+  "postup": "1. Stáhni sběrač a vypni HV – se S197 se manipuluje jen takto!\n2. Na HR vozu 471 přepni S197: P I = odpojen přední podvozek, P II = zadní, P I + P II = oba. J = oba připojeny.\n3. Z vozu 971 nebo z jiné EJ (S197 tam není) odpoj podvozek ve snímku BLOKOVÁNÍ – je to rovnocenné.\n4. Blokování podvozku lze až po vypnutí a uzemnění vozu.\n5. Zvedni sběrač (START) a pokračuj se sníženým výkonem.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh471023",
+  "kod": "VZDUCHOVÉ VYPRUŽENÍ, SP18–SP21",
+  "loko": "471",
+  "nazev": "Únik vzduchu z pružin vypružení",
+  "popis": "Tlakové spínače SP18–SP21 hlásí tlak v pružině pod 110 kPa.",
+  "postup": "1. Zastav a zjisti, která pružina uniká.\n2. Uzavři kohout přívodu vzduchu k vadné pružině (75, 76).\n3. Pokračuj max. 90 km/h.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh471024",
+  "kod": "KOMPRESOR, 105 °C",
+  "loko": "471",
+  "nazev": "Hlavní kompresor vypadl (teplota oleje)",
+  "popis": "Šroubový kompresor v zadní strojovně se odstaví při 105 °C oleje.",
+  "postup": "1. Zkontroluj tlak na manometru a stav kompresoru na snímku SERVIS POHONU.\n2. Při spojených EJ doplňují vzduch ostatní kompresory.\n3. Zaveď bezpečný stav a zkontroluj hladinu oleje kompresoru.\n4. Nepomůže-li, ve snímku BLOKOVÁNÍ zablokuj chod kompresoru vadného vozu a dojeď na zbylé.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh471025",
+  "kod": "HV, POMOCNÝ KOMPRESOR, DTPV",
+  "loko": "471",
+  "nazev": "Nejde zapnout HV / zvednout sběrač",
+  "popis": "Podmínky pro START: Q38 odzemněn, zavřené dveře měničové skříně (S404) a zadní strojovny (S406), od 017 zapnutý jistič sběrače F176 a S248 v ZAPOJENO.",
+  "postup": "1. Zapni pomocný kompresor (S115 do PK). Na snímku PODMÍNKY ZAP. HV A JÍZDY → pole Vůz musí u DTPV svítit ★.\n2. Zkontroluj Q38 v poloze ODZEMNĚNO – musí být odzemněny všechny vozy 471, jinak nesepne žádný HV.\n3. Zkontroluj dovření dveří zadní strojovny a měničové skříně.\n4. Od 017 zkontroluj jistič F176 MOTOR SBĚRAČE a spínač S248 v zadní strojovně (ZAPOJENO).\n5. Do 016 a od 076 zkontroluj otevřený kohoutek sběrače (levý na panelu 7 v ZS).\n6. Zkontroluj, zda není HV zablokován ve snímku BLOKOVÁNÍ.\n7. Opakuj START a drž ho aspoň 3 s.",
+  "zavaznost": "nejedeš"
+ },
+ {
+  "id": "gh471026",
+  "kod": "MGP, KOLEJNICOVÁ BRZDA",
+  "loko": "471",
+  "nazev": "Mgp brzda zůstala spuštěná",
+  "popis": "Kolejnicová brzda s permanentními magnety se nezvedla (málo vzduchu, bez baterie).",
+  "postup": "1. Zkontroluj ovladač přídavné brzdy – na všech řízených stanovištích musí být O2.\n2. Při vypnuté baterii odbrzdi tlačítkem SB60 v RTO (SB61 brzdí). Podmínka: zapnutý FA44 a tlak > 6 bar v řídícím vzduchojemu Mgp.\n3. Málo vzduchu nebo baterie: zvedni trámce hydraulickým přípravkem z přední strojovny 471 (nad vstupními dveřmi) – vždy z obou stran Mgp.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh471027",
+  "kod": "PARKOVACÍ BRZDA",
+  "loko": "471",
+  "nazev": "Parkovací brzda brání pohybu",
+  "popis": "Parkovací brzda se zavádí pod 2 km/h. Ruší se HJP do S; nedosáhne-li vozidlo do 8 s 3 km/h, zabrzdí znovu.",
+  "postup": "1. Pro jemný posun nebo znečištěné koleje přepni S111 do M.\n2. Vypnutí: HJP do BE a současně tlačítko „−“ v pravém poli klávesnice (ne to v prostřední části).\n3. Zapnutí: HJP do BE + „+“, nebo krátce přepni S111 do RR a zpět.",
+  "zavaznost": "info"
+ },
+ {
+  "id": "gh471028",
+  "kod": "ČIDLO RYCHLOSTI, NÁPRAVA",
+  "loko": "471",
+  "nazev": "Porucha čidla rychlosti nápravy",
+  "popis": "Hlášení „Přerušení / Zkrat čidla rychlosti x-té nápravy“ nebo „Podezřelý údaj rychlosti x-té nápravy v jízdě“.",
+  "postup": "1. Vadnou nápravu vyřaď na displeji ve snímku SERVIS AVV (Vyřazení čidel náprav).\n2. Lze vyřadit 1 nápravu v CB, 2 v RR (AUT), 3 v MAN.\n3. POZOR: při vyřazení více než 3 náprav se zavede trvalé brzdění!\n4. Ohlas závadu k opravě.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh471029",
+  "kod": "DVEŘE, SP14, HL6",
+  "loko": "471",
+  "nazev": "Porucha nástupních dveří",
+  "popis": "Porucha bloku řízení dveří se projeví svícením HL6 na HR. Pod 3 bar (SP14) se po 5 minutách řízení dveří vypne.",
+  "postup": "1. Zkontroluj jistič FA95 ovládání dveří v RTO.\n2. Zkontroluj tlak vzduchu – po stoupnutí nad 3 bar se řízení samo obnoví.\n3. Po trojím neúspěšném zavření zůstane křídlo otevřené – zavři ho tlačítkem, nebo SA135 do odjištění a zpět do Z.\n4. Ve snímku SERVIS DVEŘÍ lze zrušit softwarovou kontrolu mezi vozovým počítačem a počítačem dveří.\n5. Vadné křídlo zavři a uzamkni čtyřhranem (znemožní el. ovládání) a zvenku dozickým klíčem, aby nešlo otevřít ani po úniku vzduchu.\n6. Nouzové otevření: madlo zvenku, páka na krytu zevnitř. Po úniku vzduchu otevři rukou.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh471030",
+  "kod": "PROTISMYK, A92, FA102",
+  "loko": "471",
+  "nazev": "Porucha protismyku",
+  "popis": "Signalizace LED v RTO (HL55 červená) a hlášení na displeji.",
+  "postup": "1. Zkontroluj zaplombovaný jistič FA102 v RTO.\n2. Upřednostni brzdění EDB.\n3. Vadný vůz (mimo 471) přepni do režimu brzdy P.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh471031",
+  "kod": "POŽÁR, HL9",
+  "loko": "471",
+  "nazev": "Signalizace požáru",
+  "popis": "Požár ve voze signalizuje HL9 na stanovišti a hlášení na displeji (místo vzniku se nerozlišuje).",
+  "postup": "1. Zastav na vhodném místě, stáhni sběrač a vypni HV.\n2. Na displeji zjisti vůz a projdi hlásiče (stanoviště, strojovny, oddíly, RTO, dobíječ, BVN).\n3. Při skutečném požáru postupuj podle předpisů – evakuace cestujících, hasicí přístroj, ohlášení.\n4. Planý poplach ohlas k opravě.",
+  "zavaznost": "nejedeš"
  }
 ]
