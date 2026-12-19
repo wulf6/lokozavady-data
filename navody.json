@@ -39,6 +39,13 @@
   "souvisi": [
    "gh640014",
    "gh640019"
+  ],
+  "obrazky": [
+   {
+    "cesta": "640/s460.jpg",
+    "cast": 0,
+    "krok": 0
+   }
   ]
  },
  {
@@ -65,6 +72,13 @@
    "gh640006",
    "gh640007",
    "gh640016"
+  ],
+  "obrazky": [
+   {
+    "cesta": "640/s101.jpg",
+    "cast": 0,
+    "krok": 2
+   }
   ]
  },
  {
@@ -108,6 +122,43 @@
    "gh640001",
    "gh640002",
    "gh640004"
+  ],
+  "obrazky": [
+   {
+    "cesta": "640/kohouty-prehled.jpg",
+    "cast": 0,
+    "krok": 3
+   },
+   {
+    "cesta": "640/kohouty-stanoviste.jpg",
+    "cast": 0,
+    "krok": 3
+   },
+   {
+    "cesta": "640/kohouty-b04-n11.jpg",
+    "cast": 0,
+    "krok": 4
+   },
+   {
+    "cesta": "640/s362.jpg",
+    "cast": 0,
+    "krok": 5
+   },
+   {
+    "cesta": "640/kohouty-b70-b75.jpg",
+    "cast": 0,
+    "krok": 8
+   },
+   {
+    "cesta": "640/bowdeny.jpg",
+    "cast": 0,
+    "krok": 10
+   },
+   {
+    "cesta": "640/kohouty-q199.jpg",
+    "cast": 1,
+    "krok": 2
+   }
   ]
  },
  {
@@ -126,6 +177,18 @@
      "Odsuň jednotky. Páka se vrátí sama, doporučeno nasadit kryty spřáhel.",
      "Chybná manipulace (jednotky po spojení nejedou): úplný restart vypnutím a zapnutím baterie tlačítky S502 a S503."
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "640/paka-rucni.jpg",
+    "cast": 0,
+    "krok": 2
+   },
+   {
+    "cesta": "640/indikator.jpg",
+    "cast": 0,
+    "krok": 2
    }
   ]
  },
@@ -155,6 +218,28 @@
    "gh471003",
    "gh471005",
    "gh471009"
+  ],
+  "obrazky": [
+   {
+    "cesta": "471/voltmetry.jpg",
+    "cast": 0,
+    "krok": 5
+   },
+   {
+    "cesta": "471/sberac-kohoutek.jpg",
+    "cast": 0,
+    "krok": 6
+   },
+   {
+    "cesta": "471/sberac-vypinac.jpg",
+    "cast": 0,
+    "krok": 6
+   },
+   {
+    "cesta": "471/q38.jpg",
+    "cast": 0,
+    "krok": 7
+   }
   ]
  },
  {
@@ -180,6 +265,18 @@
   ],
   "souvisi": [
    "gh471012"
+  ],
+  "obrazky": [
+   {
+    "cesta": "471/baterie-vyp.jpg",
+    "cast": 0,
+    "krok": 6
+   },
+   {
+    "cesta": "471/baterie-zap.jpg",
+    "cast": 0,
+    "krok": 7
+   }
   ]
  },
  {
@@ -205,6 +302,68 @@
      "Zkontroluj zdvižení trámců Mgp. Spuštěné (bez NP všechny) zvedni hydraulickým přípravkem nebo páčidlem z obou stran podvozku (přípravek je v přední strojovně 471 nad vstupními dveřmi).",
      "Konec vlaku označ koncovkami VIAFLEX (v inventáři EJ)."
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "471/svork-dellner.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "471/svork-faiveley.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "471/vz-bse-471.jpg",
+    "cast": 0,
+    "krok": 1
+   },
+   {
+    "cesta": "471/pridavna-471.jpg",
+    "cast": 0,
+    "krok": 1
+   },
+   {
+    "cesta": "471/hlavni-471.jpg",
+    "cast": 0,
+    "krok": 2
+   },
+   {
+    "cesta": "471/bse-971.jpg",
+    "cast": 0,
+    "krok": 3
+   },
+   {
+    "cesta": "471/pridavna-971.jpg",
+    "cast": 0,
+    "krok": 3
+   },
+   {
+    "cesta": "471/cela-hp-np.jpg",
+    "cast": 0,
+    "krok": 5
+   },
+   {
+    "cesta": "471/mgp-rto.jpg",
+    "cast": 0,
+    "krok": 8
+   },
+   {
+    "cesta": "471/mgp-471.jpg",
+    "cast": 0,
+    "krok": 9
+   },
+   {
+    "cesta": "471/mgp-071.jpg",
+    "cast": 0,
+    "krok": 9
+   },
+   {
+    "cesta": "471/mgp-971.jpg",
+    "cast": 0,
+    "krok": 9
    }
   ]
  },
@@ -232,6 +391,33 @@
   ],
   "souvisi": [
    "gh471016"
+  ],
+  "obrazky": [
+   {
+    "cesta": "471/y122-c.jpg",
+    "cast": 0,
+    "krok": 4
+   },
+   {
+    "cesta": "471/y122-d.jpg",
+    "cast": 0,
+    "krok": 4
+   },
+   {
+    "cesta": "471/tahlo.jpg",
+    "cast": 0,
+    "krok": 5
+   },
+   {
+    "cesta": "471/hp-kohout-a.jpg",
+    "cast": 0,
+    "krok": 6
+   },
+   {
+    "cesta": "471/hp-kohout-b.jpg",
+    "cast": 0,
+    "krok": 6
+   }
   ]
  },
  {
@@ -282,6 +468,43 @@
   "souvisi": [
    "gh471005",
    "gh471006"
+  ],
+  "obrazky": [
+   {
+    "cesta": "471/q85.jpg",
+    "cast": 0,
+    "krok": 2
+   },
+   {
+    "cesta": "471/rk-471-a.jpg",
+    "cast": 0,
+    "krok": 4
+   },
+   {
+    "cesta": "471/rk-471-b.jpg",
+    "cast": 0,
+    "krok": 4
+   },
+   {
+    "cesta": "471/rk-071-a.jpg",
+    "cast": 0,
+    "krok": 4
+   },
+   {
+    "cesta": "471/rk-071-b.jpg",
+    "cast": 0,
+    "krok": 4
+   },
+   {
+    "cesta": "471/s60-a.jpg",
+    "cast": 0,
+    "krok": 6
+   },
+   {
+    "cesta": "471/s60-b.jpg",
+    "cast": 0,
+    "krok": 6
+   }
   ]
  },
  {
@@ -306,6 +529,28 @@
   ],
   "souvisi": [
    "gh471006"
+  ],
+  "obrazky": [
+   {
+    "cesta": "471/s60-a.jpg",
+    "cast": 0,
+    "krok": 3
+   },
+   {
+    "cesta": "471/s60-b.jpg",
+    "cast": 0,
+    "krok": 3
+   },
+   {
+    "cesta": "471/rk-471-b.jpg",
+    "cast": 0,
+    "krok": 4
+   },
+   {
+    "cesta": "471/rk-071-b.jpg",
+    "cast": 0,
+    "krok": 4
+   }
   ]
  },
  {
@@ -332,6 +577,18 @@
   ],
   "souvisi": [
    "gh471003"
+  ],
+  "obrazky": [
+   {
+    "cesta": "471/vyluka-1.jpg",
+    "cast": 0,
+    "krok": 3
+   },
+   {
+    "cesta": "471/vyluka-2.jpg",
+    "cast": 0,
+    "krok": 3
+   }
   ]
  },
  {
@@ -354,6 +611,23 @@
      "Zkontroluj, že jsou špalíky odlehlé od všech kol – pak lze lokomotivu přepravovat jako nebržděnou."
     ]
    }
+  ],
+  "obrazky": [
+   {
+    "cesta": "743/kohout15.jpg",
+    "cast": 0,
+    "krok": 2
+   },
+   {
+    "cesta": "743/brzd-procenta.jpg",
+    "cast": 0,
+    "krok": 5
+   },
+   {
+    "cesta": "743/kohout50.jpg",
+    "cast": 0,
+    "krok": 6
+   }
   ]
  },
  {
@@ -372,6 +646,28 @@
      "POZOR: studený start je nestandardní manipulace, zapisuje se do řídicího systému. Použij jen když nejde žádný předehřev. Opakované použití (víc než 3× za směnu) zapiš do provozní dokumentace."
     ]
    }
+  ],
+  "obrazky": [
+   {
+    "cesta": "743/teplota-tdd.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "743/nafta-predehrev.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "743/el-predehrev.jpg",
+    "cast": 0,
+    "krok": 1
+   },
+   {
+    "cesta": "743/start.jpg",
+    "cast": 0,
+    "krok": 2
+   }
   ]
  },
  {
@@ -388,6 +684,28 @@
      "V elektrickém rozvaděči R2 stiskni modré tlačítko RESET a drž ho 3 sekundy.",
      "Nastartuj motor, naplň hlavní potrubí a pokračuj v provozu."
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "743/sos.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "743/nouz-stop.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "743/klicek.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "743/reset-r2.jpg",
+    "cast": 0,
+    "krok": 1
    }
   ]
  },
@@ -412,6 +730,28 @@
   ],
   "souvisi": [
    "gh814002"
+  ],
+  "obrazky": [
+   {
+    "cesta": "814/hlavni-kohout.jpg",
+    "cast": 0,
+    "krok": 1
+   },
+   {
+    "cesta": "814/pripravek.jpg",
+    "cast": 0,
+    "krok": 2
+   },
+   {
+    "cesta": "814/paka-neutral.jpg",
+    "cast": 0,
+    "krok": 2
+   },
+   {
+    "cesta": "814/kohout-primocinne.jpg",
+    "cast": 0,
+    "krok": 4
+   }
   ]
  },
  {
@@ -437,6 +777,33 @@
   "souvisi": [
    "gh814020",
    "gh814021"
+  ],
+  "obrazky": [
+   {
+    "cesta": "814/rozvadec-pzbl.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "814/paka-neutral.jpg",
+    "cast": 0,
+    "krok": 2
+   },
+   {
+    "cesta": "814/hlavni-kohout.jpg",
+    "cast": 0,
+    "krok": 3
+   },
+   {
+    "cesta": "814/nkr16-a.jpg",
+    "cast": 0,
+    "krok": 6
+   },
+   {
+    "cesta": "814/nkr16-b.jpg",
+    "cast": 0,
+    "krok": 6
+   }
   ]
  },
  {
@@ -463,6 +830,23 @@
   "souvisi": [
    "gh814012",
    "gh814013"
+  ],
+  "obrazky": [
+   {
+    "cesta": "814/kr3-rele.jpg",
+    "cast": 0,
+    "krok": 2
+   },
+   {
+    "cesta": "814/ampermetr.jpg",
+    "cast": 0,
+    "krok": 3
+   },
+   {
+    "cesta": "814/iii-serie.jpg",
+    "cast": 0,
+    "krok": 6
+   }
   ]
  },
  {
@@ -697,6 +1081,33 @@
   ],
   "souvisi": [
    "gh650001"
+  ],
+  "obrazky": [
+   {
+    "cesta": "650/p2-kohouty-vne.jpg",
+    "cast": 0,
+    "krok": 2
+   },
+   {
+    "cesta": "650/odtah-kohouty.jpg",
+    "cast": 0,
+    "krok": 3
+   },
+   {
+    "cesta": "650/odtah-prepinac.jpg",
+    "cast": 0,
+    "krok": 7
+   },
+   {
+    "cesta": "650/odtah-preklenuti.jpg",
+    "cast": 0,
+    "krok": 9
+   },
+   {
+    "cesta": "650/q199.jpg",
+    "cast": 1,
+    "krok": 2
+   }
   ]
  },
  {
@@ -744,6 +1155,48 @@
   ],
   "souvisi": [
    "gh650001"
+  ],
+  "obrazky": [
+   {
+    "cesta": "650/odtah-kohouty.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "650/odtah-spojeni.jpg",
+    "cast": 0,
+    "krok": 2
+   },
+   {
+    "cesta": "650/odtah-koncovy-spinac.jpg",
+    "cast": 0,
+    "krok": 3
+   },
+   {
+    "cesta": "650/odtah-prepinac.jpg",
+    "cast": 1,
+    "krok": 1
+   },
+   {
+    "cesta": "650/odtah-preklenuti.jpg",
+    "cast": 2,
+    "krok": 0
+   },
+   {
+    "cesta": "650/odtah-otevrene-dvere.jpg",
+    "cast": 2,
+    "krok": 1
+   },
+   {
+    "cesta": "650/odtah-s158.jpg",
+    "cast": 2,
+    "krok": 1
+   },
+   {
+    "cesta": "650/odtah-diag-dvere.jpg",
+    "cast": 2,
+    "krok": 2
+   }
   ]
  },
  {
@@ -791,6 +1244,28 @@
      "Zatáhni za táhla nouzového odbrzdění střadačů na všech běžných podvozcích – ozve se kovové cvaknutí.",
      "! Před odstraněním zajištění jednotku zprovozni, naplň, otevři všechny kohouty a ověř naplněné válce nebo zastřádání (NP min. 8,1 bar). Teprve pak odstraň zajištění!"
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "650/p2-kohouty-vne.jpg",
+    "cast": 0,
+    "krok": 3
+   },
+   {
+    "cesta": "650/b70-panel.jpg",
+    "cast": 2,
+    "krok": 2
+   },
+   {
+    "cesta": "650/p2-kohouty-vne.jpg",
+    "cast": 2,
+    "krok": 3
+   },
+   {
+    "cesta": "650/bowdeny.jpg",
+    "cast": 2,
+    "krok": 4
    }
   ]
  },
@@ -840,6 +1315,28 @@
      "! Před odstraněním zajištění jednotku zprovozni, naplň, otevři všechny kohouty a ověř naplněné válce nebo zastřádání (NP min. 8,1 bar). Teprve pak odstraň zajištění!"
     ]
    }
+  ],
+  "obrazky": [
+   {
+    "cesta": "640/kohouty-b04-n11.jpg",
+    "cast": 0,
+    "krok": 3
+   },
+   {
+    "cesta": "640/kohouty-b70-b75.jpg",
+    "cast": 2,
+    "krok": 2
+   },
+   {
+    "cesta": "640/kohouty-b04-n11.jpg",
+    "cast": 2,
+    "krok": 3
+   },
+   {
+    "cesta": "640/bowdeny.jpg",
+    "cast": 2,
+    "krok": 4
+   }
   ]
  },
  {
@@ -871,6 +1368,23 @@
      "Konce vozidla: Q199 odpojovače baterií, spojkové kohouty NP a HP.",
      "Pod sedačkami B70: střadač, vzduchové vypružení, MG brzda. B75: odvětrání HP (záchranná brzda)."
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "650/p2-kohouty-vne.jpg",
+    "cast": 0,
+    "krok": 5
+   },
+   {
+    "cesta": "650/p2-brzdeny-odtah.jpg",
+    "cast": 0,
+    "krok": 7
+   },
+   {
+    "cesta": "650/b70-panel.jpg",
+    "cast": 1,
+    "krok": 3
    }
   ]
  },
@@ -905,6 +1419,28 @@
      "Reset řídicí jednotky dveří jen u dveří zamčených čtyřhranem + tlačítko Servis cca 10 s.",
      "Po změně stanoviště jednotka nejede: zelené tlačítko odstřádání na mezistěně H2."
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "650/p2-mezistena-hv14.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "650/p2-pult-s115.jpg",
+    "cast": 0,
+    "krok": 2
+   },
+   {
+    "cesta": "650/p2-vz.jpg",
+    "cast": 0,
+    "krok": 4
+   },
+   {
+    "cesta": "650/p2-testy.jpg",
+    "cast": 0,
+    "krok": 6
    }
   ]
  },
@@ -978,6 +1514,23 @@
      "Nastav sedadlo strojvedoucího."
     ]
    }
+  ],
+  "obrazky": [
+   {
+    "cesta": "640/s037.jpg",
+    "cast": 1,
+    "krok": 0
+   },
+   {
+    "cesta": "640/s101.jpg",
+    "cast": 1,
+    "krok": 2
+   },
+   {
+    "cesta": "640/p021-test-kb.jpg",
+    "cast": 2,
+    "krok": 0
+   }
   ]
  },
  {
@@ -1011,6 +1564,28 @@
      "Při poruše lze střadač vyřadit z kontroly: P014 – Jízda bez kontroly střadačové brzdy."
     ]
    }
+  ],
+  "obrazky": [
+   {
+    "cesta": "640/b70-01.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "640/s360-s361.jpg",
+    "cast": 0,
+    "krok": 2
+   },
+   {
+    "cesta": "640/bowdeny.jpg",
+    "cast": 1,
+    "krok": 1
+   },
+   {
+    "cesta": "640/tercik.jpg",
+    "cast": 1,
+    "krok": 5
+   }
   ]
  },
  {
@@ -1035,6 +1610,13 @@
      "Aktivuje se sama pod 2 km/h, ruší se HJP do „S“. Nedosáhne-li jednotka 3 km/h do 8 s, znovu zabrzdí.",
      "Vypnutí (jen režim MAN, S609): HJP do „BE“ + tlačítko „−“ na klávesnici. Zapnutí: HJP do „BE“ + „+“, nebo krátce S609 do AUTO."
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "640/s037.jpg",
+    "cast": 0,
+    "krok": 0
    }
   ]
  },
@@ -1076,6 +1658,28 @@
      "Po zpětném odizolování kteréhokoli zařízení proveď reset S460, aby všechny systémy naběhly současně.",
      "Izolace obou VZ omezí rychlost na 100 km/h."
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "640/s460.jpg",
+    "cast": 0,
+    "krok": 1
+   },
+   {
+    "cesta": "640/s280-s450.jpg",
+    "cast": 1,
+    "krok": 1
+   },
+   {
+    "cesta": "640/s280-s450.jpg",
+    "cast": 2,
+    "krok": 1
+   },
+   {
+    "cesta": "640/h450.jpg",
+    "cast": 2,
+    "krok": 2
    }
   ]
  },
@@ -1127,6 +1731,33 @@
      "Rozpoj mezivozový přechod, pneumatické hadice a mezivozové spřáhlo.",
      "! Obě poloviny spřáhla předem zajisti popruhy proti spadnutí."
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "640/s101.jpg",
+    "cast": 0,
+    "krok": 5
+   },
+   {
+    "cesta": "640/s166.jpg",
+    "cast": 0,
+    "krok": 5
+   },
+   {
+    "cesta": "640/indikator.jpg",
+    "cast": 0,
+    "krok": 7
+   },
+   {
+    "cesta": "640/s166.jpg",
+    "cast": 2,
+    "krok": 1
+   },
+   {
+    "cesta": "640/mezivoz-kohouty.jpg",
+    "cast": 3,
+    "krok": 2
    }
   ]
  },
@@ -1191,6 +1822,23 @@
      "Otevři kohout přívodu vzduchu k pohonu el. spřáhla."
     ]
    }
+  ],
+  "obrazky": [
+   {
+    "cesta": "640/adapter-vyjmuti.jpg",
+    "cast": 0,
+    "krok": 1
+   },
+   {
+    "cesta": "640/adapter-nasazeni.jpg",
+    "cast": 0,
+    "krok": 3
+   },
+   {
+    "cesta": "640/adapter-kohouty.jpg",
+    "cast": 1,
+    "krok": 1
+   }
   ]
  },
  {
@@ -1241,6 +1889,28 @@
      "S propojeným el. spřáhlem se souprava chová standardně – na nečinné jednotce jen zablokuj sběrač (P144). Řídit lze i z ní, s topnou spojkou i topí."
     ]
    }
+  ],
+  "obrazky": [
+   {
+    "cesta": "640/s362.jpg",
+    "cast": 1,
+    "krok": 1
+   },
+   {
+    "cesta": "640/b70-01.jpg",
+    "cast": 2,
+    "krok": 1
+   },
+   {
+    "cesta": "640/bowdeny.jpg",
+    "cast": 2,
+    "krok": 1
+   },
+   {
+    "cesta": "640/kohouty-b04-n11.jpg",
+    "cast": 2,
+    "krok": 2
+   }
   ]
  },
  {
@@ -1281,6 +1951,13 @@
      "Zrušení: na P100 znovu „Aktivní odstavení“ → „Vypnuto“.",
      "Při ztrátě troleje 3 pokusy po 5 min o připojení, pak se vypnou baterie (při požáru za minutu)."
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "640/p100.jpg",
+    "cast": 2,
+    "krok": 3
    }
   ]
  },
@@ -1328,6 +2005,23 @@
      "Dveře zamčené „MIMO PROVOZ“ nouzově otevřít nejdou."
     ]
    }
+  ],
+  "obrazky": [
+   {
+    "cesta": "640/dvere-zamek.jpg",
+    "cast": 0,
+    "krok": 2
+   },
+   {
+    "cesta": "640/schudky-zamek.jpg",
+    "cast": 1,
+    "krok": 1
+   },
+   {
+    "cesta": "640/madlo-vnejsi.jpg",
+    "cast": 3,
+    "krok": 0
+   }
   ]
  },
  {
@@ -1343,6 +2037,13 @@
      "Obrazovka P016 „Požární signalizace“ nebo P017 „Požární signalizace – vlak“ → „RESET Požární ústředny“.",
      "Hasicí přístroje: práškový 6 kg v kabinách HV16 a HV17, vodní 6 l 2× v každém voze."
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "640/pozar-reset.jpg",
+    "cast": 0,
+    "krok": 0
    }
   ]
  },
@@ -1374,6 +2075,28 @@
      "Odbrzdi střadačovou brzdu přepínačem S361 na mezistěně H2/A.",
      "Izolace ETCS (S450, jen HV1) a Mirel (S280) jsou v technologickém prostoru H1."
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "650/mez-h2a.jpg",
+    "cast": 1,
+    "krok": 0
+   },
+   {
+    "cesta": "650/s101.jpg",
+    "cast": 1,
+    "krok": 2
+   },
+   {
+    "cesta": "650/s115.jpg",
+    "cast": 1,
+    "krok": 3
+   },
+   {
+    "cesta": "650/s113.jpg",
+    "cast": 1,
+    "krok": 3
    }
   ]
  },
@@ -1420,6 +2143,23 @@
      "Na stanovišti rozpojení dej S101 podle potřeby do „0“ a zapni řízení na stanovišti ve směru další jízdy. Na odpojené jednotce S101 do „0“, nasaď kryty."
     ]
    }
+  ],
+  "obrazky": [
+   {
+    "cesta": "650/el-sprahlo-kohout.jpg",
+    "cast": 0,
+    "krok": 9
+   },
+   {
+    "cesta": "650/s166.jpg",
+    "cast": 1,
+    "krok": 1
+   },
+   {
+    "cesta": "650/rozp-ano.jpg",
+    "cast": 1,
+    "krok": 1
+   }
   ]
  },
  {
@@ -1451,6 +2191,23 @@
      "Displej přejde na P101 „Rozpojení jednotek“, alarm „Byl sepnut přepínač rozpojení spřáhla za jízdy!“.",
      "Dál postupuj podle předpisů provozovatele."
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "650/tahlo-ruc.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "650/el-sprahlo-kohout.jpg",
+    "cast": 1,
+    "krok": 1
+   },
+   {
+    "cesta": "650/el-sprahlo-paka.jpg",
+    "cast": 1,
+    "krok": 2
    }
   ]
  },
@@ -1506,6 +2263,48 @@
      "! Jednotka pak nebrzdí vůbec."
     ]
    }
+  ],
+  "obrazky": [
+   {
+    "cesta": "650/p2-kohouty-vne.jpg",
+    "cast": 1,
+    "krok": 0
+   },
+   {
+    "cesta": "650/odtah-prepinac.jpg",
+    "cast": 1,
+    "krok": 1
+   },
+   {
+    "cesta": "650/b70-panel.jpg",
+    "cast": 2,
+    "krok": 0
+   },
+   {
+    "cesta": "650/bowdeny.jpg",
+    "cast": 2,
+    "krok": 0
+   },
+   {
+    "cesta": "650/p2-kohouty-vne.jpg",
+    "cast": 2,
+    "krok": 1
+   },
+   {
+    "cesta": "650/odtah-preklenuti.jpg",
+    "cast": 3,
+    "krok": 0
+   },
+   {
+    "cesta": "650/p2-kohouty-vne.jpg",
+    "cast": 4,
+    "krok": 1
+   },
+   {
+    "cesta": "650/bowdeny.jpg",
+    "cast": 4,
+    "krok": 2
+   }
   ]
  },
  {
@@ -1541,6 +2340,13 @@
      "Po indikaci požáru zůstane čidlo aktivní – po odstranění příčiny P016 → „RESET Požární ústředny“ (proběhne na všech vozech vybrané jednotky)."
     ]
    }
+  ],
+  "obrazky": [
+   {
+    "cesta": "650/pozar-p016.jpg",
+    "cast": 2,
+    "krok": 0
+   }
   ]
  },
  {
@@ -1565,6 +2371,13 @@
      "Byl-li vlak zabrzděný, je brzdič v závěru: HJP do „J“ (8–10 s doplní řídicí vzduchojem), pak zruš ZÁVĚR a doplň HP. HJP vrať do „V“.",
      "Na řízených (SLAVE) vozech musí být ovladač přídavné brzdy S105 v „O2“."
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "471/baterie-zap.jpg",
+    "cast": 0,
+    "krok": 0
    }
   ]
  },
@@ -1629,6 +2442,28 @@
      "Samočinnou brzdu ovládej ovladačem S105 (B1/B2 brzdí, O1/O2 odbrzďuje)."
     ]
    }
+  ],
+  "obrazky": [
+   {
+    "cesta": "471/bse-471.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "471/en-a.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "471/en-b.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "471/s129.jpg",
+    "cast": 0,
+    "krok": 1
+   }
   ]
  },
  {
@@ -1649,6 +2484,18 @@
      "! Před posunem odbrzdi ruční nebo MG brzdu!",
      "Aktivní odstavení: všechna zařízení v chodu, dohled má dálkově strojmistr (podrobnosti v Příručce)."
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "471/pridavna-471.jpg",
+    "cast": 0,
+    "krok": 1
+   },
+   {
+    "cesta": "471/pridavna-971.jpg",
+    "cast": 0,
+    "krok": 2
    }
   ]
  },
@@ -1780,6 +2627,48 @@
      "Na DMI zadej číslo strojvedoucího, potvrď a na TDD dej [Uložit]. Zvol úroveň ETCS (L0, LS, L1, L2)."
     ]
    }
+  ],
+  "obrazky": [
+   {
+    "cesta": "743/r4.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "743/sv61.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "743/aktivace-pultu.jpg",
+    "cast": 1,
+    "krok": 3
+   },
+   {
+    "cesta": "743/ovladani-poruchy.jpg",
+    "cast": 1,
+    "krok": 3
+   },
+   {
+    "cesta": "743/teplota-tdd.jpg",
+    "cast": 2,
+    "krok": 0
+   },
+   {
+    "cesta": "743/start.jpg",
+    "cast": 2,
+    "krok": 1
+   },
+   {
+    "cesta": "743/test-brzd-tdd.jpg",
+    "cast": 3,
+    "krok": 1
+   },
+   {
+    "cesta": "743/test-ok.jpg",
+    "cast": 3,
+    "krok": 3
+   }
   ]
  },
  {
@@ -1808,6 +2697,18 @@
      "! V IS ETCS nedohlíží na jízdu – jeď pod LS06 podle předpisů a zapiš poruchu.",
      "Kohouty KP100, KP104 a KP106 mají koncové spínače – po uzavření je blokovaná trakce, kontrolu je třeba vyřadit na TDD."
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "743/reset-etcs-tdd.jpg",
+    "cast": 0,
+    "krok": 1
+   },
+   {
+    "cesta": "743/sv61.jpg",
+    "cast": 1,
+    "krok": 0
    }
   ]
  },
@@ -1844,6 +2745,13 @@
      "Pořád působí na EM ventil v HP: uzavři kohout KP100 (pak vyřaď kontrolu kohoutu na TDD).",
      "! Jen při poruše, podle předpisů pro jízdu bez VZ, a zapiš do dokumentace."
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "743/ls06-izol.jpg",
+    "cast": 2,
+    "krok": 0
    }
   ]
  },
@@ -1882,6 +2790,33 @@
      "Při blokování výkonu otevřenými dveřmi: TDD OVLÁDÁNÍ → NASTAVENÍ, změň ikonu kontroly dveří.",
      "! Předtím fyzicky zkontroluj zavření a zajištění všech dveří. Jen podle předpisů, zpravidla pro dojetí do nejbližší stanice."
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "743/pozar-tl.jpg",
+    "cast": 0,
+    "krok": 2
+   },
+   {
+    "cesta": "743/stop-skrin.jpg",
+    "cast": 1,
+    "krok": 0
+   },
+   {
+    "cesta": "743/stop-motor.jpg",
+    "cast": 1,
+    "krok": 0
+   },
+   {
+    "cesta": "743/reset-r2.jpg",
+    "cast": 1,
+    "krok": 1
+   },
+   {
+    "cesta": "743/stuj.jpg",
+    "cast": 2,
+    "krok": 0
    }
   ]
  },
@@ -1922,6 +2857,23 @@
      "Drž tlačítko zapnutí předehřevu, dokud se nerozsvítí. Řídí ho termostat, dohled každé 2 h.",
      "Nezávislý (naftový) předehřev: jen se zapnutou baterií, ne s uzavřenými kohouty 201/202 a ne v uzavřených prostorách."
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "743/stop-tl.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "743/el-predehrev.jpg",
+    "cast": 2,
+    "krok": 0
+   },
+   {
+    "cesta": "743/nafta-predehrev.jpg",
+    "cast": 2,
+    "krok": 2
    }
   ]
  },
