@@ -1,0 +1,599 @@
+[
+ {
+  "id": "nav640001",
+  "loko": "640",
+  "kategorie": "Uvedení do provozu",
+  "nazev": "Testy zabezpečovačů Mirel + ETCS",
+  "popis": "Jednotka má 1 ETCS a 2 Mirely. Po zapnutí baterie nabíhají samy; ze stavu izolace se musí zapnout ETCS i Mirel současně. Výchozí stav: jednotka zastřádaná, ovladač samočinné brzdy ve střední poloze.",
+  "casti": [
+   {
+    "nazev": "Výchozí stav",
+    "kroky": [
+     "Při problémech vše resetuj spínačem S460 na mezistěně – drž aspoň 5 s, dokud nezhasne DMI. Náběh cca 60 s, pak DMI chce číslo strojvedoucího (zatím nevyplňuj) a Mirel ukazuje D1 a čárky."
+    ]
+   },
+   {
+    "nazev": "Aktivní stanoviště",
+    "kroky": [
+     "Ovladač samočinné brzdy do přední polohy (plnění), zvol směr vpřed a vzad (zmizí 2 čárky).",
+     "Režim MAN, zruš parkovací brzdu: HJP v „BE“ + rychle „−“ v pravé části klávesnice, zkontroluj přeškrtnutou ikonu, HJP do souhlasu a na manometru úplné odvětrání válců. Svítí 2 čárky.",
+     "Na DMI: klíč (Nastavení) → „Denní testy“ [8] → „Testy Mirel“ – 2× odfoukne HP, zhasnou čárky, svítí „40“.",
+     "Nastav režim „Prevádzka“ a max. 160 km/h, potvrď na DMI. Krátce svítí „STB“, pak jen modré světlo.",
+     "Ověř, že je stále odparkováno, a zvol „Testy EVC“ – vyčkej dvojího nouzového brzdění (HP a EP brzda), DMI vypíše OK."
+    ]
+   },
+   {
+    "nazev": "Opačné stanoviště",
+    "kroky": [
+     "Opačné stanoviště: sniž tlak v HP, ovladač do středu, ověř zastřádání, „přechod“, zapni řízení a zopakuj celou část „Aktivní stanoviště“."
+    ]
+   },
+   {
+    "nazev": "Data ETCS a tipy",
+    "kroky": [
+     "Zadání dat ETCS: [X] zpět, [Hlavní] a obvyklé údaje. Úroveň: v oblasti L2 (Olomouc, Uničov…) „2“, jinde „LS“. Při LS po startu Mirel přejde do „Posun“ – nastav znovu „Prevádzka“ a rychlost.",
+     "Tipy: nejčastější příčina neúspěchu je nezrušené parkování (v AUT zrušit nejde). Při resetu za jízdy stačí testy na aktivním stanovišti, při změně stanoviště je dokonči. Po zapnutí z izolace vždy reset + testy."
+    ]
+   }
+  ],
+  "souvisi": [
+   "gh640014",
+   "gh640019"
+  ]
+ },
+ {
+  "id": "nav640002",
+  "loko": "640",
+  "kategorie": "Uvedení do provozu",
+  "nazev": "Bateriový restart",
+  "popis": "Postup bateriového restartu jednotky.",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Vypni klimatizaci tlačítkem VYPNUTÍ HVAC (MENU – OVLÁDACÍ PANELY – TOPENÍ A KLIMATIZACE).",
+     "Systémově vypni radiostanici a vyčkej.",
+     "Zaveď bezpečný stav žlutým tlačítkem S123 a vypni řízení.",
+     "Vypni baterie (u spojených jednotek se vypnou i na řízené).",
+     "Po cca 1 minutě baterie zapni, vyčkej naběhnutí řídicího systému (základní obrazovka) a uveď jednotku do provozu."
+    ]
+   }
+  ],
+  "souvisi": [
+   "gh640004",
+   "gh640005",
+   "gh640006",
+   "gh640007",
+   "gh640016"
+  ]
+ },
+ {
+  "id": "nav640003",
+  "loko": "640",
+  "kategorie": "Přeprava a odtah",
+  "nazev": "Přeprava neschopné jednotky",
+  "popis": "Podle poruchy zvol část: porucha řídicího systému / tažení jiným HV (brzděný odtah), nebo tažení jednotkou 640.2.",
+  "casti": [
+   {
+    "nazev": "Porucha řízení / jiné HV",
+    "kroky": [
+     "Uzavři kohoutek pohonu elektrické svorkovnice na automatickém spřáhle.",
+     "Najeď pomocným HV a zaveď závěr, aby neunikal vzduch z HP.",
+     "V místě spojení otevři kohouty HP a NP. Nemá-li pomocné HV sušičku vzduchu, nech NP uzavřené.",
+     "Na stanovištích obou hlavových vozů uzavři kohout VZ a zkontroluj uzavření obtokových kohoutů N08.",
+     "DOSTATEK BATERIE: nejdříve 2 min po vypnutí baterií otevři kohout N11 (propojení HP/NP) vně vozu HV16 – vždy, i když má pomocné HV NP.",
+     "Na stanovišti HV16 přepni S362 „Brzděný odtah“ do polohy „odbrzděno“ – odbrzdí se jednotka a funguje záchranná brzda a protismyk.",
+     "Zruš závěr, proveď úplnou zkoušku brzdy a označ konec vlaku.",
+     "Před rozpojením přelož S362 do „zabrzděno“ (zabrzdí se, vyprázdní HP) – teprve pak je jednotka zajištěná. Po přepnutí S362 vyčkej 60 s.",
+     "MÁLO BATERIE nebo nefunguje brzděný odtah: u každého podvozku uzavři kohouty ep-brzdy B09/1 a B09/2 (6 kohoutů), na všech vozech kohout záchranné brzdy B75 pod sedadly (3) a kohoutek střadačové brzdy na panelu B70 nejblíže uličce (3).",
+     "Zruš závěr, naplň HP a zkontroluj ukazatele: pneumatická brzda zelená, střadačová bílá s černým křížkem.",
+     "Nouzově odbrzdi střadačovou brzdu táhly vně vozu u všech běžných podvozků (HV 3, VV 2, celkem 8) – musí být slyšet kovové cvaknutí, jinak odbrzděno není!",
+     "Proveď úplnou zkoušku brzdy a označ konec vlaku. Před rozpojením zajisti jednotku proti pohybu.",
+     "Táhne-li jiná jednotka Panter: na schopné jednotce, na voze s připojenou neschopnou jednotkou, MENU – NOUZOVÉ MANIPULACE – PŘEKLENUTÍ BEZPEČNOSTNÍ SMYČKY – PRO ODTAH DRUHÉ NEČINNÉ JEDNOTKY → zap."
+    ]
+   },
+   {
+    "nazev": "Tažení jednotkou 640.2",
+    "kroky": [
+     "Na neschopné jednotce zablokuj sběrač a sniž spotřebu bateriové sítě na minimum.",
+     "Spoj jednotky standardně.",
+     "Na obou jednotkách propoj bateriové sítě propojovačem Q199 (HV16 a HV17), Q198 (VV14) a stykačem K186 (HV17).",
+     "Proveď standardní úkony (úplná zkouška brzdy, testy). Všechny systémy fungují, řídit lze i z neschopné jednotky.",
+     "Před rozpojením VŽDY vrať propojovače Q199 do původní polohy – jinak hrozí napálení kontaktů ve svorkovnici spřáhla.",
+     "Rozpoj standardně. Nezapneš-li do cca 15 minut na neschopné jednotce řízení, vypnou se baterie a zabrzdí střadačová brzda."
+    ]
+   }
+  ],
+  "souvisi": [
+   "gh640001",
+   "gh640002",
+   "gh640004"
+  ]
+ },
+ {
+  "id": "nav640004",
+  "loko": "640",
+  "kategorie": "Spojování a rozpojování",
+  "nazev": "Ruční rozpojení spřáhel",
+  "popis": "Automatická spřáhla typu 10 mají ruční rozpojovací páku na boku.",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Před rozpojením uvolni tažné síly mezi spřáhly (odbrzdit/zabrzdit v klidu, natlačit).",
+     "Vizuálně zkontroluj, že se rozpojila elektrická spřáhla. Není-li dost vzduchu, musí se nejdřív ručně rozpojit elektrické spřáhlo – POZOR, je pod napětím, ověř beznapěťový stav.",
+     "Zatáhni za páku ručního rozpojení až na doraz – ozve se cvaknutí. Indikátor ukáže rozpojeno a páka západky musí vyčnívat.",
+     "Odsuň jednotky. Páka se vrátí sama, doporučeno nasadit kryty spřáhel.",
+     "Chybná manipulace (jednotky po spojení nejedou): úplný restart vypnutím a zapnutím baterie tlačítky S502 a S503."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nav471001",
+  "loko": "471",
+  "kategorie": "Bezpečnost",
+  "nazev": "Bezpečný stav – vstup do zadní strojovny",
+  "popis": "Postup před vstupem do zadní strojovny nebo před prací na VN obvodech.",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Stáhni sběrač, ovladač HV+SBĚRAČE (S121) nech v aretované poloze DOLŮ.",
+     "Vypni hlavní vypínač (S123) a na displeji zkontroluj, že je vypnutý.",
+     "Na displeji zkontroluj beznapěťový stav (U < 50 V) trolejového napětí a napětí vstupního filtru.",
+     "Řízení (S101) nech zapnuté.",
+     "Vizuálně zkontroluj stažení sběrače.",
+     "Hned po vstupu do zadní strojovny zkontroluj voltmetry P30 (trolejové napětí) a P31 (topná spojka) – musí být pod 50 V.",
+     "Deaktivuj sběrač: EJ 471.001–016 a 066–083 uzavřením kohoutku na vzduchovém panelu (hmatník rovnoběžně s kratší hranou); EJ 471.017–065 vypínačem el. sběrače S248 do polohy ODPOJENO (hmatník se bíle prosvítí).",
+     "Uzemni trakční obvod – ruční zkratovač Q38 do zeleného pole ZAP. Bezpečný stav je zaveden."
+    ]
+   }
+  ],
+  "souvisi": [
+   "gh471002",
+   "gh471003",
+   "gh471005",
+   "gh471009"
+  ]
+ },
+ {
+  "id": "nav471002",
+  "loko": "471",
+  "kategorie": "Uvedení do provozu",
+  "nazev": "Bateriový reset soupravy",
+  "popis": "Vykonání bateriového resetu vždy předem zkonzultuj s pracovníkem Zkušebny 471.",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Po zastavení zcela odvětrej HP (HJP do BP).",
+     "Zkontroluj stažení sběračů a vypnutí HV. Řízení nech zapnuté!",
+     "Rozhlasem upozorni cestující (zhasne osvětlení, vypne se IS, nepůjdou dveře).",
+     "Zablokuj nástupní dveře soupravy – i na nástupišti.",
+     "Ohlas výpravčímu, že během resetu nebudeš na radiostanici.",
+     "V GSM-R odregistruj číslo vlaku a vypni radiostanici.",
+     "Vypni soupravu červeným tlačítkem Baterie VYP na mezistěně, vyčkej cca 1 minutu.",
+     "Zapni dlouhým stiskem zeleného tlačítka Baterie ZAP, vyčkej konfigurace soupravy a pokračuj."
+    ]
+   }
+  ],
+  "souvisi": [
+   "gh471012"
+  ]
+ },
+ {
+  "id": "nav471003",
+  "loko": "471",
+  "kategorie": "Přeprava a odtah",
+  "nazev": "Přeprava nečinné EJ s vypnutou baterií",
+  "popis": "Výchozí stav: EJ odstavená, baterie vypnuté, zajištěná Mgp brzdou a ruční brzdou motorového vozu. Tažení jinou EJ 471 nebo lokomotivou.",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Na nečinné EJ deaktivuj svorkovnice automatického spřáhla – Dellner: uzavři 2 kohoutky, Faiveley: 1 kohoutek. Zkontroluj otevřené kohouty HP a NP na čele.",
+     "Vůz 471: v postranní uličce přední strojovny uzavři kohout VZ a výstupní kohout brzdiče DAKO-BSE. V zadní strojovně na pomocném panelu uzavři kohoutek přídavné brzdy a stiskací záklopkou odvětrej tlakové relé.",
+     "Bude propojeno jen HP: v zadní strojovně 471 na panelu proti dveřím otevři kohoutek HLAVNÍ (hmatník rovnoběžně s delší stranou).",
+     "Vůz 971: uzavři výstupní kohout brzdiče DAKO-BSE a kohout VZ, na pomocném panelu uzavři kohoutek přídavné brzdy a odvětrej tlakové relé.",
+     "Překontroluj zajištění Mgp brzdou a povol ruční brzdu motorového vozu.",
+     "Tažení EJ: deaktivuj svorkovnice, zkontroluj otevřené HP a NP, zruš parkovací brzdu, spoj jednotky, zajisti Mgp (B2) a odbrzdi přídavnou (O1).",
+     "Tažení lokomotivou: nasaď adaptér (55 kg – pozor na BOZP), propoj potrubí, spoj, ověř spojení krátkým couvnutím lokomotivy, zajisti lokomotivu a otevři spojkové kohouty.",
+     "Vyčkej naplnění HP a NP, vykonej zkoušku brzdy a před odbrzděním Mgp zajisti soupravu průběžnou brzdou.",
+     "Je propojené NP (dost vzduchu): na všech vozech odbrzdi Mgp zeleným tlačítkem v RTO.",
+     "Otevři (odvětrej) pracovní vzduchojem řídicí jednotky Mgp každého vozu.",
+     "Zkontroluj zdvižení trámců Mgp. Spuštěné (bez NP všechny) zvedni hydraulickým přípravkem nebo páčidlem z obou stran podvozku (přípravek je v přední strojovně 471 nad vstupními dveřmi).",
+     "Konec vlaku označ koncovkami VIAFLEX (v inventáři EJ)."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nav471004",
+  "loko": "471",
+  "kategorie": "Spojování a rozpojování",
+  "nazev": "Rozpojování jednotek",
+  "popis": "Doporučený postup rozpojení a co dělat, když spřáhlo nerozpojí.",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Po zastavení odjisti dveře cestujícím a přepni řízení do režimu M.",
+     "Zkontroluj tlak v hlavním vzduchojemu (10 bar), případně ručně sepni kompresor a dopusť.",
+     "Zruš parkovací brzdu, zajisti soupravu přídavnou brzdou bez Mgp (B1), HJP do J, aby byl zbytek soupravy odbrzděný.",
+     "Zadej ROZP přepínačem S165. Mechanické rozpojení poznáš podle toho, že přestane pulzovat tlak v HP. Pokud jsou zapnuté S60, dej je nejdřív do VYP.",
+     "Nepřestalo pulzovat: zajisti Mgp (B2), dojdi do posledního vozu jednotky MASTER, zkontroluj otevřený kohoutek ventilu automatického spřáhla Y122.S a zkusmo stiskni jeho jádro (471 – přední strojovna vlevo dole, 971 – u schodiště za stanovištěm).",
+     "Nepomohlo: rozpoj ručním rozpojovacím táhlem (to větší), ideálně ve dvou – každý jedno spřáhlo. U Dellneru obsluž i druhé (menší) táhlo – uzavře HP ve spřáhle.",
+     "Nejde zatáhnout: v místě spojení uzavři na jedné jednotce červený kohout HP, z aktivního stanoviště namáčkni soupravu (PT max. 30 %), zabrzdi a znovu ručním táhlem rozpoj. Pak kohout HP opět otevři.",
+     "Uzavři dveře, odbrzdi přídavnou (O2), zadej cca 10 % PT a popotáhni, zastav a zajisti EJ.",
+     "Přepni S165 do polohy 0, na displeji zvol „Sestava NESOUHLASÍ“ a vyčkej nové konfigurace."
+    ]
+   }
+  ],
+  "souvisi": [
+   "gh471016"
+  ]
+ },
+ {
+  "id": "nav471005",
+  "loko": "471",
+  "kategorie": "Spojování a rozpojování",
+  "nazev": "Spojování – EJ nejdou do tahu, chybná sestava",
+  "popis": "Po spojení nebo rozpojení je chybně vypsaný počet vozů nebo EJ nejdou do tahu.",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Na displeji vždy zvol „Sestava vozů NESOUHLASÍ“ – proběhne nová konfigurace (až 15 s).",
+     "Na základním snímku musí být všechny vozy a u WTB linky hvězdičky u A i B.",
+     "Zkontroluj, že spínač řízení S101 je zapnutý jen na jednom stanovišti (jinak hláška „SPÍNAČ ŘÍZENÍ JE SEPNUT NA VÍCE STANOVIŠTÍCH“ – jeden vrať do 0).",
+     "Zkontroluj kohouty svorkovnic pod spřáhlem, HP a NP. Najížděná EJ musí mít zapnuté baterie.",
+     "Na řízených (SLAVE) stanovištích musí být ovladač přídavné brzdy S105 v O2.",
+     "Nepomůže: RESET spínačem RESET nebo vypnutím a zapnutím baterie. S cestujícími nech zapnutý S101, aby se neuvolnilo blokování dveří."
+    ]
+   }
+  ],
+  "souvisi": [
+   "gh471015"
+  ]
+ },
+ {
+  "id": "nav471006",
+  "loko": "471",
+  "kategorie": "Nouzové manipulace",
+  "nazev": "Propojení topné spojky mezi jednotkami",
+  "popis": "Napájení topení, větrání a dobíjení nečinné EJ z jiné EJ. Platí: při normálním provozu spřažených EJ nesmí být topné spojky na oblých čelech propojeny!",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Stáhni sběrače (DOLŮ), vypni HV, na displeji zkontroluj U < 50 V troleje a filtrů, ve „Servis pohonu“ U < 50 V primárního měniče. Řízení nech zapnuté, vizuálně zkontroluj sběrače.",
+     "Na nečinné EJ dokonči bezpečný stav (P30, P31, deaktivace sběrače, Q38 do ZAP).",
+     "Vyjmi ruční odpojovač topení Q85 (rám VN pod HV, vlevo od pojistky měření).",
+     "Q38 přelož do červeného pole VYP (odzemněno) a aktivuj sběrač (vypínač/kohoutek).",
+     "Na všech vozech nečinné EJ (471, 071, 971) vypni v rozvaděči klimatizace (RK) jističe FA12 a FA13 – kompresory klimatizace. Chlazení oddílů pak nebude.",
+     "Propoj topnou spojku mezi jednotkami (závěrný klíč je v inventáři každé EJ).",
+     "Na obou stanovištích u místa spojení zapni spínače S60 do ZAPNUTO.",
+     "Na aktivním stanovišti ve snímku „Blokování“ zablokuj zapnutí HV nečinné EJ.",
+     "Zadej START. Nečinná EJ se dobíjí, větrá a topí."
+    ]
+   }
+  ],
+  "souvisi": [
+   "gh471005",
+   "gh471006"
+  ]
+ },
+ {
+  "id": "nav471007",
+  "loko": "471",
+  "kategorie": "Nouzové manipulace",
+  "nazev": "Propojení sítí 540 V",
+  "popis": "Napájení EJ s vadným primárním měničem z jiné EJ. Takto lze napájet jen JEDNU EJ s vadným PM.",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Vypni HV obou EJ a zkontroluj na displeji.",
+     "Ve „Servis pohonu“ zkontroluj U < 50 V primárního měniče.",
+     "Ve snímku „Blokování“ zablokuj vadný primární měnič.",
+     "Na obou stanovištích u místa spojení zapni S60 do ZAPNUTO (spínače jsou plombované).",
+     "S cestujícími ve vadné EJ: na všech jejích vozech vypni v RK jističe FA12 a FA13 (kompresory klimatizace) – chlazení nepojede, topení a větrání ano. Bez cestujících: vypni klimatizaci v RTO každého vozu vadné EJ.",
+     "Zapni HV a zvedni sběrače obou EJ.",
+     "POZOR: před rozpojením jednotek dej oba S60 zpět do VYP – jinak řízení povel ROZPOJ nepřijme. Požádej o nové zaplombování."
+    ]
+   }
+  ],
+  "souvisi": [
+   "gh471006"
+  ]
+ },
+ {
+  "id": "nav471008",
+  "loko": "471",
+  "kategorie": "Odstavení",
+  "nazev": "Nepředpokládaná napěťová výluka",
+  "popis": "Trolejové vedení je delší dobu bez napětí (porucha měnírny, TV). Cílem je šetřit baterii.",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Zajisti EJ proti ujetí Mgp brzdou (S105 do B2).",
+     "Stáhni sběrač a vypni HV.",
+     "Vypni informační systém (tabule mají velký odběr).",
+     "Ve voze 471 ručně vypni stykač FA41 za RTO (hmatník dolů = baterie připojena, nahoru = odpojena).",
+     "S cestujícími: informuj je rozhlasem o situaci a zpoždění, osvětlení v RTO přepni do NOUZE, vypni klimatizaci-topení, podle počasí otevři okna nouzového větrání.",
+     "Bez cestujících: zhasni osvětlení.",
+     "POZOR: odblokování nástupních dveří mimo nástupiště je zakázáno!",
+     "Po obnovení napětí zapni baterii dálkově tlačítkem na mezistěně stanoviště, při nízkém tlaku v přístrojovém vzduchojemu ihned pomocný kompresor (S115 do PK).",
+     "Uveď EJ do provozu, zapni osvětlení, klimatizaci-topení a IS."
+    ]
+   }
+  ],
+  "souvisi": [
+   "gh471003"
+  ]
+ },
+ {
+  "id": "nav743001",
+  "loko": "743",
+  "kategorie": "Přeprava a odtah",
+  "nazev": "Přeprava nečinné lokomotivy",
+  "popis": "Postup pro přepravu nečinné lokomotivy bržděné i nebržděné.",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Zajisti lokomotivu proti ujetí klíny nebo přivěšením k jinému zajištěnému vozidlu.",
+     "Otevři dvířka kapoty u vzduchového rozvaděče (na delším čele).",
+     "Trojcestný kohout 15 (vlevo dole na vzduchovém panelu) přestav šipkou na piktogram „vagon“ – uzavře se přímočinná brzda s odvětráním, HP od brzdiče DAKO-BSE2 a bezpečnostních šoupátek a zásobní vzduchojemy se plní z HP místo NP.",
+     "Svěs vozidla a propoj hlavní potrubí se sousedním vozidlem, naplň HP z vedoucího hnacího vozidla.",
+     "Proveď zkoušku brzdy – ověř přilehnutí a odlehnutí špalíků u všech kol. Při úspěchu lze lokomotivu přepravovat.",
+     "Brzdicí procenta započítej podle hodnoty UVEDENÉ V ZÁVORCE.",
+     "Přeprava nebržděná: proveď kroky 1–3, vypni brzdový rozvaděč kohoutem 50 (vpravo nahoře na vzduchovém panelu) a ručním odbrzďovačem odvětrej brzdu.",
+     "Zkontroluj, že jsou špalíky odlehlé od všech kol – pak lze lokomotivu přepravovat jako nebržděnou."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nav743002",
+  "loko": "743",
+  "kategorie": "Uvedení do provozu",
+  "nazev": "Studený start spalovacího motoru",
+  "popis": "Pod 12 °C chladicí kapaliny nejde motor běžně nastartovat (hlášení 0032).",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Zapni naftový předehřev tlačítkem na panelu ovladačů a vyčkej nad 12 °C, pak START.",
+     "Naftový předehřev nejde: připoj lokomotivu k 3×400 V AC a zapni elektrický předehřev tlačítkem v rozvaděči R5. Po ohřátí nad 12 °C kabel odpoj a nastartuj.",
+     "Nejde ani jeden předehřev: studený start – stiskni START, přelož jízdní páku do jízdní polohy a vyčkej nastartování.",
+     "POZOR: studený start je nestandardní manipulace, zapisuje se do řídicího systému. Použij jen když nejde žádný předehřev. Opakované použití (víc než 3× za směnu) zapiš do provozní dokumentace."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nav743003",
+  "loko": "743",
+  "kategorie": "Uvedení do provozu",
+  "nazev": "Uvedení do provozu po nouzovém stopu",
+  "popis": "Nouzový stop vyvolá červené tlačítko SOS na pultu nebo klíček dálkového ovládání na panelu ovladačů. Hlášení 8049 „Aktivní nouzový stop“.",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Tlačítko SOS vrať povytažením, klíček dálkového ovládání do svislé (základní) polohy.",
+     "V elektrickém rozvaděči R2 stiskni modré tlačítko RESET a drž ho 3 sekundy.",
+     "Nastartuj motor, naplň hlavní potrubí a pokračuj v provozu."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nav814001",
+  "loko": "814",
+  "kategorie": "Přeprava a odtah",
+  "nazev": "Přeprava nečinné jednotky 814/914",
+  "popis": "Bez dalších opatření lze MJ přepravit max. 60 km/h na vzdálenost 40 km, pokud je v pořádku mechanická část pohonu (kardan, nápravová převodovka) – např. chybí palivo nebo vytekla chladicí kapalina. Se zařazeným neutrálem NKR 16 lze táhnout až 80 km/h. Při mechanickém poškození kardanu zařaď neutrál vždy!",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Proveď aretaci nápravové převodovky NKR 16 do neutrálu (samostatná závada „NEUTRÁL, NKR 16“).",
+     "Uzavři hlavní kohout na vzduchovém rozvaděči pod sedačkou v oddíle pro cestující vpravo – odvětrá se řadicí válec.",
+     "Našroubuj přípravek z výbavy do pístu aretačního zařízení, tahem nahoru odblokuj řazení a nouzovou pákou nastav střední polohu – aretační píst musí zapadnout do středního otvoru.",
+     "S NAPĚTÍM baterie: při zapnutém řízení rozsviť poziční světla, přímočinná brzda v poloze O2, Závěr v poloze I. Bez chodu SM je topení a osvětlení omezené kapacitou baterií. MJ lze provozovat s cestujícími.",
+     "BEZ NAPĚTÍ baterie: ještě se zapnutými bateriemi odbrzdi přímočinnou brzdu, pak uzavři její kohout na horní desce vzduchového rozvaděče (spodní), uzavři kohout KBS-E a kohout za brzdičem DAKO BSE, potom vypni baterie. Konec vlaku označ viaflexovými deskami. MJ nelze provozovat s cestujícími.",
+     "Bez zařazeného neutrálu: max. 40 km rychlostí max. 60 km/h, pak na 5 minut nastartuj motor (převodovka v neutrálu) a lze vléct dalších 40 km."
+    ]
+   }
+  ],
+  "souvisi": [
+   "gh814002"
+  ]
+ },
+ {
+  "id": "nav814002",
+  "loko": "814",
+  "kategorie": "Přeprava a odtah",
+  "nazev": "Aretace NKR 16 do neutrálu bez nářadí",
+  "popis": "Podmínky: zapnutá baterie, tlak v napájecím potrubí nejméně 6 bar, stopnutý spalovací motor.",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Ve vzduchovém rozvaděči pod sedačkou v oddíle pro cestující UZAVŘI kohout nad EPV OPAČNÉHO směru, než je zařazený. Ventily zleva: Vpřed – Vzad – Blokování.",
+     "Na stanovišti přepínačem směru zvol opačný směr.",
+     "Nouzovou pákou na nápravové převodovce posuň řadicí vidlici do střední polohy.",
+     "V rozvaděči pod sedačkou uzavři hlavní přívodní kohout.",
+     "Na převodovce nouzovou pákou dolaď neutrál – aretační píst zapadne do středního otvoru a pákou už nejde pohnout.",
+     "Kontrola: kardanem jde ručně pootočit, nebo se při krátkém pohybu za záchranným vozidlem kardan netočí.",
+     "S přípravkem: směrový přepínač do středu, uzavři hlavní kohout „Napájení“, odšroubuj zátku na blokovacím válci, našroubuj přípravek, tahem nahoru odblokuj a pákou ručního řazení posuň zhruba do polohy rovnoběžné s nápravou – blokovací píst zapadne do středního otvoru."
+    ]
+   }
+  ],
+  "souvisi": [
+   "gh814020",
+   "gh814021"
+  ]
+ },
+ {
+  "id": "nav814003",
+  "loko": "814",
+  "kategorie": "Uvedení do provozu",
+  "nazev": "Nouzový start při slabé baterii",
+  "popis": "Pod asi 19 V přestává pracovat řídicí systém Intelo Maxi a po stisku startu nesepne relé startu KR 3.",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Je-li v dosahu 230 V, připoj statický dobíječ a po zvednutí napětí nastartuj normálně. Po startu kabel odpoj – baterii dobíjejí alternátory.",
+     "Série I a II (do 814 137 vč. Tria) bez 230 V: pod podlahou odpoj na jednom konci stopovací pružinu a táhlo čerpadla zasuň do stopmagnetu (pracovní poloha).",
+     "V rozvaděči na pravé straně 814 (skříň s dobíječem) stiskni modrou páčku ručního sepnutí levého relé KR 3 a nastartuj.",
+     "Zkontroluj dobíjení na ampérmetru v rozvaděči; nenabudí-li se alternátory, přidej otáčky na regulátoru vstřikovacího čerpadla. Obvykle stačí 10–15 minut.",
+     "Po obnovení napětí stiskni na stanovišti tlačítko Start (řízení zapnuté, směrový přepínač v „D“) – nabudí se cívka stopmagnetu. Ve dvou stačí držet natažený stopmagnet od stisku KR 3 do stisku Startu.",
+     "Nezapomeň zapojit zpět stopovací pružinu – je to jediná ochrana motoru při ztrátě tlaku oleje.",
+     "III. série (od 814 138): relé KR 3 chybí. Zbývá 230 V dobíječ, nebo propojení startovací a provozní baterie startovacími kabely (nejsou ve výbavě).",
+     "Slabá startovací baterie (všechny série): propoj baterie startovacími kabely nebo připoj startovací baterii na nabíječku."
+    ]
+   }
+  ],
+  "souvisi": [
+   "gh814012",
+   "gh814013"
+  ]
+ },
+ {
+  "id": "nav843001",
+  "loko": "843",
+  "kategorie": "Přeprava a odtah",
+  "nazev": "Přeprava nečinného MV 843",
+  "popis": "Postup pro přepravu (odtah) nečinného 843 za pomocným vozidlem. Bez propojeného napájecího potrubí nejdou dveře ani vypružení – max. 80 km/h, nelze s cestujícími.",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Uzavři kohout BSE / HP pod brzdičem BSE (levý).",
+     "S NAPĚTÍM baterie: ovladač přídavné brzdy do O2 (odbrzděno), při zapnutém řízení zruš parkovací brzdu (HJP do BE + tlačítko – 5 km/h).",
+     "BEZ NAPĚTÍ baterie: utrhni plombu a uzavři žlutý kohout VZ na 1. st. pod oknem; uzavři kohout přídavné brzdy (motýlek na panelu č. 1) a odvětrej větev přídavné brzdy stlačením jádra cívky EPV YV71 na panelu 1 (kontrola na manometru).",
+     "Zavři kohoutky parkovací, doplňkové a přídavné brzdy.",
+     "Spoj HP i NP s pomocným vozidlem. Nelze-li propojit NP, otevři kohout HP / NP do svislé polohy (motýlek na vzduchovém panelu č. 2).",
+     "Proveď úplnou zkoušku brzdy. POZOR – bez propojení NP nebo otevření kohoutu HP / NP vůz NEBRZDÍ!",
+     "Bez propojeného NP nejdou dveře ani vzduchové vypružení – max. 80 km/h, nelze provozovat s cestujícími."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nav843002",
+  "loko": "843",
+  "kategorie": "Přeprava a odtah",
+  "nazev": "Přeprava (odtah) řídicího vozu 80-29",
+  "popis": "Řídicí vůz (ex 943) za pomocným vozidlem – jako klasický vagon. Bez propojeného NP nejdou dveře ani vypružení – max. 80 km/h, nelze s cestujícími ani rozsvítit návěst „Konec vlaku“.",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Uzavři kohout BSE / HP pod brzdičem BSE (levý) v pultu na stanovišti.",
+     "S NAPĚTÍM baterie: odbrzdi přídavnou brzdu (ovladač do O2).",
+     "BEZ NAPĚTÍ baterie: v levé spodní části bočního pultu uzavři kohout přídavné brzdy (pravý motýlek), odvětrej větev přídavné brzdy stlačením jádra cívky pravého EPV YV71 (kontrola na manometru), utrhni plombu a uzavři žlutý kohout VZ v bočním pultu pod oknem."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nav843003",
+  "loko": "843",
+  "kategorie": "Uvedení do provozu",
+  "nazev": "Start při studených dieselech",
+  "popis": "Postup startu při nízké teplotě chladicí vody.",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Zapni naftové topení do polohy „Temperování motoru“ (nejmenší zatížení baterie).",
+     "Ohřeje se jen 1. motor – počkej na 10–15 °C a nastartuj ho.",
+     "Počkej, až se nafouká vzduch a otevřou se ventily k 2. motoru; až má 2. motor 10–15 °C, nastartuj ho."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nav843004",
+  "loko": "843",
+  "kategorie": "Uvedení do provozu",
+  "nazev": "Start dieselu z cizího zdroje",
+  "popis": "Start při vybité baterii pomocí vnějšího zdroje napětí.",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Vnější napětí přiváděj i po startu, dokud nenaroste nabíjecí proud (regulátor buzení reaguje se zpožděním).",
+     "Kolísání napětí (měřidla, osvětlení) je způsobeno připínáním motorů ventilátorů TM – není to porucha.",
+     "Pro dobíjení v depu lze použít vestavěný dobíječ (zásuvka 230 V u pojistkové skříně)."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nav843005",
+  "loko": "843",
+  "kategorie": "Uvedení do provozu",
+  "nazev": "Nouzové startování motoru",
+  "popis": "Start při slabé baterii.",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Baterie by neměly klesnout pod 20 V.",
+     "Zajisti stopák (klín stopmagnetu), nastartuj motor, případně přes stykač.",
+     "Pak nastartuj druhý motor a zkontroluj dobíjení.",
+     "Klín stopmagnetu nezapomeň vytáhnout."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nav843006",
+  "loko": "843",
+  "kategorie": "Ostatní",
+  "nazev": "Doplnění chladicí kapaliny",
+  "popis": "Pod vyrovnávací nádrží (strop velkého nástupního prostoru) jsou 4 kohouty: dva větší k okruhům SM A a SM B (za provozu otevřené), dva menší – odvzdušnění a přepad (za provozu zavřené).",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Tlakově: hrdlo + otevři kohout za hrdlem + společný kohout (je jen jeden, na levé straně) + kohout pod vyrovnávací nádrží + odvzdušnění a přepad. Odvzdušnění a přepad potom zavři.",
+     "Ručním čerpadlem (menší množství): otevři kohout u čerpadla + společný kohout. Odvzdušnění a přepad otvírat nemusíš.",
+     "Při úniku: vypni SA 50 v HR na 1. st. (rychlé rozdělení okruhů), zjisti netěsný okruh a zavři k němu kohout pod vyrovnávací nádrží."
+    ]
+   }
+  ],
+  "souvisi": [
+   "L0AdVAu2dxhSOr0DKPeQ"
+  ]
+ },
+ {
+  "id": "nav843007",
+  "loko": "843",
+  "kategorie": "Nouzové manipulace",
+  "nazev": "Nouzový provoz 843 (SV8)",
+  "popis": "Postup pro jízdu v nouzovém režimu (porucha počítačů CRV/DPV).",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Při stojícím vozidle přepni SV8 v TR za sklem z „R“ do „P“ (porucha).",
+     "Přepínač DPV v HR na 1. st. (horní dvířka) přepni do polohy „P“.",
+     "Zabrzdi přídavnou brzdu naplno v aretované poloze (B2) – po odbrzdění se zruší parkovací brzda (HJP BE + tlačítko v režimu „P“ nefunguje).",
+     "Podle teploty vody vypni naftové topení z „AUTOM 1/2“ a zapni „TOPENÍ – NOUZOVÁ REGULACE“; když teplota dál roste, zapni „NOUZOVÉ CHLAZENÍ“ a hlídej chlazení spalovacích motorů.",
+     "V režimu „P“ nefunguje: EDB, ARR, přepínač „Závěr brzdy“, parkovací brzda, ukazatel poměrného tahu. Vůz nelze dálkově řídit, není hlídána ventilace TM a nešuntuje.",
+     "Nad 80 km/h sniž výkon, výkonem raději nejezdi nad cca 85 km/h (nebezpečné napětí na alternátoru).",
+     "Při postrku ručně zavři v brzdovém rozvaděči 2 kohouty k panelu DAKO BSE (nefunguje „Závěr brzdy“)."
+    ]
+   }
+  ]
+ }
+]
