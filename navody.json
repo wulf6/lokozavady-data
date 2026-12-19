@@ -2926,17 +2926,19 @@
   "loko": "843",
   "kategorie": "Nouzové manipulace",
   "nazev": "Nouzové ovládání brzdiče DAKO BSE (843)",
-  "popis": "Při poruše elektrické části brzdiče (nesprávná funkce některého EPV) – nelze naplnit HP nebo při brzdění neklesá tlak v HP. Nejdřív zkontroluj jistič „BRZDIČE“ na hlavním rozvaděči.",
+  "popis": "Při elektrické poruše brzdiče DAKO BSE nebo jeho ovladače, nebo při netěsnosti jeho řídicího prostoru (HP samovolně klesá v poloze Jízdní). Nejdřív zkontroluj jistič „BRZDIČE“ na hlavním rozvaděči. Nejde-li nouzové ovládání zavést: max. 15 km/h do nejbližší stanice, kde se HV vymění.",
   "casti": [
    {
     "nazev": "Zavedení",
     "kroky": [
-     "Zajisti motorový vůz proti ujetí (ruční brzda, klíny).",
-     "Na předním stanovišti zabrzdi ovladač přídavné brzdy na plné provozní zabrzdění.",
-     "Zajisti, aby s ovladačem přídavné brzdy na zadním stanovišti nešlo manipulovat. Brzdič DAKO BP na neobsazeném stanovišti musí být v odbrzdění a nikdo tam nesmí být.",
-     "Ve vzduchovém rozvaděči na tělese brzdiče DAKO BSE odstraň plombu přestavovače E/N (zápis do knihy předávky) a přestav ho do polohy „N“.",
-     "! Kohouty pod brzdičem BSE musí zůstat otevřené!",
+     "! Podmínka: brzdič přídavné brzdy musí být nastavený na 3,8 bar nebo víc – při nižší hodnotě je nouzové ovládání zakázané.",
+     "Zajisti vůz proti ujetí (zajišťovací brzda, klíny).",
+     "Na předním stanovišti zabrzdi přídavnou brzdu na plné provozní zabrzdění.",
      "Vypni elektrické ovládání brzdiče (jistič nebo vypínač).",
+     "Na tělese brzdiče DAKO BSE odstraň plombu přestavovače E/N a přestav ho do polohy „N“. Zapiš to do knihy předávky.",
+     "! Kohouty pod brzdičem BSE musí zůstat otevřené!",
+     "Na stanovišti, odkud brzdíš: rukojeť ovladače průběžné brzdy do polohy Jízdní – nesmí zůstat v závěru „Z“.",
+     "Neobsazené stanoviště: rukojeť ovladače průběžné brzdy smí zůstat v Závěru, brzdič přímočinné brzdy DAKO BP musí být trvale v úplném odbrzdění a nikdo tam nesmí být.",
      "Regulátor tlaku nastav na 5,0–5,3 bar v HP."
     ]
    },
@@ -2944,23 +2946,25 @@
     "nazev": "Ověření ovladatelnosti",
     "kroky": [
      "Odbrzdi přídavnou brzdu a vyprázdni brzdové válce – při 0 bar ve válcích musí být v HP provozní tlak 5 bar.",
-     "Částečně zabrzdi přídavnou brzdu – tlak v HP musí současně plynule klesat.",
-     "Odbrzdi přídavnou brzdu – tlak v HP se musí plynule doplnit na 5 bar.",
-     "! Kolísá-li při zkoušce samovolně tlak nastaveného brzdicího stupně, je vozidlo neschopné.",
-     "Odstraň zajišťovací prostředky nebo povol ruční brzdu."
+     "Stupňovitě brzdi přídavnou brzdou – každý stupeň musí dál snížit tlak v HP.",
+     "Stupňovitě odbrzďuj – každý stupeň musí dál zvýšit tlak v HP až na 5 bar.",
+     "! Kolísá-li samovolně nastavený brzdicí stupeň nebo je jiná závada v ovladatelnosti, je vozidlo neschopné – požaduj výměnu.",
+     "Po úspěšném ověření zabrzdi vlak průběžnou brzdou, odbrzdi zajišťovací brzdy a odstraň klíny."
     ]
    },
    {
     "nazev": "Jízda",
     "kroky": [
-     "Nová stanovená rychlost: max. 100 km/h, v rozsahu 60–110 km/h vždy o 10 km/h méně než stanovená rychlost vlaku v TJŘ.",
-     "Po rozjezdu na vhodném místě proveď OÚPB. Takto lze dojet do cílové stanice vlaku.",
-     "Vlakvedoucí (bez vlakové čety strojvedoucí) zapíše čas a místo do vlakopisu. Oznam to výpravčímu – dispečer rozhodne o dalším použití vozidla.",
+     "Rychlost: vždy alespoň o 10 km/h nižší než nejvyšší dovolená rychlost v daném úseku tratě, nejvýše 100 km/h.",
+     "Jeď jen do nejbližší vhodné stanice, kde se HV vymění.",
+     "Přechod na nouzové ovládání oznam výpravčímu a dispečerovi ČD. Nejde-li se spojit, zastav v nejbližší stanici i projíždějící vlak. Vlakvedoucí (bez vlakové čety strojvedoucí) zapíše čas a místo do vlakopisu.",
+     "Po rozjezdu proveď ověření účinku průběžné brzdy (OÚPB).",
      "Vůz brzdí přídavnou brzdou a tím zároveň snižuje nebo zvyšuje tlak v HP, na což reagují rozvaděče ostatních vozů. 4,0 bar ve válcích odpovídá HP pod 3,5 bar (plně zabrzděno), stupňů je jen 3–4.",
-     "! Nejde ARR, nízkotlaké přebití, vysokotlaký švih ani závěr.",
+     "! Po zastavení na trati nebo ve stanici průběžnou brzdu úplně neodbrzďuj, dokud se nemáš rozjet.",
+     "! Nejde ARR, závěr (ani zkouška těsnosti z kabiny), nízkotlaké přebití ani plnicí švih.",
      "! Hnací vozidlo nejde zabrzdit samostatně – při odbrzdění průběžné brzdy se vždy úplně odbrzdí i HV.",
-     "Poloha „R“ na HJP funguje (EPV rychlobrzdy má vlastní jistič). Po vypnutí klíčku řízení se HP nevypouští.",
-     "Ovládání průběžné brzdy je méně citlivé než při normální funkci brzdiče."
+     "Rychločinné brzdění: hlavní jízdní páku do polohy „R“ – funguje (EPV rychlobrzdy má vlastní jistič). Po vypnutí klíčku řízení se HP nevypouští.",
+     "Ovládání průběžné brzdy je méně citlivé, účinek stupňů se projevuje pozvolna."
     ]
    }
   ],
@@ -2968,12 +2972,12 @@
    {
     "cesta": "843/nav843008-1.jpg",
     "cast": 0,
-    "krok": 3
+    "krok": 4
    },
    {
     "cesta": "843/nav843008-2.jpg",
     "cast": 2,
-    "krok": 3
+    "krok": 4
    }
   ]
  },
