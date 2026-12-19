@@ -3418,5 +3418,203 @@
   "popis": "Automatická spřáhla typu 10 mají ruční rozpojovací páku na boku.",
   "postup": "1. Před rozpojením uvolni tažné síly mezi spřáhly (odbrzdit/zabrzdit v klidu, natlačit).\n2. Vizuálně zkontroluj, že se rozpojila elektrická spřáhla. Není-li dost vzduchu, musí se nejdřív ručně rozpojit elektrické spřáhlo – POZOR, je pod napětím, ověř beznapěťový stav.\n3. Zatáhni za páku ručního rozpojení až na doraz – ozve se cvaknutí. Indikátor ukáže rozpojeno a páka západky musí vyčnívat.\n4. Odsuň jednotky. Páka se vrátí sama, doporučeno nasadit kryty spřáhel.\n5. Chybná manipulace (jednotky po spojení nejedou): úplný restart vypnutím a zapnutím baterie tlačítky S502 a S503.",
   "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh650001",
+  "kod": "PŘEPRAVA, ODTAH, BRZDĚNÝ ODTAH, N11",
+  "loko": "650",
+  "nazev": "Přeprava neschopné jednotky",
+  "popis": "Platí pro 650 RegioPanter. Pořadí úkonů je závazné. Podrobný postup je i v sekci Návody.",
+  "postup": "1. PORUCHA ŘÍZENÍ nebo tažení jiným HV než 640/650 – režim „brzděný odtah“: vypni baterie.\n2. Uzavři oba kohouty VZ (do SH SAP zapiš požadavek na zaplombování v otevřené poloze).\n3. Otevři čtyřhranem kohout N11 (propojení N/B) vně vozu HV1 a uzavři kohoutek pohonu svorkovnice na automatickém spřáhle.\n4. Spoj s vozidlem, které tě potáhne – musí mít sušičku vzduchu. Bez sušičky jen výjimečně (uvolnění tratě) a bez propojení napájecího potrubí.\n5. Na pomocném vozidle naplň HP. Ve voze HV1 v rozvaděči H2 přelož spínač BRZDĚNÝ ODTAH do „odbrzděno“ (nearetovaná poloha).\n6. Proveď ÚZB, zkontroluj úplné odbrzdění a označ konce vlaku.\n7. Táhne-li Panter: na schopné jednotce, na voze s připojenou neschopnou, MENU – PŘEKLENUTÍ BEZPEČNOSTNÍ SMYČKY – PRO ODTAH DRUHÉ NEČINNÉ JEDNOTKY.\n8. Před rozpojením odvětrej HP a přelož BRZDĚNÝ ODTAH do „zabrzděno“ (krátce se rozsvítí žlutá „aktivace střadačové brzdy“). Teprve pak je jednotka zajištěná!\n9. JINÁ PORUCHA, tažení jednotkou 640/650: na neschopné zablokuj sběrač a sniž spotřebu baterie, spoj standardně a na všech vozech obou jednotek propoj baterie spínačem Q199.\n10. Proveď ÚZB a testy – všechno funguje a řídit lze i z neschopné jednotky.\n11. Po tažení přepínačem S121 vypni linkové stykače a rozpoj všechny Q199 do původní polohy (nejde-li to, zapiš požadavek do SH SAP). Pak rozpoj standardně – bez zapnutí řízení se tažená jednotka po cca 15 min vypne a zastřádá.",
+  "zavaznost": "info"
+ },
+ {
+  "id": "gh650002",
+  "kod": "U76, U77, U79, STŘÍDAČ",
+  "loko": "650",
+  "nazev": "Porucha střídačů pomocných pohonů",
+  "popis": "Porucha neblokuje trakci. Pořadí úkonů je závazné.",
+  "postup": "1. Kvituj poruchu tlačítkem KVITACE na základní obrazovce. Pomohlo – pokračuj.\n2. U76 nepomohlo: najdi vůz a zdroj (nejčastěji ventilátory TM) – MENU – POMOCNÉ POHONY – VÝBĚR VOZU. Obvykle hlásí překročený max. proud, zkrat HW/SW nebo zemní spojení.\n3. Na tom voze vypni chlazení TM (MENU – NOUZOVÉ MANIPULACE – POHON – VÝBĚR VOZU – CHLAZENÍ – VYPNUTO) a zablokuj podvozek (… – PODVOZEK – BLOKOVÁN).\n4. Znovu KVITACE. Nepomůže – při nejbližší příležitosti střídač zálohuj (MENU – POMOCNÉ POHONY – BLOKOVÁNÍ STŘÍDAČŮ – U76 – BLOKOVÁN A ZÁLOHOVÁN).\n5. U77 nebo U79 nepomohlo: při nejbližší příležitosti zálohuj stejně (U77 / U79 – BLOKOVÁN A ZÁLOHOVÁN).\n6. Hlásí-li i záložní střídač zkrat nebo zemní spojení, jen zablokuj, nezálohuj!\n7. Zapiš do SH SAP a ohlas strojmistrovi. Pokračuj v provozu.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh650003",
+  "kod": "LS, NS, U4, 4MKL-1, F140",
+  "loko": "650",
+  "nazev": "Porucha sepnutí / rozepnutí LS nebo NS v U4 (4MKL-1)",
+  "popis": "Projeví se rozepnutou bezpečnostní smyčkou pulzního usměrňovače.",
+  "postup": "1. Kvituj: S121 do aretované polohy „stáhnout sběrač“ a zkus sběrač zvednout. Nepomohlo – zkus to ještě jednou.\n2. Nepomohlo: bateriový restart.\n3. Nepomohlo: na HV1 procvakni jistič F140 (napájení kontejneru U4).\n4. Stále nic: na střídavém systému (25 kV) je jednotka neschopná, na stejnosměrném (3 kV) jezdí normálně.\n5. 650.2: nenabíjí-li se filtry a linkové stykače jsou sepnuté (žlutá ikona), je to nejspíš U4 – stáhni sběrač a na HV14 vypni a zapni F140, nebo bateriový reset.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh650004",
+  "kod": "LS, NS, U5, 5MKL-1",
+  "loko": "650",
+  "nazev": "Porucha sepnutí / rozepnutí LS nebo NS v U5 (5MKL-1)",
+  "popis": "Rozepnutá bezpečnostní smyčka. Snímek poruch: MENU – TRAKČNÍ POHONY – PORUCHY – VÝBĚR VOZU – 5MKL-1.",
+  "postup": "1. Kvituj: S121 do „stáhnout sběrač“ a zvedni. Nepomohlo – ještě jednou.\n2. Zablokuj linkový stykač vadného kontejneru: MENU – NOUZOVÉ MANIPULACE – POHON – LINKOVÝ STYKAČ U5 – BLOKOVÁN.\n3. Nepomohlo: překleň bezpečnostní smyčku kontejneru (MENU – NOUZOVÉ MANIPULACE – PŘEKLENUTÍ BEZPEČNOSTNÍ SMYČKY – VÝBĚR VOZU – TRAKČNÍ MĚNIČ U5 – ZAP).\n4. Občas zkontroluj poruchu – zmizí-li, zruš manipulaci a dej S121 do „START“.\n5. Neodezní: na vhodném místě bateriový restart. Nepomůže – nech zablokováno, zapiš do SH SAP a nahlas. Jednotka jezdí dál, výkon si omezí sama.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh650005",
+  "kod": "4Q, U4, U11, U12, USMĚRŇOVAČ",
+  "loko": "650",
+  "nazev": "Rozepnutá bezpečnostní smyčka pulzního usměrňovače",
+  "popis": "Při 70 °C chladicí kapaliny se usměrňovač sám blokuje a omezí se výkon. Snímek poruch: … – VÝBĚR VOZU – 4Q.",
+  "postup": "1. Kvituj: S121 do „stáhnout sběrač“ a zvedni.\n2. Týká-li se porucha jen jednoho můstku, zablokuj ho (MENU – NOUZOVÉ MANIPULACE – POHON – VÝBĚR VOZU – MŮSTEK U11 / U12 – BLOKOVÁN). Musí být stažený sběrač a vybité filtry!\n3. Pomohlo: na 25 kV se výkon omezí sám, na 3 kV omezen není.\n4. Nepomohlo: bateriový restart. Nepomůže – na 25 kV je jednotka neschopná, na 3 kV jezdí normálně.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh650006",
+  "kod": "U5, U21, U22, BEZPEČNOSTNÍ SMYČKA",
+  "loko": "650",
+  "nazev": "Rozepnutá bezpečnostní smyčka kontejneru trakčních střídačů",
+  "popis": "V každém trakčním kontejneru jsou dva střídače, pro každý motor jeden (U21, U22).",
+  "postup": "1. Ve snímku poruch zjisti poruchu (MENU – TRAKČNÍ POHONY – PORUCHY – VÝBĚR VOZU).\n2. Kvituj: S121 do „vypnuto“ a znovu zvedni sběrač.\n3. Nepomohlo a porucha je u U21/U22: zablokuj ho (MENU – NOUZOVÉ MANIPULACE – POHON – VÝBĚR VOZU – STŘÍDAČ NÁPRAVA 1 / 2, případně celý podvozek). Pozor na správný vůz!\n4. Nepomohlo: zablokuj celý kontejner (… – LINKOVÉ STYKAČE U5) a na vhodném místě bateriový restart.\n5. Nepomůže – nech zablokováno, zapiš do SH SAP a nahlas. Jednotka jezdí dál, výkon si omezí sama.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh650007",
+  "kod": "DVEŘE, 7EV1, S4, SERVICE",
+  "loko": "650",
+  "nazev": "Porucha dveří 7Ev1 (650 001–004)",
+  "popis": "Diagnostika: MENU – symbol dveří – DIAGNOSTIKA VNĚJŠÍCH DVEŘÍ – VÝBĚR VOZU.",
+  "postup": "1. Zkus KVITACE na obrazovce.\n2. Nepomohlo: restart dveří spínačem S4 pod krytem dveří. Předtím si zapamatuj kód na řídicí jednotce (blikající = schůdek, svítící = dveře) a při opakování ho zapiš do SH SAP.\n3. Nezajel výsuvný schod: odemkni ho levým čtyřhranem od pohonu (drž proti pružině), rozhýbej rukou a vyčisti. Pak znovu restart S4.\n4. Závadu vymažeš i tlačítkem SERVICE na řídicí jednotce dveří (DCU) nebo schůdků (SCU) – drž min. 10 s.\n5. Nepomohlo: uzamkni klapku vnitřní nouze dveří; je-li závada na schůdku, uzamkni čtyřhranem OBA zámky schůdků (nejdřív zatlačit, pak otočit), vymaž závadu tlačítkem SERVICE.\n6. Polep dveře „DVEŘE NEPOUŽITELNÉ“, zapiš do SH SAP a nahlas strojmistrovi.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh650008",
+  "kod": "DVEŘE, 7EV2, 7EV3, S4",
+  "loko": "650",
+  "nazev": "Porucha dveří 7Ev2 a 7Ev3 (od 650 005)",
+  "popis": "Diagnostika: MENU – symbol dveří – DIAGNOSTIKA VNĚJŠÍCH DVEŘÍ – VÝBĚR VOZU.",
+  "postup": "1. Zkus KVITACE na obrazovce.\n2. Nepomohlo: restart dveří spínačem S4 pod krytem (předtím si zapamatuj kód – blikající = schůdek, svítící = dveře).\n3. Nezajel výsuvný schod: odemkni ho levým čtyřhranem (drž proti pružině), rozhýbej a vyčisti, pak znovu restart S4.\n4. Nepomohlo: odstav dveře uzamčením klapky vnější nebo vnitřní nouze (ideálně obou) a znovu restart S4.\n5. Polep „DVEŘE NEPOUŽITELNÉ“, zapiš do SH SAP a nahlas strojmistrovi.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh650009",
+  "kod": "DVEŘE 650.2, SERVIS, ČTYŘHRAN",
+  "loko": "650",
+  "nazev": "Porucha dveří 650.2 – reset řídicí jednotky",
+  "popis": "Na 650.2 se reset řídicí jednotky dveří spustí jen u zamčených dveří.",
+  "postup": "1. Dveře zavři (někdy i se zasunutými schůdky) a uzamkni čtyřhranem na křídle.\n2. Pak drž tlačítko SERVIS cca 10 s – spustí se reset. Bez uzamčení se nespustí!\n3. Zamykání 650.2: klíčem FAB lze zamknout až po uzamčení čtyřhranem. Při vstupu nejdřív odemkni FAB, pak čtyřhran, potom otevři klapkou vnější nouze. Pozor na lanko nouzového otevření u zamčených dveří.\n4. Klíč je i ke dveřím na stanoviště – panikový zámek, BEZ KLÍČE NEOPOUŠTĚJ STANOVIŠTĚ!",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh650010",
+  "kod": "VZDUCHOVÉ VYPRUŽENÍ, B70",
+  "loko": "650",
+  "nazev": "Porucha vzduchového vypružení",
+  "popis": "Často po delším odstavení v depu, hlavně v protisměrných obloucích a na výhybkách. Panel B70 je v technickém prostoru pod sedačkou u rozvaděče H3.",
+  "postup": "1. Poslechem zkontroluj únik z měchů.\n2. Neuniká: popojeď několik metrů – tlaky se srovnají.\n3. Nepomohlo nebo uniká: uzavři prostřední kohout na B70 (B70.03), vyčkej odvětrání měchů a znovu otevři.\n4. Nepomohlo: nech kohout uzavřený – max. 120 km/h a značné nepohodlí. Z depa nepřebírej, jinak jen na dojetí do opravy.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh650011",
+  "kod": "NABÍJENÍ, NAB.A, NAB.B, Q199",
+  "loko": "650",
+  "nazev": "Porucha nabíjení",
+  "popis": "650: každý vůz má dva nabíječe (Nab.A, Nab.B), porucha se hlásí až když nejede ani jeden. 650.2 má jeden dobíječ na voze.",
+  "postup": "1. Zjisti stav nabíječů: MENU – DIAGNOSTICKÉ MENU – DIAGNOSTIKA NABÍJEČE – VÝBĚR VOZU.\n2. Nejede žádný: propoj sítě 24 V propojovačem Q199 na voze s poruchou a na sousedním voze, ze kterého budeš napájet. Ověř, že tam běží oba nabíječe.\n3. Neběží-li tam oba, propoj Q199 i na dalším voze, aby počet běžících nabíječů zhruba odpovídal počtu propojených vozů.\n4. Málo funkčních nabíječů: požádej o výměnu jednotky, omez spotřebu 24 V, zapni NOUZOVÉ OSVĚTLENÍ (za dne a mimo tunel osvětlení vypni úplně).\n5. Propojení Q199 vždy zapiš do SH SAP a do knihy předávky, závadu nahlas strojmistrovi.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh650012",
+  "kod": "MIREL, VZ, ERR",
+  "loko": "650",
+  "nazev": "Porucha VZ Mirel",
+  "popis": "Odpadne ventil VZ a na opakovači bliká ERR.",
+  "postup": "1. Stiskni ENTER na opakovači – zobrazí se kód (E01–E62), zapiš ho do SH SAP.\n2. Restartuj VZ jističem VZ v rozvaděči na stanovišti.\n3. Proveď D1-test a zapni VZ do režimu PRE. Na 650.2 po zapnutí nastav max. rychlost (výchozí je jen 100 km/h).\n4. Nepomohlo: uzavři kohouty VZ (650.2: izolace Mirel), ohlas poruchu dispečerovi a strojmistrům a jeď podle předpisů pro jízdu bez VZ.\n5. Izolace obou VZ nebo kohout VZ v „0“ omezí rychlost na 100 km/h. Zrušení jen kódem provozovatele podle předpisů.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh650013",
+  "kod": "POŽÁR, POŽÁRNÍ ÚSTŘEDNA, H3",
+  "loko": "650",
+  "nazev": "Zásah požární signalizace",
+  "popis": "Svítí kontrolka požár, zní výstraha a na pravém displeji se otevře snímek se zasaženou sekcí. Nejčastěji kouření na WC.",
+  "postup": "1. Najdi sekci (pozor na správný vůz) a pošli tam vlakvedoucího.\n2. Po odstranění kouře a vyvětrání stiskni RESET POŽÁRNÍ ÚSTŘEDNY. Hlásí znovu – fouknutím vyžeň zbytek kouře z čidla a znovu RESET.\n3. Skutečně nehoří a nepomáhá: bateriový restart jednotky.\n4. Stále hlásí: v rozvaděči H3 vypni přepínačem požární systém v daném voze, ohlas strojmistrovi a požádej o výměnu jednotky.\n5. Po každém zásahu se vypne klimatizace – ověř, že se znovu rozběhla, jinak ji zapni ručně.",
+  "zavaznost": "nejedeš"
+ },
+ {
+  "id": "gh650014",
+  "kod": "EP BRZDA, B04",
+  "loko": "650",
+  "nazev": "Jízda s omezenou funkčností ep-brzdy",
+  "popis": "Po uzavření brzdy podvozku je jízda výkonem blokovaná. Víc než 50 % nefunkčních podvozků = neschopná.",
+  "postup": "1. Vně vozu uzavři brzdu podvozku kohoutem B04/1 nebo B04/2 (B04 uzavírá přívod k brzdovým jednotkám).\n2. MENU – NOUZOVÉ MANIPULACE – JÍZDA S OMEZENOU FUNKČNOSTÍ EPB → povolena.\n3. 1 podvozek = max. 100 km/h, více (do 50 %) = max. 40 km/h. Jen podle předpisů provozovatele.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh650015",
+  "kod": "STŘADAČOVÁ BRZDA",
+  "loko": "650",
+  "nazev": "Porucha střadačové brzdy",
+  "popis": "Střadačová brzda se neodbrzdila nebo hlásí poruchu.",
+  "postup": "1. Zkus znovu zastřádat a odstřádat. 650.2: po změně stanoviště a nerozjetí stiskni na mezistěně rozvaděče H2 zelené tlačítko odstřádání.\n2. Nepomohlo: na panelu B70 uzavři kohout střadače (nejblíže uličce) a nouzově odbrzdi táhly na běžném podvozku – musí cvaknout.\n3. MENU – NOUZOVÉ MANIPULACE – JÍZDA BEZ KONTROLY STŘADAČOVÉ BRZDY. Před jízdou ověř, že jednotka není zabrzděná.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh650016",
+  "kod": "MG BRZDA",
+  "loko": "650",
+  "nazev": "Porucha magnetické kolejnicové brzdy",
+  "popis": "Porucha nebo odstavení MG brzdy blokuje jízdu.",
+  "postup": "1. Na panelu B70 uzavři kohout MG brzdy (nejblíže oknu) a ověř, že trámce odlehly.\n2. MENU – NOUZOVÉ MANIPULACE – JÍZDA BEZ KONTROLY KOLEJNICOVÉ BRZDY. Před jízdou ověř, že MG brzda není aktivní.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh650017",
+  "kod": "SBĚRAČ, P144",
+  "loko": "650",
+  "nazev": "Sběrač se nezvedne / blokování sběrače",
+  "popis": "Obrazovka P144 „Blokování sběračů“ (MENU – NOUZOVÉ MANIPULACE).",
+  "postup": "1. Blokování sběračů: stáhne a zablokuje sběrač zvolené jednotky.\n2. Nejde zvednout běžně: tlačítko „Zvýšení přítlaku“ přepne zvedání na pneumatiku druhého systému (3 kV ↔ 25 kV) – tlačítko zoranžoví.\n3. S přítlakem pro jiný systém jezdi jen krátce, na nezbytnou dobu.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh650018",
+  "kod": "POMOCNÉ POHONY, ZÁLOHOVÁNÍ, P142, P147",
+  "loko": "650",
+  "nazev": "Zálohování pomocných pohonů, dálkové ovládání stykačů a jističů",
+  "popis": "Při poruše pomocného střídače se automaticky zálohuje a strojvedoucí dostane alarm.",
+  "postup": "1. Stykače: P014 → „Stykače“ (P142). Blokování / zálohování střídačů: P147.\n2. Jističe: P014 → „Dálkové ovládání jističů“ (P141).\n3. 650.2: ruční sepnutí stykačů při zálohování jen na pokyn servisu! Jinak raději blokuj nebo zálohuj.",
+  "zavaznost": "info"
+ },
+ {
+  "id": "gh650019",
+  "kod": "KLIMATIZACE",
+  "loko": "650",
+  "nazev": "Porucha klimatizace",
+  "popis": "Zastaví se klimatizační agregát vozu nebo napájení 3×400 V.",
+  "postup": "1. Obsluha vlaku otevře nouzové větrací klapky oken v oddílech.\n2. Po zásahu požární signalizace zkontroluj, že se klimatizace znovu rozběhla.\n3. 650.2: při aktivním odstavení se zavede i parking klimatizace – zaváděj jen z HV14 a v zimě vždy odblokuj a otevři dveře WC (není tam topení).",
+  "zavaznost": "info"
+ },
+ {
+  "id": "gh650020",
+  "kod": "TACHOGRAF",
+  "loko": "650",
+  "nazev": "Porucha tachografu (650.2)",
+  "popis": "Bez záznamu tachografu (např. při ETCS v izolaci) se aktivuje zámek trakce.",
+  "postup": "1. Porucha tachografu se uvolní přepínačem na rozvaděči elektroniky.\n2. Informuj servis. Jízda bez funkčního tachografu jen podle předpisů provozovatele.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh650021",
+  "kod": "ZÁCHRANNÁ BRZDA, B75, B77",
+  "loko": "650",
+  "nazev": "Záchranná brzda (650.2)",
+  "popis": "Na 650.2 záchranná brzda vypouští i HP.",
+  "postup": "1. Uzavření HP od záchranné brzdy: kohout B75 na vzduchovém panelu B77 v každém voze (oddíl u zadních dveří, vlevo dole).\n2. Emergency stop strojvedoucího S255 vedle pultu vypustí HP a vypne HV a stáhne sběrač, aretovaná poloha.",
+  "zavaznost": "jedeš"
+ },
+ {
+  "id": "gh650022",
+  "kod": "NEUTRÁLNÍ ÚSEK, 25 KV, VYPNĚTE PROUD",
+  "loko": "650",
+  "nazev": "Spojené jednotky v úseku „Vypněte proud“ (25 kV)",
+  "popis": "Opatření ČD GŘ O18 (0966/23) pro 530, 550, 640, 640.1, 640.2, 650, 650.2, 660, 661.",
+  "postup": "1. Při jízdě spojených jednotek elektrickým dělením 25 kV (návěsti „Vypněte proud“ – „Zapněte proud“) jednej jako v úseku „Stáhněte sběrač“ – „Zdvihněte sběrač“.\n2. Důvod: zdvižené sběrače spojených jednotek propojí neutrální pole a poškodí lyžiny i trolej.",
+  "zavaznost": "info"
  }
 ]

@@ -595,5 +595,286 @@
     ]
    }
   ]
+ },
+ {
+  "id": "nav650001",
+  "loko": "650",
+  "kategorie": "Přeprava a odtah",
+  "nazev": "Přeprava neschopné jednotky 650",
+  "popis": "Pořadí úkonů je závazné. Zvol část podle poruchy.",
+  "casti": [
+   {
+    "nazev": "Porucha řízení / jiné HV",
+    "kroky": [
+     "Vypni baterie.",
+     "Uzavři oba kohouty VZ (do SH SAP požadavek na zaplombování v otevřené poloze).",
+     "Otevři čtyřhranem kohout N11 (propojení N/B) vně vozu HV1.",
+     "Uzavři kohoutek pohonu svorkovnice na automatickém spřáhle.",
+     "Spoj s tažným vozidlem – musí mít sušičku vzduchu.",
+     "! Vozidlo bez sušičky jen výjimečně (uvolnění tratě) a NEPROPOJUJ napájecí potrubí.",
+     "Na pomocném vozidle naplň hlavní potrubí.",
+     "Ve voze HV1 v rozvaděči H2 přelož spínač BRZDĚNÝ ODTAH do „odbrzděno“ (nearetovaná poloha).",
+     "Proveď ÚZB a zkontroluj úplné odbrzdění. Označ konce vlaku.",
+     "Táhne-li Panter: na schopné jednotce, na voze s připojenou neschopnou, MENU – PŘEKLENUTÍ BEZPEČNOSTNÍ SMYČKY – PRO ODTAH DRUHÉ NEČINNÉ JEDNOTKY.",
+     "Před rozpojením odvětrej HP a přelož BRZDĚNÝ ODTAH do „zabrzděno“ – krátce se rozsvítí žlutá „aktivace střadačové brzdy“.",
+     "! Teprve teď je odtahovaná jednotka zajištěná proti pohybu!"
+    ]
+   },
+   {
+    "nazev": "Tažení jednotkou 640/650",
+    "kroky": [
+     "Na neschopné jednotce zablokuj sběrač a sniž spotřebu baterie na minimum.",
+     "Spoj jednotky standardně.",
+     "Na všech vozech obou jednotek propoj baterie spínačem Q199.",
+     "Proveď ÚZB a testy – všechny systémy fungují, řídit lze i z neschopné jednotky.",
+     "Po tažení přepínačem S121 vypni linkové stykače (vypnou i nabíječe pomocné jednotky) a rozpoj všechny Q199 do původní polohy. Nejde-li to, zapiš požadavek do SH SAP.",
+     "Rozpoj standardně. Bez zapnutí řízení se tažená jednotka po cca 15 min vypne a zastřádá."
+    ]
+   }
+  ],
+  "souvisi": [
+   "gh650001"
+  ]
+ },
+ {
+  "id": "nav650002",
+  "loko": "650",
+  "kategorie": "Přeprava a odtah",
+  "nazev": "Brzděný odtah Panter – praxe",
+  "popis": "Odtah neschopné jednotky jinou jednotkou nebo vozidlem s adaptérem, jen mechanické a vzduchové spojení bez elektrických svorkovnic. Zkušenosti z provozu.",
+  "casti": [
+   {
+    "nazev": "Spojení",
+    "kroky": [
+     "Sundej kryt spřáhla, kohout ovládacího vzduchu k el. svorkovnici nech ZAVŘENÝ.",
+     "Opatrně najeď na zajištěnou jednotku a spoj.",
+     "Otevři kohouty HP (a případně NP). Bez propojeného NP otevři na HV1 ventil N11 (asi ve středu skříně vlevo), aby se naplnily zásobní vzduchojemy a jednotka brzdila.",
+     "Po spojení sepne koncový spínač spřáhla: rozepne se smyčka EP brzdy (zabrzdí na 3 bar), zelená linka dveří, linka požárních čidel a zhasnou čelní světla v místě spojení – i na tažné jednotce Panter!",
+     "! Na některých jednotkách (podle SW) se smyčka EP brzdy rozepnout nemusí."
+    ]
+   },
+   {
+    "nazev": "Odtahovaná jednotka",
+    "kroky": [
+     "Vypnutá jednotka je zastřádaná a díky koncovému spínači i zabrzděná EP brzdou na 3 bar.",
+     "Na HV1 v rozvaděči H2 (dvířka v uličce) přelož přepínač Brzděný odtah do pravé aretované polohy – vypustí EP brzdu a odstřádá.",
+     "Uzavři kohouty VZ Mirel."
+    ]
+   },
+   {
+    "nazev": "Tažná jednotka Panter",
+    "kroky": [
+     "MENU – Nouzové manipulace – Překlenutí bez. smyčky – stiskni jen u vozu, jehož čelo je spojené.",
+     "Svítí požár a otevřené dveře: MENU – Nouzové manipulace – Jízda s otevřenými dveřmi. Na některých jednotkách navíc tlačítko S158 vpravo na pultu.",
+     "! U S158 se nekontroluje zasunutí schůdků – ověř z okna a v MENU – Diagnostické menu – Vnější dveře.",
+     "Odtahovaná jednotka nemá EP brzdu, EDB ani MG brzdu – brzdi nouzovou brzdou (brzdič FB11). Zkouška brzdy a ZOB."
+    ]
+   },
+   {
+    "nazev": "Rozpojení",
+    "kroky": [
+     "Na odtahované jednotce přepni Brzděný odtah do nuly (EP brzda zabrzdí na 3 bar), dalším přepnutím vlevo se aktivuje střadač (kontrolka Aktivace střadačové brzdy).",
+     "! BEZ ZAJIŠTĚNÍ A OVĚŘENÍ ZABRZDĚNÍ JEDNOTKU NEROZPOJUJ! Při pochybnostech klíny.",
+     "Varianta s cestujícími a zapnutou baterií: řízení nech zapnuté, páka nouzového brzdiče do středu, po spojení bez svorkovnic normálně odparkuj a odstřádej. Kontrolka dveří nezhasne – ověř pohledem a v diagnostice. Klimatizace nejde, jen dojezd na místo přestupu."
+    ]
+   }
+  ],
+  "souvisi": [
+   "gh650001"
+  ]
+ },
+ {
+  "id": "nav650003",
+  "loko": "650",
+  "kategorie": "Přeprava a odtah",
+  "nazev": "Tažení 640.2 / 650.2 lokomotivou, posunovadlem, nebrzděná",
+  "popis": "Opatření č. 11/2024 – posun v údržbových areálech (myčka, hala, soustruh) jinak než brzděným odtahem. Platí pro 640.2 a 650.2.",
+  "casti": [
+   {
+    "nazev": "Lokomotiva s adaptérem",
+    "kroky": [
+     "Platí pro baterii i řízení zapnuté, propojené HP – jednotku brzdí průběžná brzda.",
+     "Před najetím zajisti jednotku snížením tlaku v HP pod 3,5 bar a nouzový brzdič FB11 do střední závěrné polohy.",
+     "Přepínač izolace VZ Mirel do polohy 1 (vypnutý).",
+     "Sundej kryt spřáhla, uzavři kohout svorkovnice, NP i HP. Otevři propojovací kohout N11.",
+     "Při najíždění sleduj spřahování, po spojení otevři kohout HP na jednotce i na lokomotivě.",
+     "Ať strojvedoucí lokomotivy naplní HP. Na jednotce BE a „−“ odbrzdi parkovací brzdu, případně odstřádej.",
+     "Ověř činnost brzdy na manometrech (případně diagnostika pneumatiky).",
+     "Zařaď směr pohybu. Při nesouladu směrů zabrzdí e-p brzda – nejde vypnout.",
+     "Za pohybu obsluhuj tlačítko bdělosti, jinak se HP vyprázdní přes ventil záchranné brzdy B77 (nabudíš znovu tlačítkem bdělosti). Vypnout lze tlačítkem „Posun bez VZ“ v Nouzových manipulacích.",
+     "! Před odpojením jednotku zabrzdi (střadač nebo snížení tlaku v HP)."
+    ]
+   },
+   {
+    "nazev": "Posunovadlo s adaptérem",
+    "kroky": [
+     "Posunovadlo nemá vzduch, tah i brzdu dává jen ono. Jednotka má zapnutou baterii, řízení, naplněné HP a dost vzduchu.",
+     "! K udržení odstřádaného střadače je potřeba cca 5 bar v NP po celou dobu – jinak jednotku úplně odbrzdi (část Nebrzděná jednotka).",
+     "Zajisti jednotku střadačem, FB11 nech v přední plnicí poloze.",
+     "Izolace VZ Mirel do 1, sundej kryt spřáhla, uzavři kohout svorkovnice, NP i HP.",
+     "Po spojení nech všechny kohouty na spřáhle uzavřené.",
+     "BE a „−“ odbrzdi parkovací brzdu, odstřádej. Zařaď směr pohybu.",
+     "Za pohybu obsluhuj bdělost (nebo „Posun bez VZ“).",
+     "! Před odpojením posunovadla vždy zabrzdi (střadač, vypuštění HP)."
+    ]
+   },
+   {
+    "nazev": "Nebrzděná jednotka",
+    "kroky": [
+     "Jednotku lze táhnout čímkoli (jednotka, adaptér, vozík v myčce, vrátek u soustruhu).",
+     "! Jednotka vůbec nebrzdí – ani střadačová brzda! Nejdřív ji VŽDY zajisti zarážkami nebo přivěšením.",
+     "Uzavři kohoutek střadačové brzdy na B70 všech vozů (nejblíž uličce).",
+     "Uzavři kohouty B04 všech podvozků.",
+     "Zatáhni za táhla nouzového odbrzdění střadačů na všech běžných podvozcích – ozve se kovové cvaknutí.",
+     "! Před odstraněním zajištění jednotku zprovozni, naplň, otevři všechny kohouty a ověř naplněné válce nebo zastřádání (NP min. 8,1 bar). Teprve pak odstraň zajištění!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nav640005",
+  "loko": "640",
+  "kategorie": "Přeprava a odtah",
+  "nazev": "Tažení 640.2 / 650.2 lokomotivou, posunovadlem, nebrzděná",
+  "popis": "Opatření č. 11/2024 – posun v údržbových areálech (myčka, hala, soustruh) jinak než brzděným odtahem. Platí pro 640.2 a 650.2.",
+  "casti": [
+   {
+    "nazev": "Lokomotiva s adaptérem",
+    "kroky": [
+     "Platí pro baterii i řízení zapnuté, propojené HP – jednotku brzdí průběžná brzda.",
+     "Před najetím zajisti jednotku snížením tlaku v HP pod 3,5 bar a nouzový brzdič FB11 do střední závěrné polohy.",
+     "Přepínač izolace VZ Mirel do polohy 1 (vypnutý).",
+     "Sundej kryt spřáhla, uzavři kohout svorkovnice, NP i HP. Otevři propojovací kohout N11.",
+     "Při najíždění sleduj spřahování, po spojení otevři kohout HP na jednotce i na lokomotivě.",
+     "Ať strojvedoucí lokomotivy naplní HP. Na jednotce BE a „−“ odbrzdi parkovací brzdu, případně odstřádej.",
+     "Ověř činnost brzdy na manometrech (případně diagnostika pneumatiky).",
+     "Zařaď směr pohybu. Při nesouladu směrů zabrzdí e-p brzda – nejde vypnout.",
+     "Za pohybu obsluhuj tlačítko bdělosti, jinak se HP vyprázdní přes ventil záchranné brzdy B77 (nabudíš znovu tlačítkem bdělosti). Vypnout lze tlačítkem „Posun bez VZ“ v Nouzových manipulacích.",
+     "! Před odpojením jednotku zabrzdi (střadač nebo snížení tlaku v HP)."
+    ]
+   },
+   {
+    "nazev": "Posunovadlo s adaptérem",
+    "kroky": [
+     "Posunovadlo nemá vzduch, tah i brzdu dává jen ono. Jednotka má zapnutou baterii, řízení, naplněné HP a dost vzduchu.",
+     "! K udržení odstřádaného střadače je potřeba cca 5 bar v NP po celou dobu – jinak jednotku úplně odbrzdi (část Nebrzděná jednotka).",
+     "Zajisti jednotku střadačem, FB11 nech v přední plnicí poloze.",
+     "Izolace VZ Mirel do 1, sundej kryt spřáhla, uzavři kohout svorkovnice, NP i HP.",
+     "Po spojení nech všechny kohouty na spřáhle uzavřené.",
+     "BE a „−“ odbrzdi parkovací brzdu, odstřádej. Zařaď směr pohybu.",
+     "Za pohybu obsluhuj bdělost (nebo „Posun bez VZ“).",
+     "! Před odpojením posunovadla vždy zabrzdi (střadač, vypuštění HP)."
+    ]
+   },
+   {
+    "nazev": "Nebrzděná jednotka",
+    "kroky": [
+     "Jednotku lze táhnout čímkoli (jednotka, adaptér, vozík v myčce, vrátek u soustruhu).",
+     "! Jednotka vůbec nebrzdí – ani střadačová brzda! Nejdřív ji VŽDY zajisti zarážkami nebo přivěšením.",
+     "Uzavři kohoutek střadačové brzdy na B70 všech vozů (nejblíž uličce).",
+     "Uzavři kohouty B04 všech podvozků.",
+     "Zatáhni za táhla nouzového odbrzdění střadačů na všech běžných podvozcích – ozve se kovové cvaknutí.",
+     "! Před odstraněním zajištění jednotku zprovozni, naplň, otevři všechny kohouty a ověř naplněné válce nebo zastřádání (NP min. 8,1 bar). Teprve pak odstraň zajištění!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nav650004",
+  "loko": "650",
+  "kategorie": "Přeprava a odtah",
+  "nazev": "Odtah 650.2 přípřežním vozidlem (kohouty)",
+  "popis": "Popis odtahu a rozmístění kohoutů (Škoda 15Ev 650.2, informativně podle 640.2).",
+  "casti": [
+   {
+    "nazev": "Postup",
+    "kroky": [
+     "Na odtahované jednotce (640.2 na HV16, 650.2 na HV14) vypni baterie – spojuj s vypnutou baterií kvůli koncovému spínači spřáhla.",
+     "! Baterie musí být vypnuté cca 2 minuty, aby se úplně vypnul brzdový počítač.",
+     "Uzavři kohouty na čelech vadné jednotky i přípřeže – HP, NP a kohout spojení svorkovnic.",
+     "Najeď přípřeží a spoj jen mechanicky.",
+     "Na odtahované jednotce uzavři kohout bezpečnostního šoupátka VZ Mirel na obou hlavových vozech.",
+     "Na HV16 (HV14) venku vlevo uprostřed pod rámem přestav kohout odtahu N11 (propojení HP a NP).",
+     "Otevři červené kohouty HP na čelech obou vozidel. Žluté NEOTEVÍREJ.",
+     "Na HV16 (HV14) v levém rozvaděči z boku přepni „Brzděný odtah“ do ODSTŘÁDAT. Po naplnění zkouška brzdy!",
+     "! Po odstavení v DKV nejdřív ZASTŘÁDAT a teprve pak rozpojit!"
+    ]
+   },
+   {
+    "nazev": "Rozmístění kohoutů",
+    "kroky": [
+     "Levá strana stanoviště: houkačky P01/2–3, píšťala P01/1, bypass samočinné brzdy N08, Mirel VZ N02.",
+     "Bok vozidla: kohout pro odtah N11, B43 čisticí přítlak, B44 profuk mřížek TM, B60.",
+     "Konce vozidla: Q199 odpojovače baterií, spojkové kohouty NP a HP.",
+     "Pod sedačkami B70: střadač, vzduchové vypružení, MG brzda. B75: odvětrání HP (záchranná brzda)."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nav650005",
+  "loko": "650",
+  "kategorie": "Uvedení do provozu",
+  "nazev": "Aktivace jednotky 650.2",
+  "popis": "Zásadní rozdíly 650.2 proti 640/650 a postup uvedení do provozu.",
+  "casti": [
+   {
+    "nazev": "Aktivace",
+    "kroky": [
+     "Zapni baterii 24 V na mezistěně rozvaděče stanoviště (S502).",
+     "Po naběhnutí obrazovek zapni řízení (S101).",
+     "Pomocný kompresor S115 do AUTO a vyčkej naplnění pomocné jímky (zhasne modrá ikona) – 5 až 8 minut.",
+     "Zvedni sběrač a zapni HV (S016 „nahoru“ / S017 „zapnout“) – zdvih sběrače, indikace systému, přepojovač, linkové stykače a nabití filtru.",
+     "Zapni VZ (nejsou-li ETCS či Mirel v izolaci) a proveď testy.",
+     "! Na VZ Mirel zvyš max. rychlost – po zapnutí je jen 100 km/h!",
+     "Proveď testy MG brzdy, přemostění ZB a požární signalizace.",
+     "Zkouška brzdy, odemčení a kontrola vnějších dveří a schůdků."
+    ]
+   },
+   {
+    "nazev": "Rozdíly 650.2",
+    "kroky": [
+     "! Nové zamykání dveří – klíč je i ke dveřím stanoviště, panikový zámek: BEZ KLÍČE NEOPOUŠTĚJ STANOVIŠTĚ!",
+     "Jeden dobíječ na každém voze, nové podvozky, ETCS, AVV.",
+     "Zákaz rekuperace už nevypíná linkové stykače.",
+     "Nouzové manipulace odpojují vždy celý podvozek.",
+     "Záchranná brzda vypouští i HP (kohout B75 na panelu B77 v každém voze).",
+     "Reset řídicí jednotky dveří jen u dveří zamčených čtyřhranem + tlačítko Servis cca 10 s.",
+     "Po změně stanoviště jednotka nejede: zelené tlačítko odstřádání na mezistěně H2."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nav650006",
+  "loko": "650",
+  "kategorie": "Ostatní",
+  "nazev": "Spojené jednotky v úseku „Vypněte proud“ (25 kV)",
+  "popis": "Opatření ČD GŘ O18 č. 0966/23 pro řady 530, 550, 640, 640.1, 640.2, 650, 650.2, 660, 661.",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Při jízdě spojených jednotek elektrickým dělením 25 kV (mezi návěstmi „Vypněte proud“ a „Zapněte proud“) jednej jako v úseku „Stáhněte sběrač“ – „Zdvihněte sběrač“.",
+     "! Zdvižené sběrače spojených jednotek by propojily neutrální pole – poškození lyžin i trolejového vedení."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nav640006",
+  "loko": "640",
+  "kategorie": "Ostatní",
+  "nazev": "Spojené jednotky v úseku „Vypněte proud“ (25 kV)",
+  "popis": "Opatření ČD GŘ O18 č. 0966/23 pro řady 530, 550, 640, 640.1, 640.2, 650, 650.2, 660, 661.",
+  "casti": [
+   {
+    "nazev": "",
+    "kroky": [
+     "Při jízdě spojených jednotek elektrickým dělením 25 kV (mezi návěstmi „Vypněte proud“ a „Zapněte proud“) jednej jako v úseku „Stáhněte sběrač“ – „Zdvihněte sběrač“.",
+     "! Zdvižené sběrače spojených jednotek by propojily neutrální pole – poškození lyžin i trolejového vedení."
+    ]
+   }
+  ]
  }
 ]
