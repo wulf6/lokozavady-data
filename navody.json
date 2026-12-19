@@ -2956,7 +2956,7 @@
     "nazev": "Jízda",
     "kroky": [
      "Rychlost: vždy alespoň o 10 km/h nižší než nejvyšší dovolená rychlost v daném úseku tratě, nejvýše 100 km/h.",
-     "Jeď jen do nejbližší vhodné stanice, kde se HV vymění.",
+     "Dojeď do cílové stanice vlaku (místa přepřahu). O dalším použití hnacího vozidla pak rozhodne dispečer ČD s příslušným strojmistrem.",
      "Přechod na nouzové ovládání oznam výpravčímu a dispečerovi ČD. Nejde-li se spojit, zastav v nejbližší stanici i projíždějící vlak. Vlakvedoucí (bez vlakové čety strojvedoucí) zapíše čas a místo do vlakopisu.",
      "Po rozjezdu proveď ověření účinku průběžné brzdy (OÚPB).",
      "Vůz brzdí přídavnou brzdou a tím zároveň snižuje nebo zvyšuje tlak v HP, na což reagují rozvaděče ostatních vozů. 4,0 bar ve válcích odpovídá HP pod 3,5 bar (plně zabrzděno), stupňů je jen 3–4.",
