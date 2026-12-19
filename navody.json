@@ -2949,7 +2949,8 @@
      "Stupňovitě brzdi přídavnou brzdou – každý stupeň musí dál snížit tlak v HP.",
      "Stupňovitě odbrzďuj – každý stupeň musí dál zvýšit tlak v HP až na 5 bar.",
      "! Kolísá-li samovolně nastavený brzdicí stupeň nebo je jiná závada v ovladatelnosti, je vozidlo neschopné – požaduj výměnu.",
-     "Po úspěšném ověření zabrzdi vlak průběžnou brzdou, odbrzdi zajišťovací brzdy a odstraň klíny."
+     "Po úspěšném ověření zabrzdi vlak průběžnou brzdou, odbrzdi zajišťovací brzdy a odstraň klíny.",
+     "! Nejde-li nouzové ovládání zavést: vlak smí jet nejvýš 15 km/h a jen do nejbližší stanice, kde se HV vymění (V 15/I čl. 302)."
     ]
    },
    {
