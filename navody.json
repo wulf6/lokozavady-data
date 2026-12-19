@@ -484,6 +484,28 @@
      "Bez propojeného NP nejdou dveře ani vzduchové vypružení – max. 80 km/h, nelze provozovat s cestujícími."
     ]
    }
+  ],
+  "obrazky": [
+   {
+    "cesta": "843/nav843001-1.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "843/nav843001-2.jpg",
+    "cast": 0,
+    "krok": 2
+   },
+   {
+    "cesta": "843/nav843001-3.jpg",
+    "cast": 0,
+    "krok": 2
+   },
+   {
+    "cesta": "843/nav843001-4.jpg",
+    "cast": 0,
+    "krok": 4
+   }
   ]
  },
  {
@@ -500,6 +522,23 @@
      "S NAPĚTÍM baterie: odbrzdi přídavnou brzdu (ovladač do O2).",
      "BEZ NAPĚTÍ baterie: v levé spodní části bočního pultu uzavři kohout přídavné brzdy (pravý motýlek), odvětrej větev přídavné brzdy stlačením jádra cívky pravého EPV YV71 (kontrola na manometru), utrhni plombu a uzavři žlutý kohout VZ v bočním pultu pod oknem."
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "843/nav843002-1.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "843/nav843002-2.jpg",
+    "cast": 0,
+    "krok": 2
+   },
+   {
+    "cesta": "843/nav843002-3.jpg",
+    "cast": 0,
+    "krok": 2
    }
   ]
  },
@@ -573,6 +612,23 @@
   ],
   "souvisi": [
    "L0AdVAu2dxhSOr0DKPeQ"
+  ],
+  "obrazky": [
+   {
+    "cesta": "843/nav843006-3.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "843/nav843006-2.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "843/nav843006-1.jpg",
+    "cast": 0,
+    "krok": 2
+   }
   ]
  },
  {
@@ -593,6 +649,13 @@
      "Nad 80 km/h sniž výkon, výkonem raději nejezdi nad cca 85 km/h (nebezpečné napětí na alternátoru).",
      "Při postrku ručně zavři v brzdovém rozvaděči 2 kohouty k panelu DAKO BSE (nefunguje „Závěr brzdy“)."
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "843/nav843007-1.jpg",
+    "cast": 0,
+    "krok": 0
    }
   ]
  },
@@ -1938,6 +2001,18 @@
      "Oznam výpravčímu – dispečer rozhodne o dalším použití vozidla.",
      "Po rozjezdu ověř účinek průběžné brzdy."
     ]
+   }
+  ],
+  "obrazky": [
+   {
+    "cesta": "843/nav843008-1.jpg",
+    "cast": 0,
+    "krok": 0
+   },
+   {
+    "cesta": "843/nav843008-2.jpg",
+    "cast": 1,
+    "krok": 0
    }
   ]
  },
