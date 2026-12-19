@@ -338,7 +338,7 @@
   "loko": "843",
   "nazev": "Vysoká teplota kompresoru",
   "popis": "Teplota kompresoru vyšší než 105 °C. Hlášení zmizí, když pomine příčina.",
-  "postup": "1. Fyzicky zkontroluj kompresor, zda není horký. Je-li horký nebo se z něj kouří, dojeď do nejbližší stanice a ukonči jízdu vlaku.\n2. POZOR – nezkoušej měřit výšku hladiny oleje, je tam tlak a olej by vytekl ven.\n3. Je-li kompresor jen vlažný, je pravděpodobně nefunkční čidlo teploty kompresoru.\n4. Můžeš si pomoct odlehčováním kompresoru – vypni jistič EP ventilů (první řada vlevo).\n5. POZOR – pak nepůjdou houkačky a musíš hlídat tlak v hlavní jímce.\n6. Odlehčování je jen na dojetí do domovské stanice.",
+  "postup": "1. Fyzicky zkontroluj kompresor, zda není horký. Je-li horký nebo se z něj kouří, dojeď do nejbližší stanice a ukonči jízdu vlaku.\n2. POZOR – nezkoušej měřit výšku hladiny oleje, je tam tlak a olej by vytekl ven.\n3. Je-li kompresor jen vlažný, je pravděpodobně nefunkční čidlo teploty kompresoru.\n4. Můžeš si pomoct odlehčováním kompresoru – vypni jistič EP ventilů v hlavním rozvaděči na 1. stanovišti (první řada vlevo).\n5. POZOR – pak nepůjdou houkačky a musíš hlídat tlak v hlavní jímce.\n6. Odlehčování je jen na dojetí do domovské stanice.",
   "zavaznost": "jedeš"
  },
  {
