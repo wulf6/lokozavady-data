@@ -1974,32 +1974,41 @@
   "loko": "843",
   "kategorie": "Nouzové manipulace",
   "nazev": "Nouzové ovládání brzdiče DAKO BSE (843)",
-  "popis": "Při poruše brzdiče DAKO BSE. Max. rychlost 100 km/h.",
+  "popis": "Při poruše elektrické části brzdiče (nesprávná funkce některého EPV) – nelze naplnit HP nebo při brzdění neklesá tlak v HP. Nejdřív zkontroluj jistič „BRZDIČE“ na hlavním rozvaděči.",
   "casti": [
    {
     "nazev": "Zavedení",
     "kroky": [
-     "Na přestavovači E-N odstraň plombu (zápis do knihy předávky) a ruční páčku přestav do „N“.",
+     "Zajisti motorový vůz proti ujetí (ruční brzda, klíny).",
+     "Na předním stanovišti zabrzdi ovladač přídavné brzdy na plné provozní zabrzdění.",
+     "Zajisti, aby s ovladačem přídavné brzdy na zadním stanovišti nešlo manipulovat. Brzdič DAKO BP na neobsazeném stanovišti musí být v odbrzdění a nikdo tam nesmí být.",
+     "Ve vzduchovém rozvaděči na tělese brzdiče DAKO BSE odstraň plombu přestavovače E/N (zápis do knihy předávky) a přestav ho do polohy „N“.",
+     "! Kohouty pod brzdičem BSE musí zůstat otevřené!",
      "Vypni elektrické ovládání brzdiče (jistič nebo vypínač).",
-     "Na stanovišti s nouzovým ovládáním nezaváděj závěr. Na neobsazeném stanovišti musí být brzdič přímočinné brzdy DAKO BP v odbrzdění a nesmí tam nikdo být.",
      "Regulátor tlaku nastav na 5,0–5,3 bar v HP."
     ]
    },
    {
-    "nazev": "Jak brzdí",
+    "nazev": "Ověření ovladatelnosti",
     "kroky": [
-     "Zvýšení tlaku v brzdových válcích hnacího vozidla = pokles tlaku v HP = brzdí vlak. 4,0 bar ve válcích odpovídá HP pod 3,5 bar (plně zabrzděno).",
-     "Jen 3–4 brzdicí stupně, účinek pozvolnější.",
-     "! Nejde závěr, nízkotlaké přebití, vysokotlaký švih ani rychlobrzda z HJP – rychločinně brzdi pákou na bočním pultu."
+     "Odbrzdi přídavnou brzdu a vyprázdni brzdové válce – při 0 bar ve válcích musí být v HP provozní tlak 5 bar.",
+     "Částečně zabrzdi přídavnou brzdu – tlak v HP musí současně plynule klesat.",
+     "Odbrzdi přídavnou brzdu – tlak v HP se musí plynule doplnit na 5 bar.",
+     "! Kolísá-li při zkoušce samovolně tlak nastaveného brzdicího stupně, je vozidlo neschopné.",
+     "Odstraň zajišťovací prostředky nebo povol ruční brzdu."
     ]
    },
    {
-    "nazev": "Po zavedení",
+    "nazev": "Jízda",
     "kroky": [
-     "Zkouška ovladatelnosti: zabrzdi ruční brzdou a stupňovitě brzdi a odbrzďuj přídavnou brzdou – sleduj tlak v HP na manometru.",
-     "Vlakvedoucí (bez vlakové čety strojvedoucí) zapíše čas a místo do vlakopisu.",
-     "Oznam výpravčímu – dispečer rozhodne o dalším použití vozidla.",
-     "Po rozjezdu ověř účinek průběžné brzdy."
+     "Nová stanovená rychlost: max. 100 km/h, v rozsahu 60–110 km/h vždy o 10 km/h méně než stanovená rychlost vlaku v TJŘ.",
+     "Po rozjezdu na vhodném místě proveď OÚPB. Takto lze dojet do cílové stanice vlaku.",
+     "Vlakvedoucí (bez vlakové čety strojvedoucí) zapíše čas a místo do vlakopisu. Oznam to výpravčímu – dispečer rozhodne o dalším použití vozidla.",
+     "Vůz brzdí přídavnou brzdou a tím zároveň snižuje nebo zvyšuje tlak v HP, na což reagují rozvaděče ostatních vozů. 4,0 bar ve válcích odpovídá HP pod 3,5 bar (plně zabrzděno), stupňů je jen 3–4.",
+     "! Nejde ARR, nízkotlaké přebití, vysokotlaký švih ani závěr.",
+     "! Hnací vozidlo nejde zabrzdit samostatně – při odbrzdění průběžné brzdy se vždy úplně odbrzdí i HV.",
+     "Poloha „R“ na HJP funguje (EPV rychlobrzdy má vlastní jistič). Po vypnutí klíčku řízení se HP nevypouští.",
+     "Ovládání průběžné brzdy je méně citlivé než při normální funkci brzdiče."
     ]
    }
   ],
@@ -2007,12 +2016,12 @@
    {
     "cesta": "843/nav843008-1.jpg",
     "cast": 0,
-    "krok": 0
+    "krok": 3
    },
    {
     "cesta": "843/nav843008-2.jpg",
-    "cast": 1,
-    "krok": 0
+    "cast": 2,
+    "krok": 3
    }
   ]
  },
